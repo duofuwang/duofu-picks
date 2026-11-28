@@ -349,14 +349,14 @@
       "localizedDescription": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/app.ehpanda.beta.png?v=aeb2413f9c17",
       "tintColor": "#56b297",
-      "size": 20848432,
+      "size": 20904104,
       "versions": [
         {
           "version": "3.1.0",
           "date": "2026-11-26T03:08:21Z",
           "localizedDescription": "EhPanda 3.1.0 beta includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike through the date of an expunged gallery. Each E-Hentai setting saves on its own, the Sort Order menu in Favorites shows the order in use, and editing a comment keeps its formatting.\n- Save a sear…",
           "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-Beta.ipa",
-          "size": 20848432,
+          "size": 20904104,
           "buildVersion": "166",
           "minOSVersion": "27.0"
         },
@@ -1042,14 +1042,14 @@
       "localizedDescription": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/org.provenance-emu.provenance.alpha.png?v=dbc8ca81dfc4",
       "tintColor": "#1899f5",
-      "size": 1199706086,
+      "size": 1199467596,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-11-28T05:18:58Z",
-          "localizedDescription": "## Alpha Build `a2623d7`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`a2623d7`](https://github.com/Provenance-Emu/Provenance/commit/a2623d720dfe6c3519d2992a572a02e18d4a153d) |\n| **Built** | 2026-11-28 05:18 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/46108093153) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\na2623d720 chore(bezels): SkinKit 0.11.0; the TV switcher offers the Seat (#3865)\n```\n\n### Merged PRs\n- #3865: chore(bezels): SkinKit 0.11.0; the TV switcher offers the Seat\n\n\n---\nThese builds are unsigned and intended for sideloading via AltSt…",
+          "date": "2026-11-28T11:21:04Z",
+          "localizedDescription": "## Alpha Build `671e5d6`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`671e5d6`](https://github.com/Provenance-Emu/Provenance/commit/671e5d69b124154d313e233d1b1c9f7fcd3d53ed) |\n| **Built** | 2026-11-28 11:20 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/46135549066) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n671e5d69b [Agent] feat(cheats): cheats menu loads local and online cheats by itself (#3868)\n```\n\n### Merged PRs\n- #3868: [Agent] feat(cheats): cheats menu loads local and online cheats by itself\n\n\n---\nThese builds are unsigned and intended for…",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1199706086,
+          "size": 1199467596,
           "buildVersion": "11056",
           "minOSVersion": "17.0"
         }
