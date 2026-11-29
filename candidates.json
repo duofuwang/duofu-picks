@@ -83,14 +83,14 @@
       "localizedDescription": "AltLoad is an app that installs AltStore and SideStore completely on-device.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.mirazbakis.altload.png?v=76a3fbbd7ded",
       "tintColor": "#59b299",
-      "size": 13320571,
+      "size": 13338108,
       "versions": [
         {
           "version": "1.9.0",
           "date": "2026-11-29T09:06:01Z",
           "localizedDescription": "## AltLoad 1.9.0\n\nRefreshes that take seconds, a simpler app, and more ways to connect.\n\n### New\n- **Renew in place.** A refresh now gets a new profile instead of downloading and reinstalling the app. Pick how apps are refreshed in Settings › Refreshing, including from the copy AltLoad already has ([#20](https://github.com/mirazbakis/AltLoad/issues/20)).\n- **Mobile data (beta).** Without Wi-Fi, AltLoad connects in Airplane Mode, then goes on with mobile data.\n- **Another iPhone.** Pair a friend's iPhone and install on it from yours.\n- **Install from a link.** Paste a link to an IPA, or open `altload://install?url=…`.\n- **My Apps.** Every sideloaded app and when it expires.\n- **Export your certificate** as a password-protected .p12.\n- **Location:** saved places and GPX routes.\n- **Paid deve…",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
-          "size": 13320571,
+          "size": 13338108,
           "buildVersion": "16",
           "minOSVersion": "18.0"
         },
@@ -832,16 +832,23 @@
       "localizedDescription": "Run ARM64 Linux userspace and desktop applications on iPhone and iPad.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/dev.linuxrunner.app.png?v=84a600dbb996",
       "tintColor": "#60bdf5",
-      "size": 26858049,
+      "size": 31815793,
       "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-11-29T21:20:14Z",
+          "localizedDescription": "LinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.3 puts Blender on the GPU, adds experimental Vulkan and OpenGL 4.6, and turns the iPhone into a 24/7 home server with Pi-hole and faster self-hosted services.\n\n## What's New\n\n- **Blender on the GPU:** every draw of the test scene now runs on Apple's GPU through the Mesa/Metal bridge. Measured on an iPhone 16 Pro (iOS 27.2): **about 20 FPS in Blender**. New on Metal: geometry-shader lines, integer outline textures, large uniform blocks, up to 256 instances, program point sizes, exact GPU texture copies and shared contexts. We keep working on Blender performance: upcoming releases aim for smoother viewports and higher frame rates.\n- **Vulkan 1.4 and OpenGL 4.6 · Experiment…",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "size": 31815793,
+          "buildVersion": "915",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.1.2",
           "date": "2026-11-15T18:03:39Z",
           "localizedDescription": "LinuxRunner 1.1.2 brings **LinuxRunner Modes**, six optional ways to turn the Linux on your iPhone into something new: an AI coding workstation, a remote desktop for your PC, a server, a web lab, a Wi-Fi file server or a retro console. It adds new distributions and their real desktops, makes window dragging lighter, and fixes the desktop freezes reported in 1.1.1.\n\n## LinuxRunner Modes\n\nOpen **Settings › General › LinuxRunner Modes**. Every mode is off until you install and start it, and everything stops when Linux stops.\n\n- **Agent Mode:** Claude Code, Codex CLI and OpenCode, with Node.js, git, ripgrep and Python. **Open Agent Terminal** shows a menu of the installed agents and starts them in `~/Projects` as your Linux user. Each agent signs in with your own account; LinuxRunner never see…",
           "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.2/LinuxRunner-1.1.2-build910.ipa",
-          "size": 26858049,
-          "buildVersion": "910",
-          "minOSVersion": "15.0"
+          "size": 26858049
         },
         {
           "version": "1.1.1",
@@ -849,13 +856,6 @@
           "localizedDescription": "LinuxRunner 1.1.1 adds Fedora and Kali Linux, an experimental SteamOS ARM64 environment that installs from Valve's image, and a redesigned interface. It also reduces memory pressure on iPhone and iPad and fixes a long list of desktop problems.\n\n## What's New\n\n- **Redesigned interface:** a new Home screen with a live desktop preview, a Distributions tab with installed cards and each distribution's own logo, and Settings grouped into clear categories. Existing preferences are kept.\n- **Termux-like terminal on iPhone:** sharper text, true black background, a two-row key bar (ESC, TAB, CTRL, ALT, arrows, HOME, END, PGUP, PGDN) and clipboard access.\n- **Install screensaver for OLED screens:** after 3, 4 or 5 minutes without a touch during an installation, the screen goes black with a small movi…",
           "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.1/LinuxRunner-1.1.1-build905.ipa",
           "size": 26429748
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-11-01T21:53:14Z",
-          "localizedDescription": "# LinuxRunner 1.1.0 — Build 900\r\n\r\nLinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.0 adds external-display workflows, a Metal-backed virtual GPU, more desktops and substantial runtime improvements.\r\n\r\n## What's New\r\n\r\n- **DeX Mode:** use a compatible external display with keyboard/mouse input or the iPhone's relative touchpad. USB-C/compatible adapters and AirPlay use iOS display support; a separate external scene enables independent phone controls.\r\n- **Metal GPU acceleration:** compatible guest Mesa/virgl workloads use virglrenderer, ANGLE and Apple Metal. Select **Settings → Graphics → Linux GPU Device → GPU → Metal GPU · Experimental**, fully restart the app, then check **Active renderer**. Automatic does not enab…",
-          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.0/LinuxRunner-1.1.0-build900.ipa",
-          "size": 21513740
         }
       ]
     },
@@ -1371,16 +1371,23 @@
       "localizedDescription": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、鸿蒙、Linux、macOS 平台。",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.github.cyrilpeng.veneranext.png?v=d3a6b622a90d",
       "tintColor": "#1580c2",
-      "size": 21685908,
+      "size": 21983825,
       "versions": [
+        {
+          "version": "1.18.6",
+          "date": "2026-11-29T15:55:36Z",
+          "localizedDescription": "- 章节升序和降序统一在漫画详情页切换，应用记住最近一次选择，适用于所有漫画。升级沿用已保存的顺序。\n- 探索页面、分类页面、网络收藏页面和搜索源改从各自的功能页面管理。设置列表末尾的「赞助项目」横幅取代「关于」里的赞助者入口。\n- 公开鸣谢直接使用爱发电账号昵称，订单备注可留空。同名赞助者可以同时显示，达到金额门槛的一次性赞助在本人同意后列入历史鸣谢。\n- 首页默认在同一行显示「赞助项目」和「首页布局」。关闭布局入口后，赞助按钮紧接最后一个可见模块，随首页内容滚动。设置列表末尾提供「赞助项目」横幅，和赞助页一同说明项目免费开源、靠自愿赞助维持更新。赞助页主推 ¥30/月档，爱发电按钮可在赞助名单加载中或加载失败时使用。\n- 「当前赞助者」和「历史赞助者」之间新增「¥10/月爱心赞助」入口，打开后按需渲染名单，停止赞助后仍保留昵称。公开数据兼容旧版应用，GitHub 赞助名单也提供独立的爱心档区块。\n- 四种语言的 README 移除版本沿革，按当前功能和安装要求编写，简化鸿蒙下载说明。\n- 网络漫画详情、追更检查和历史信息刷新只记录待校验的封面地址，等新图解码并缓存后再更新收藏和历史；新版首次遇到乱码、错误页或下载失败时，重开仍可使用旧版已有的封面缓存。\n- 网络漫画封面按独立的 24 小时校验期限更新，仅对当前可见作品发起有并发限制的后台请求；复用源的请求配置和 HTTP 条件校验，封面地址同步到已有收藏与历史，同一地址的内容变化也能更新。详情页新增「刷新封面」，保留旧图直到新图可解码并写入缓存，使用不可变的封面缓存版本排除旧下载覆盖新图。隐藏页面与应用退出时取消并等待已接收任务收尾，删除收藏或换源后拒绝过期写入；本地与离线漫画继续使用本地封面。\n- 修复 Android 在进程仍存活、Flutter 引擎已退出时遗留 SQLite 所有权锁的问题。回归测试验证持锁 i…",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
+          "size": 21983825,
+          "buildVersion": "255",
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.18.5",
           "date": "2026-11-25T04:24:33Z",
           "localizedDescription": "### 正式发布与鸿蒙下载\n\n- 发布 `1.18.5+254`，鸿蒙与 Android 手机／TV、Windows、macOS、iOS、Linux 从同一正式标签重新构建，统一在 GitHub Releases 提供安装包；鸿蒙取消 Beta 分类，用户可从公开发布页直接取得 HAP，应用内稳定更新检查可识别同版本的 HAP 和 manifest。\n- 鸿蒙采用 `distribution: bundled`、`channel: harmonyos` 与可选真机报告，HAP、来源 manifest 和 SHA-256 随 Release 长期提供，四种语言 README 与安装指南同步统一下载入口。保持现有包名、桌面名称及递增构建号，覆盖升级仍需沿用用户原签名密钥。\n- 构建、源码、版本、原生库及原始包摘要核验仍为发布前置条件；HAP 继续如实记录 `signed: false`、`runtime_verified: false` 和已知平台能力限制。缺少真机报告不阻止发布，主动提供的无效或失败报告仍会被拒绝；历史标签读取原提交的分发、渠道和验收策略。\n\n### 新增语言\n\n- 新增德语和日语各 1067 条界面翻译，覆盖设置、阅读器、收藏、导入导出、备份恢复和错误提示；语言设置、系统语言匹配、Flutter 组件及 JS `APP.locale` 同步支持 `de_DE`、`ja_JP`，德语不同地区与日语无地区设置均能识别，保留已有语言选择和系统默认策略。\n- 补充 Apple 平台支持语言声明，日语桌面显示优先使用日文字体；语言菜单的「系统」随界面语言翻译，德日继续保留英文未知文案回退和第三方标签原文，新增实际资源、语言切换以及真实字体下的手机／横屏／桌面与两倍字号设置、菜单、覆盖确认回归。\n- 设置选择器限制长选项的占宽，为标题保留空间；确认窗口的长标题支持换行，…",
           "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.5/VeneraNext-ios-1.18.5%2B254.ipa",
-          "size": 21685908,
-          "buildVersion": "254",
-          "minOSVersion": "14.0"
+          "size": 21685908
         },
         {
           "version": "1.18.4",
@@ -1388,13 +1395,6 @@
           "localizedDescription": "### 正式发布与验收\n\n- 发布 `1.18.4+253`，汇总 RC1–RC3 和后续反馈修复。Android 手机／TV、Windows、macOS、iOS、Linux x64／ARM64 从同一正式标签重新构建，公开并核验后推进稳定更新渠道、AltStore 和 Winget 元数据。\n- 鸿蒙改为独立 Actions Beta 分发，继续从准确主线提交构建 ARM64／API 26 未签名 HAP，提供来源 manifest、校验值和独立设备验收模板；本次正式 Release 不附带 HAP，也不声明鸿蒙真机验收通过。历史 RC、正式版及其鸿蒙附件保持原样。\n- #178 的 Android 120 Hz 连续翻页和 #188 的收藏目录切换已获提出者明确确认；#129、#152 已交付可安装修复且超过 72 小时未收到新的失败反馈，按约定接受，不将超时视为真机确认。\n- #166 的强 Cloudflare／TLS 兼容问题及 #186 原设备更新检查网络故障因缺少充分证据暂缓，相关异常处理与诊断改进不代表原始问题已修复。白边裁剪仍会保留带扫描痕迹、压缩灰点或靠边内容的区域；#159 长期外部目录及 #163、#81、#123 等增强继续后续安排。\n- 升级前导出并另存完整应用数据备份、保留原漫画文件；沿用原包名与签名身份覆盖安装，无需清库或重新导入。鸿蒙独立 Beta 仍需用户沿用原密钥自行签装。\n\n### 候选版已交付的功能与修复\n\n- 阅读器提供「锁定阅读菜单」和靠边小锁，锁定期间阻止触摸／右键唤出菜单，保留翻页、滚动、缩放，跨章与旋转保持锁定；TV 确定键先解锁，再次操作打开菜单。纵向连续／瀑布流支持默认关闭的「裁剪左右白边」，后台逐页检测、保留内容和双页中线，原图、下载、保存及导出不变（#139）。\n- 收藏支持从零开始多选、全选／反选、长按范围选择及…",
           "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.4/VeneraNext-ios-1.18.4%2B253.ipa",
           "size": 21589601
-        },
-        {
-          "version": "1.18.3",
-          "date": "2026-11-07T18:10:18Z",
-          "localizedDescription": "### 正式版与升级\n\n- 发布正式版 `1.18.3+249`，集中交付收藏操作、目录导航、归档兼容和依赖解耦后的构建，运行时代码沿用已验收的 RC3。Android 手机／TV、Windows、macOS、iOS、Linux x64／ARM64 与鸿蒙从同一正式版提交重新构建；保留历史标签，不复用或重命名候选安装包。\n- 稳定更新渠道推进至本版；AltStore 与 Winget 元数据依据实际公开安装包更新，Winget 公共源收录需等待 Microsoft 审核。iOS IPA 与鸿蒙 HAP 仍需自行签名侧载。\n- 升级前导出并另存完整应用数据备份，保留原漫画文件。共享 WebDAV 数据的设备统一使用兼容版本；回退使用升级前的备份，不让旧版覆盖新版收藏库。覆盖升级保留原数据，无需清库或重新导入。\n\n### 鸿蒙随版分发\n\n- 正式版继续包含同版本的鸿蒙 ARM64 未签名测试版 HAP、`harmonyos-manifest.json`、`harmonyos-SHA256SUMS` 和中英文安装指南。应用源码与平台适配统一在 `main`；普通平台使用官方 Flutter 和根锁，鸿蒙使用独立固定 Flutter OH SDK、CPF 覆盖与受控锁模板。\n- 鸿蒙应用为 `VeneraNext (HarmonyOS Beta)`，包名为 `com.github.cyrilpeng.veneranext.harmony`，最低／目标 SDK 为 API 26，版本为 `1.18.3`，构建号为 249。升级须沿用原签名身份／密钥，同一助手或账号不保证同一把密钥。\n- 鸿蒙本地导入支持系统提供的目录选择、多选归档，以及带一层可选外部总目录的「漫画合集 ZIP」；结构有多本漫画／单本多章节歧义时由用户确认，取消不入库。目录仅复制导入，PDF 导入、系统分享及生物认证等…",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.3/VeneraNext-ios-1.18.3%2B249.ipa",
-          "size": 21467556
         }
       ]
     },

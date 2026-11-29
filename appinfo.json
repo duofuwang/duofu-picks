@@ -260,15 +260,6 @@
     "size": 65428219,
     "source_repo": "project-robius/robrix"
   },
-  "mxhm11cr/LinuxRunner@1.1.2": {
-    "bundleIdentifier": "dev.linuxrunner.app",
-    "displayName": "LinuxRunner",
-    "version": "1.1.2",
-    "build": "910",
-    "minOSVersion": "15.0",
-    "size": 26854984,
-    "source_repo": "mxhm11cr/LinuxRunner"
-  },
   "oneamendez/crate-ios@0.1.5": {
     "bundleIdentifier": "com.amendez.crate",
     "displayName": "crate",
@@ -458,15 +449,6 @@
     "size": 14916202,
     "source_repo": "huamurui/zhihu-minus-minus"
   },
-  "CyrilPeng/Venera-Next@1.18.5": {
-    "bundleIdentifier": "com.github.cyrilpeng.veneranext",
-    "displayName": "VeneraNext",
-    "version": "1.18.5",
-    "build": "254",
-    "minOSVersion": "14.0",
-    "size": 21685908,
-    "source_repo": "CyrilPeng/Venera-Next"
-  },
   "FriesI23/mhabit@1.27.25+214": {
     "bundleIdentifier": "io.github.friesi23.mhabit",
     "displayName": "Table Habit",
@@ -556,5 +538,23 @@
     "minOSVersion": "17.0",
     "size": 29162122,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "mxhm11cr/LinuxRunner@1.1.3": {
+    "bundleIdentifier": "dev.linuxrunner.app",
+    "displayName": "LinuxRunner",
+    "version": "1.1.3",
+    "build": "915",
+    "minOSVersion": "15.0",
+    "size": 31815793,
+    "source_repo": "mxhm11cr/LinuxRunner"
+  },
+  "CyrilPeng/Venera-Next@1.18.6": {
+    "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+    "displayName": "VeneraNext",
+    "version": "1.18.6",
+    "build": "255",
+    "minOSVersion": "14.0",
+    "size": 21983825,
+    "source_repo": "CyrilPeng/Venera-Next"
   }
 }
