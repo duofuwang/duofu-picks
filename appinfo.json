@@ -547,5 +547,14 @@
     "minOSVersion": "16.0",
     "size": 4452977,
     "source_repo": "Reukix/Reloc"
+  },
+  "liuliuya2333/LiLite@1.0.48": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.48",
+    "build": "73",
+    "minOSVersion": "17.0",
+    "size": 28925740,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }

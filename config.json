@@ -72,6 +72,13 @@
       "subtitle": "第三方哔哩哔哩客户端"
     },
     {
+      "repo": "liuliuya2333/LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "name": "轻哩 LiLite",
+      "tintColor": "#3F8DF5",
+      "subtitle": "哔哩哔哩第三方客户端，SwiftUI 原生界面 + 液态玻璃，mpv / AVPlayer 双播放器"
+    },
+    {
       "repo": "infinityf4p/TiebaPure-iOS",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "name": "TiebaPure",

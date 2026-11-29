@@ -349,14 +349,14 @@
       "localizedDescription": "An unofficial E-Hentai App for iOS built with SwiftUI & TCA.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/app.ehpanda.beta.png?v=aeb2413f9c17",
       "tintColor": "#56b297",
-      "size": 21022506,
+      "size": 21024154,
       "versions": [
         {
           "version": "3.1.0",
           "date": "2026-11-26T03:08:21Z",
           "localizedDescription": "EhPanda 3.1.0 beta includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike through the date of an expunged gallery. Each E-Hentai setting saves on its own, the Sort Order menu in Favorites shows the order in use, and editing a comment keeps its formatting.\n- Save a sear…",
           "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-Beta.ipa",
-          "size": 21022506,
+          "size": 21024154,
           "buildVersion": "166",
           "minOSVersion": "27.0"
         },
