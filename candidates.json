@@ -83,16 +83,23 @@
       "localizedDescription": "AltLoad is an app that installs AltStore and SideStore completely on-device.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.mirazbakis.altload.png?v=76a3fbbd7ded",
       "tintColor": "#59b299",
-      "size": 12840783,
+      "size": 13320571,
       "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-11-29T09:06:01Z",
+          "localizedDescription": "## AltLoad 1.9.0\n\nRefreshes that take seconds, a simpler app, and more ways to connect.\n\n### New\n- **Renew in place.** A refresh now gets a new profile instead of downloading and reinstalling the app. Pick how apps are refreshed in Settings › Refreshing, including from the copy AltLoad already has ([#20](https://github.com/mirazbakis/AltLoad/issues/20)).\n- **Mobile data (beta).** Without Wi-Fi, AltLoad connects in Airplane Mode, then goes on with mobile data.\n- **Another iPhone.** Pair a friend's iPhone and install on it from yours.\n- **Install from a link.** Paste a link to an IPA, or open `altload://install?url=…`.\n- **My Apps.** Every sideloaded app and when it expires.\n- **Export your certificate** as a password-protected .p12.\n- **Location:** saved places and GPX routes.\n- **Paid deve…",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.9.0/AltLoad.ipa",
+          "size": 13320571,
+          "buildVersion": "16",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.8.1",
           "date": "2026-11-25T16:11:37Z",
           "localizedDescription": "## AltLoad 1.8.1\n\nA fix release for AltLoad crashing when LocalDevVPN is on.\n\n### Fixed\n- **AltLoad crashed a few seconds after opening, or during an install, while LocalDevVPN was on.** Setting up the connection to the iPhone ran out of stack space in 1.8.0. It now runs on a thread with a larger stack. If you installed 1.6.1 to work around this, you can update now.\n- **Clearer connection errors.** When AltLoad can't connect to the iPhone, the error now lists what to try, in order: turn LocalDevVPN off and on, turn off other VPN or proxy apps, use Wi-Fi instead of mobile data, check Developer Mode, reopen AltLoad, and create a new pairing file. When the iPhone rejects the pairing file, it lists how to make a new one.\n\nIf something still fails, open Settings › Logs, tap Copy and paste it in…",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.1/AltLoad.ipa",
-          "size": 12840783,
-          "buildVersion": "13",
-          "minOSVersion": "18.0"
+          "size": 12840783
         },
         {
           "version": "1.8.0",
@@ -100,13 +107,6 @@
           "localizedDescription": "## AltLoad 1.8.0 [BUG FOUND, UPDATE TO LATEST RELEASE]\r\n\r\nSources, Korean, a name for your certificate, and fixes for installs that timed out while connecting and for the Apple ID install tools.\r\n\r\n### New\r\n- **Sources.** Add AltStore and SideStore sources from the Install tab's **…** menu, then browse their apps, read release notes and install them. Apps from a source show **Update** when a newer version is out, in Sources and in Your Apps, and an app's page lists older versions too. Paste an https link or an `altstore://` / `sidestore://` source link; AltStore, SideStore and Husk are one tap away.\r\n- **Korean.** AltLoad and its readme are now in Korean.\r\n- **Certificate name.** Settings › Certificate Name sets the name AltLoad gives the development certificate it requests, which your App…",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.8.0/AltLoad.ipa",
           "size": 12739509
-        },
-        {
-          "version": "1.6.1",
-          "date": "2026-11-19T11:27:13Z",
-          "localizedDescription": "## AltLoad 1.6.1\n\nA fix release for installs, JIT and device tools that stopped with \"Connection refused\" or \"tunnel connect timed out\".\n\n### Fixed\n- **\"Connection refused\" on 10.7.0.1:49152.** AltLoad always connected to port 49152, but iOS doesn't keep its pairing service on a fixed port. It usually gets 49152, but after a restart it can move, and every install then failed. AltLoad now looks up the real port over Bonjour. If that doesn't lead to it, AltLoad checks the iPhone's other ports, which takes a few seconds, and remembers the one it finds.\n- **Installs on iOS 27.2.** Since iOS 27.2, the iPhone closes a tunnel's services when a new connection to it identifies itself differently. AltLoad now uses the same identity every time, so installs, refreshes, JIT and AltServer no longer cut …",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v1.6.1/AltLoad.ipa",
-          "size": 12517789
         }
       ]
     },
@@ -797,30 +797,30 @@
       "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=542fc66f452a",
       "tintColor": "#49a2f5",
-      "size": 28925740,
+      "size": 29162122,
       "versions": [
+        {
+          "version": "1.0.50",
+          "date": "2026-11-29T10:12:39Z",
+          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
+          "size": 29162122,
+          "buildVersion": "75",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.49",
+          "date": "2026-11-29T06:00:22Z",
+          "localizedDescription": "**弹窗与输入栏动画**\n\n- 弹幕栏、评论输入面板、竖屏视频的弹幕栏和直播间输入栏的开合重做：跟着键盘从屏幕底边升起、一起落下，背后的页面和画面不再被推动。\n- 弹幕样式、表情、更多面板与键盘互换时，输入栏留在原处；键盘滑下露出面板，滑上盖住。\n- 修复评论面板关闭时先往上跳一下的问题。\n- 全屏「更多」侧边抽屉关闭时滑出，不再一帧消失；退出全屏时画面不再黑一下。\n- 应用内小窗关闭时缩小淡出；点弹幕弹出的操作条加上弹出、收回动画。\n\n**点按**\n\n- 修复「弹幕样式」等图标按钮点好几次才有反应的问题：整个按钮都能点，其他同类按钮的点击区一并扩大。\n- 竖屏视频底部的「发个弹幕」整条可点。\n\n**我的**\n\n- 头像上移到顶部，上滑时收进灵动岛，名字收成顶栏标题；下拉刷新的圆环画在头像四周。\n- 观看记录、收藏等卡片重新排版。四个快捷按钮拆掉：历史和收藏从各自卡片进入，稍后再看和离线缓存移到「资料库」。\n- 顶部「我的」标题去掉。\n\n**其他**\n\n- 加回「滚动时隐藏发评论按钮」开关（设置 › 评论设置）。\n- 修复番剧播放特别篇时，「选集」只列出特别篇、没有正片，以及列表滚动时被拉回的问题。\n- 修复专栏、音乐详情正文贴着屏幕边的问题。\n- 动态附加卡片按内容定高，不再多出空白。\n- 下拉刷新圆环的颜色跟随主题色。\n- iPhone Duo：「我的」页适配外屏和展开布局；展开横屏时动态页顶栏去掉多余空白。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
+          "size": 29023476
+        },
         {
           "version": "1.0.48",
           "date": "2026-11-29T02:18:38Z",
           "localizedDescription": "**下拉刷新**\n\n- 全部页面的下拉刷新换成新动画：圆环随手指一点点画满，触发后变成带渐变尾巴的旋转弧，刷新完成画出对勾再收回。开启「减弱动态效果」时不旋转。\n- 调整首页「再点一次标签刷新」的判断，应对切到后台再回来时首页自动回顶、刷新的问题。\n\n**一键三连**\n\n- 长按点赞的三连特效重做：点赞、投币、收藏外同时画出渐变进度环，震动逐级加强；三连成功时光点迸发，中途松手圆环回缩。\n- 修复一键三连提示「账号异常,操作失败」而不成功的问题。\n- 三连成功改用轻提示，不再弹框。\n- 未登录时视频页也显示收藏按钮。\n\n**播放列表**\n\n- 稍后再看、收藏夹、UP 主「播放全部」、排行榜的播放列表改为普通页面，可用系统手势返回。\n- 底部的播放列表栏改用系统底部工具栏；展开的列表用系统动画弹出，标题、排序、收藏和分享放在导航栏。\n\n**动态**\n\n- 修复带按钮的附加卡片（如游戏卡的「进入」）多出一张空卡片的问题，按钮移到卡片右侧。\n\n**iPhone Duo**\n\n- 修复从稍后再看等播放列表进入视频时，状态栏跳到屏幕顶部的问题。\n- 各种弹出面板统一为横排栏，内容不再有的被侧边裁掉、有的不裁。\n- 直播间背景不再铺到侧边状态栏后面；开启「播放画面延伸到屏幕边缘」时，内容不再钻到侧边栏下面。\n- 动态页分类栏按标题宽度收缩并居中；展开横屏时，筛选、话题、发动态按钮移到侧边栏，顶栏与卡片对齐。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.48/LiLite-1.0.48-unsigned.ipa",
-          "size": 28925740,
-          "buildVersion": "73",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.47",
-          "date": "2026-11-28T13:28:53Z",
-          "localizedDescription": "**弹窗与动画**\n\n- 评论输入框和发弹幕输入栏改用系统键盘机制：输入框跟着键盘一起升起和收回，不再跳动、错位或留白；表情、更多、弹幕样式面板直接换到键盘的位置，切换时工具栏不动，点文字即可切回键盘。\n- 评论详情、对话列表、选集、更多内容、展开的播放列表改为系统面板：停在播放器下方，视频保持可见，可下拉关闭，进入下一级也有系统动画。\n- 直播间竖屏的高能用户、醒目留言、弹幕屏蔽等面板，以及动态页的 UP 主面板，改为系统面板。\n- 下拉刷新改为系统样式。\n- 图片查看器改用系统分页滑动；观看历史和云收藏的搜索改为系统搜索框；多选和保存操作栏改为系统底部工具栏。\n- 全屏发弹幕面板打开时，键盘与面板同时弹出。\n\n**更新提醒**\n\n- 修复 GitHub 版不再提醒新版本的问题：回到前台时也会检查（至多每 6 小时一次），提醒不再被其他弹层挡住，GitHub 接口访问失败时改从发布附件读取版本信息。\n\n**搜索**\n\n- 搜索结果各分类页加上左右留白，专栏、直播间、用户和视频结果不再贴边，各页风格统一。\n- 修复切换搜索分类和结果加载时的掉帧。\n\n**播放**\n\n- 修复视频暂停后接续播放时，横版封面一直盖在画面上的问题；竖屏视频不再用横版封面占位。\n\n**iPhone Duo 与大屏**\n\n- 动态页分类栏、视频详情左右分栏的标签栏、搜索结果分类栏、动态详情操作栏改为悬浮液态玻璃胶囊。\n- 动态列表在侧边栏旁留出间隙。\n- 视频详情左右分栏和直播间放大时隐藏系统状态栏。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
-          "size": 28875149
-        },
-        {
-          "version": "1.0.46",
-          "date": "2026-11-28T08:09:25Z",
-          "localizedDescription": "**设置**\n\n- 设置重新分类，iPhone 和 iPad 使用同一套目录和搜索；iPad 系统设置式的分栏与表单宽度在横竖屏下保持一致。\n- 精简设置：移除一批偏技术、意义不大的选项，统一使用默认行为（如连接重试、缓冲容量、音画同步、解码顺序、滚动回弹参数、弹幕时长与行高等）。旧的设置备份仍可正常恢复。\n- 删除「页面过渡效果」，页面切换固定使用系统动画；「卡片一镜到底」移到「界面与手势」的实验性功能。\n- 修复关闭设置搜索后列表上移、第一项被搜索框遮住的问题。\n\n**触感**\n\n- 触感反馈默认开启，开关移到「外观与布局 → 界面与手势」。\n- 全应用按操作含义统一震感：切换选择轻点、确认提交稍重、发送和关注等操作按服务器结果给出成功或失败反馈、删除清空给出提醒；打开页面不再震动。滑动调节音量和亮度保持每 5% 一格。\n\n**界面缩放**\n\n- 修复界面缩放不为 100% 时页面顶部和底部的白边、弹层底部被截断、弹出键盘时列表底部多出空白，以及视频详情页顶部伸进状态栏或多出黑边的问题。\n\n**首页与搜索**\n\n- 首页搜索支持从屏幕左边缘右滑返回。\n- iPad 横屏的图标栏悬浮在首页左下角，不再占用一整列。\n\n**播放**\n\n- 双击快进快退时，顶部的进度提示不再闪跳；连点第三下起继续累加，不再弹出控件或弹幕操作。\n- 视频详情页封面点任意位置即可开始播放。\n- iPad 上双指张开进入全屏，全屏中双指捏合退出。\n- 竖屏刷视频：播完自动翻到下一条（播放顺序选了单个循环时继续循环）；弹幕从返回按钮下方开始显示；评论改为贴边抽屉，发弹幕改为键盘上方输入条。\n\n**直播**\n\n- 直播间显示表情包弹幕：整条表情在弹幕和聊天列表中以图片显示，文字里的 [dog] 等小表情内嵌显示。\n- 直播底栏暂停键旁加入「重新连接」按钮。\n\n**评论**\n\n- 评论区限制发言时，发表按…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.46/LiLite-1.0.46-unsigned.ipa",
-          "size": 28933293
+          "size": 28925740
         }
       ]
     },
@@ -1368,7 +1368,7 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
       "subtitle": "跨平台漫画阅读器，本地 / WebDAV / 网络源",
-      "localizedDescription": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
+      "localizedDescription": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、鸿蒙、Linux、macOS 平台。",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.github.cyrilpeng.veneranext.png?v=d3a6b622a90d",
       "tintColor": "#1580c2",
       "size": 21685908,

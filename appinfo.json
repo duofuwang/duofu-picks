@@ -476,15 +476,6 @@
     "size": 17659609,
     "source_repo": "FriesI23/mhabit"
   },
-  "mirazbakis/AltLoad@1.8.1": {
-    "bundleIdentifier": "com.mirazbakis.altload",
-    "displayName": "AltLoad",
-    "version": "1.8.1",
-    "build": "13",
-    "minOSVersion": "18.0",
-    "size": 12840783,
-    "source_repo": "mirazbakis/AltLoad"
-  },
   "Predidit/Kazumi@2.4.7": {
     "bundleIdentifier": "com.example.kazumi",
     "displayName": "Kazumi",
@@ -539,22 +530,31 @@
     "size": 48935599,
     "source_repo": "pounat/absorb"
   },
-  "Reukix/Reloc@1.0.6": {
+  "Reukix/Reloc@1.0.7": {
     "bundleIdentifier": "dev.reloc.ios",
     "displayName": "Reloc",
-    "version": "1.0.6",
-    "build": "7",
+    "version": "1.0.7",
+    "build": "8",
     "minOSVersion": "16.0",
-    "size": 4452977,
+    "size": 4749498,
     "source_repo": "Reukix/Reloc"
   },
-  "liuliuya2333/LiLite@1.0.48": {
+  "mirazbakis/AltLoad@1.9.0": {
+    "bundleIdentifier": "com.mirazbakis.altload",
+    "displayName": "AltLoad",
+    "version": "1.9.0",
+    "build": "16",
+    "minOSVersion": "18.0",
+    "size": 13320571,
+    "source_repo": "mirazbakis/AltLoad"
+  },
+  "liuliuya2333/LiLite@1.0.50": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.48",
-    "build": "73",
+    "version": "1.0.50",
+    "build": "75",
     "minOSVersion": "17.0",
-    "size": 28925740,
+    "size": 29162122,
     "source_repo": "liuliuya2333/LiLite"
   }
 }
