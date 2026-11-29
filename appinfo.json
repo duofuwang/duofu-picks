@@ -530,15 +530,6 @@
     "size": 7081576,
     "source_repo": "Kianuni/Erosion-CN"
   },
-  "Reukix/Reloc@1.0.5": {
-    "bundleIdentifier": "dev.reloc.ios",
-    "displayName": "Reloc",
-    "version": "1.0.5",
-    "build": "6",
-    "minOSVersion": "16.0",
-    "size": 3777311,
-    "source_repo": "Reukix/Reloc"
-  },
   "pounat/absorb@1.15.1-313": {
     "bundleIdentifier": "com.barnabas.absorb",
     "displayName": "Absorb",
@@ -547,5 +538,14 @@
     "minOSVersion": "15.0",
     "size": 48935599,
     "source_repo": "pounat/absorb"
+  },
+  "Reukix/Reloc@1.0.6": {
+    "bundleIdentifier": "dev.reloc.ios",
+    "displayName": "Reloc",
+    "version": "1.0.6",
+    "build": "7",
+    "minOSVersion": "16.0",
+    "size": 4452977,
+    "source_repo": "Reukix/Reloc"
   }
 }
