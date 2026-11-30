@@ -244,16 +244,23 @@
       "localizedDescription": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.rayc.cilicili.png?v=8ad732d1bdd1",
       "tintColor": "#f5609b",
-      "size": 25470044,
+      "size": 27322877,
       "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30T18:44:55Z",
+          "localizedDescription": "## v2.0.0 更新说明\n\n### 界面与 Apple HIG 体验升级\n- **首页重构**：卡片字号、圆角、间距与原生顶栏动效对齐 Apple HIG，支持自适应多列网格，优化卡片排版与封面角标精简展示。\n- **动态页优化**：默认采用「等高网格」布局，统一经典列表、等高网格与瀑布流在各尺寸屏幕下的标准左右边距（iPhone 16pt / 20pt，平板 24 / 28 / 32pt），规范空白/错误态与卡片视觉层次。\n- **「我的」页与设置分组重构**：新增显式「账号管理与分流」入口、独立页尾退出区与柔和低饱和度图标徽章；将设置按功能域重组为「外观与显示」「首页、动态与搜索」「详情与评论」「播放设置」「内容过滤」「隐私」「缓存空间与清理」「开发者与诊断」，并移除应用内版本号后的构建号显示。\n- **视频详情与评论区**：优化竖屏进度条交互热区与视频简介排版，新增无评论空状态友好提示，修复评论输入框时间点按钮图标。\n\n### 性能优化\n- **首页推荐流**：提升上传时间（`pubdate`）流式分批补全并发与优先级，首屏卡片更快显示发布时间。\n- **动态页**：合并 `ScrollView` 双重几何监听，隔离列表/网格状态订阅，改为尾部第 4 条哨兵预分页，新增瀑布流布局 $O(1)$ 缓存并缩短翻页图片预取延迟。\n- **「我的」页**：隔离全局状态订阅避免播放期无效重绘，历史/收藏/稍后再看改为按需懒加载。\n\n### 产物校验\n- 未签名 Release IPA：`bili-release-unsigned.ipa`（Bundle ID: `com.rayc.cilicili`）\n- SHA-256：`4b79143ab0b0028c5cc51b1c610b7b1d717258cf710d0dfe15b50cb7df266761`",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.0/bili-release-unsigned.ipa",
+          "size": 27322877,
+          "buildVersion": "234",
+          "minOSVersion": "26.1"
+        },
         {
           "version": "1.1.8",
           "date": "2026-11-23T17:50:55Z",
           "localizedDescription": "## v1.1.8 更新内容\n\n### ✨ 新增功能与正式转正\n- **大屏自适应布局正式转正（iPad / iPhone Duo）**：\n  - 宽屏、iPad、iPhone Duo 展开态及分屏窗口全面启用自适应多栏网格、自适应侧边/底部导航、双栏视频详情页与双栏直播间，并移除实验室开关固化为正式默认体验。\n  - 折叠态 iPhone Duo 适配左侧 9:16 主内容区与右侧竖向功能栏，弹窗严格限定在内容区内不遮挡侧边栏。\n- **动态页新增多栏布局与纯文本引用卡排版**：\n  - 支持**列表**、**瀑布流**、**16:9 等高网格**三种布局自由切换，可在动态页顶部菜单或设置页随时调整。\n  - 纯文本短动态按字数自动阶梯放大并居中排布，搭配极淡引号角标与柔和微渐变底纹，消除短句卡片留白空洞感。\n- **播放器长按滑动调速与上滑锁定**：\n  - 长按默认触发 `1.5x` 倍速，左右滑动可丝滑切换档位（`1.25x / 1.5x / 2.0x`），上滑锁定持续倍速播放；点按锁定胶囊即可恢复原速且不唤醒播放控件。\n- **内容过滤新增充电专属屏蔽**：\n  - 支持在过滤设置中按需开启屏蔽首页推荐与动态流中的充电专属及提前看视频（默认关闭）。\n- **搜索与「我的」页交互升级**：\n  - 搜索页支持原生 TabBar 形态切换与宽屏多栏发现/结果网格；「我的」页内嵌原生分组搜索栏。\n\n### 🎨 界面与交互优化\n- **视频详情页 UP 主关注角标优化**：移除头像外圈描边，改为右下角带背景镂空环的微角标（未关注为主题色 `+`，已关注平滑切换为克制的 `✓`）。\n- **卡片视觉更轻盈**：首页有边框自适应布局与动态页瀑布流/等高网格卡片统一去除厚重阴影，并调低描边不透明度（浅色 `0.06` / 深色 `0.10`）。\n- **根 TabBar 过渡与…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.8/bili-release-unsigned.ipa",
-          "size": 25470044,
-          "buildVersion": "233",
-          "minOSVersion": "26.1"
+          "size": 25470044
         },
         {
           "version": "1.1.7",
@@ -261,13 +268,6 @@
           "localizedDescription": "## v1.1.7 更新内容\n\n### ✨ 新增功能\n- **原生专栏阅读页**：动态页与搜索结果中的专栏（支持 `cv` 专栏与 `opus` 图文动态）支持原生打开，不再跳转外部网页。\n  - 动态中的专栏卡片点击整卡直接进入专栏详情页，无需先经由动态详情页中转。\n  - 支持封面、标题、分类/字数/发布时间、富文本排版（标题、粗斜体、删除线、引用、列表、代码块）、正文图片全屏缩放查看。\n  - 右上角提供独立的作者头像液态玻璃按钮（点击跳转 UP 主主页）；底部提供与动态详情页一致的**点赞、评论（「点击发送电波」发评及楼中楼回复）、分享**交互栏。\n- **视频三分手势控制**（可在「我的 → 播放设置 → 播放体验」中开启）：\n  - **左侧 1/3**：上下滑调节屏幕亮度。\n  - **中间 1/3**：横屏视频在竖屏下上滑转至横屏全屏、横屏下下滑退回竖屏；竖屏视频上滑进入竖屏全屏、全屏下下滑退出全屏。\n  - **右侧 1/3**：上下滑调节音量。\n\n### 🐛 修复与优化\n- **应用内画中画（小窗）稳定性与体验优化**：\n  - 修复退出视频页后无法自动进入应用内画中画小窗的问题。\n  - 修复小窗播放期间点击进入新视频时旧小窗卡住无法播放的问题，并优化旧小窗退出与新视频起播的切换速度。\n  - 修复在应用内画中画中点击暂停后仍自动恢复播放的问题。\n  - 修复未开启后台播放时，画中画播放期间锁屏未自动暂停的问题（普通返回桌面/切换 App 仍保持小窗播放）。\n- **构建与发布规范**：\n  - 统一未签名 Release IPA 的默认 Bundle ID 为 `com.rayc.cilicili`。\n\n### 📦 未签名 IPA 信息\n- **Bundle ID**：`com.rayc.cilicili`\n- **版本**：`1.1.7 (230)…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.7/bili-release-unsigned.ipa",
           "size": 25017751
-        },
-        {
-          "version": "1.1.6",
-          "date": "2026-11-19T21:24:27Z",
-          "localizedDescription": "## 更新内容（1.1.5 → 1.1.6）\n\n• **原生播放底层转正与手感优化**：正式采用系统原生 `AVPlayerViewController` 底座配合通透液态玻璃自绘控件，优化横向滑动调进度响应与松手出帧速度，统一手动全屏、重力横屏与系统画中画衔接体验。\n• **弹幕架构收敛与旋转稳定性修复**：点播由原生 `AVSynchronizedLayer` 同步驱动、直播由 `Metal` 渲染并彻底移除第三方 `DanmakuKit` 依赖；解决横竖屏旋转时弹幕闪烁、位置偏移与清晰度切换闪退问题，新增大会员渐变彩色弹幕及「同屏弹幕上限」设置。\n• **杜比视界与 HDR 播放精简**：移除旧版「杜比视界渲染」开关与双层叠加播放器，统一交由系统原生高动态范围输出配合内置防过曝兼容处理，避免额外功耗与画中画/全屏割裂。\n• **底栏动效与评论弹窗细节**：彻底修复二级页面返回一级页面时底部 TabBar 闪现及滚动最小化失效问题；新增「评论弹窗不展开到最大高度」开关，保持更舒适的阅读视野。\n\n--------\n\n安装说明：附件为未签名 IPA（`1.1.6` Build `218`），需自行签名后安装。",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v1.1.6/bili-release-unsigned.ipa",
-          "size": 24747937
         }
       ]
     },
@@ -874,16 +874,23 @@
       "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=542fc66f452a",
       "tintColor": "#49a2f5",
-      "size": 29162122,
+      "size": 34237463,
       "versions": [
+        {
+          "version": "1.0.51",
+          "date": "2026-11-30T17:52:41Z",
+          "localizedDescription": "**评论**\n\n- 评论详情（楼内）重做打开过程：直接停在要看的那条，不再先抽动再跳位置，点得早也一样；从「相关回复」点进较后面的楼层时，可以往上翻看前面的回复。\n- 楼内滚动更顺：表情图片没到时先占好位置，短评论不再反复计算「展开」。\n- 「展开更多评论」按官方位置放进评论列表里，点一下就地展开，不再跳页。\n- 粉丝装扮卡与序号不再叠在一起；收藏集装扮按官方的样子显示勋章和序号。\n- 评论详情去掉下拉刷新。\n- 点赞、点踩、分享、回复换成同一套图标；「置顶」与正文同一行；回复预览显示表情图片；「展开」和文字同一行；评论字号跟随应用字体设置。\n- 滚动、按压时，名字、点赞图标不再从别的行掉下来。\n\n**播放**\n\n- 弹幕设置加「弹幕速度」，0.5 到 2 倍。\n- 双击中间始终是暂停或播放：快进、快退之后接着双击中间，不再被算成继续跳。\n- 双击快进、快退之后，隔开的单击不再当成继续跳。\n- 长按倍速的提示换成半透明的细胶囊；视频页按钮行跟着界面缩放。\n- 充电专属视频可以从简介或播放失败处去充电，充完自动刷新。\n- 后台没有东西在播时放开音频，不再和别的设备抢耳机；后台打开的视频等回到前台再播。\n\n**直播间**\n\n- 「更多」里加「弹幕设置」，弹幕的大小、速度、区域可以在直播间里直接调。\n- 竖屏直播铺满画面，聊天不再盖在中间那条画面上。\n- 聊天和输入条重做：连续开合键盘时整块一起升降，聊天不再变空白、不再一行行抽动。\n- 赛事直播间的「选手评分」显示选中的比赛。\n\n**动态与首页**\n\n- 修复动态页偶尔一直转圈、整页空白。\n- 修复推荐里「上次看到这里」前面空出一格。\n- 动态回到后台再回来停在原来的位置；有新动态时，下拉和再点一次底栏都能刷出来。\n- 动态详情、动态首页、收藏、直播等标签页可以左右滑动切换，点标签不再抽动。\n- 首页搜索页的打开、关闭动画重做：…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.51/LiLite-1.0.51-unsigned.ipa",
+          "size": 34237463,
+          "buildVersion": "76",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.50",
           "date": "2026-11-29T10:12:39Z",
           "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片…",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
-          "size": 29162122,
-          "buildVersion": "75",
-          "minOSVersion": "17.0"
+          "size": 29162122
         },
         {
           "version": "1.0.49",
@@ -891,13 +898,6 @@
           "localizedDescription": "**弹窗与输入栏动画**\n\n- 弹幕栏、评论输入面板、竖屏视频的弹幕栏和直播间输入栏的开合重做：跟着键盘从屏幕底边升起、一起落下，背后的页面和画面不再被推动。\n- 弹幕样式、表情、更多面板与键盘互换时，输入栏留在原处；键盘滑下露出面板，滑上盖住。\n- 修复评论面板关闭时先往上跳一下的问题。\n- 全屏「更多」侧边抽屉关闭时滑出，不再一帧消失；退出全屏时画面不再黑一下。\n- 应用内小窗关闭时缩小淡出；点弹幕弹出的操作条加上弹出、收回动画。\n\n**点按**\n\n- 修复「弹幕样式」等图标按钮点好几次才有反应的问题：整个按钮都能点，其他同类按钮的点击区一并扩大。\n- 竖屏视频底部的「发个弹幕」整条可点。\n\n**我的**\n\n- 头像上移到顶部，上滑时收进灵动岛，名字收成顶栏标题；下拉刷新的圆环画在头像四周。\n- 观看记录、收藏等卡片重新排版。四个快捷按钮拆掉：历史和收藏从各自卡片进入，稍后再看和离线缓存移到「资料库」。\n- 顶部「我的」标题去掉。\n\n**其他**\n\n- 加回「滚动时隐藏发评论按钮」开关（设置 › 评论设置）。\n- 修复番剧播放特别篇时，「选集」只列出特别篇、没有正片，以及列表滚动时被拉回的问题。\n- 修复专栏、音乐详情正文贴着屏幕边的问题。\n- 动态附加卡片按内容定高，不再多出空白。\n- 下拉刷新圆环的颜色跟随主题色。\n- iPhone Duo：「我的」页适配外屏和展开布局；展开横屏时动态页顶栏去掉多余空白。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
           "size": 29023476
-        },
-        {
-          "version": "1.0.48",
-          "date": "2026-11-29T02:18:38Z",
-          "localizedDescription": "**下拉刷新**\n\n- 全部页面的下拉刷新换成新动画：圆环随手指一点点画满，触发后变成带渐变尾巴的旋转弧，刷新完成画出对勾再收回。开启「减弱动态效果」时不旋转。\n- 调整首页「再点一次标签刷新」的判断，应对切到后台再回来时首页自动回顶、刷新的问题。\n\n**一键三连**\n\n- 长按点赞的三连特效重做：点赞、投币、收藏外同时画出渐变进度环，震动逐级加强；三连成功时光点迸发，中途松手圆环回缩。\n- 修复一键三连提示「账号异常,操作失败」而不成功的问题。\n- 三连成功改用轻提示，不再弹框。\n- 未登录时视频页也显示收藏按钮。\n\n**播放列表**\n\n- 稍后再看、收藏夹、UP 主「播放全部」、排行榜的播放列表改为普通页面，可用系统手势返回。\n- 底部的播放列表栏改用系统底部工具栏；展开的列表用系统动画弹出，标题、排序、收藏和分享放在导航栏。\n\n**动态**\n\n- 修复带按钮的附加卡片（如游戏卡的「进入」）多出一张空卡片的问题，按钮移到卡片右侧。\n\n**iPhone Duo**\n\n- 修复从稍后再看等播放列表进入视频时，状态栏跳到屏幕顶部的问题。\n- 各种弹出面板统一为横排栏，内容不再有的被侧边裁掉、有的不裁。\n- 直播间背景不再铺到侧边状态栏后面；开启「播放画面延伸到屏幕边缘」时，内容不再钻到侧边栏下面。\n- 动态页分类栏按标题宽度收缩并居中；展开横屏时，筛选、话题、发动态按钮移到侧边栏，顶栏与卡片对齐。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.48/LiLite-1.0.48-unsigned.ipa",
-          "size": 28925740
         }
       ]
     },
@@ -1245,16 +1245,23 @@
       "localizedDescription": "ServerBox - high performance server toolbox app & server written in Flutter & Rust.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.lollipopkit.toolbox.png?v=9ac4188436ba",
       "tintColor": "#e0695e",
-      "size": 52388975,
+      "size": 50438132,
       "versions": [
+        {
+          "version": "1.0.1986",
+          "date": "2026-11-30T16:39:41Z",
+          "localizedDescription": "### Added\n\n- **Status tab:** the Server tab becomes the Status tab, listing servers and standalone BMCs together, with search, sorting, bulk selection and an automatic density that fits as many cards as the window shows.\n- **Standalone BMCs:** add a BMC without a server, see its power, health and sensors on a card, power it on from there, and keep it in backups and shares.\n- **Several SSH keys per server**, tried in the order you choose; a key that cannot be loaded no longer stops the others, and password or agent authentication still follows.\n- **Linux `.deb`, `.rpm` and portable `.tar.gz`** downloads next to the AppImage, and Windows installation through Scoop.\n- The Gruvbox themes in the theme store.\n- A server setting for the maximum number of connection retries.\n\n### Changed\n\n- The ba…",
+          "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1986/ServerBox_v1.0.1986_NoSign.ipa",
+          "size": 50438132,
+          "buildVersion": "1986",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.1962",
           "date": "2026-11-23T10:05:23Z",
           "localizedDescription": "### Added\n\n- **MCP server in the app and on Monitor:** expose ServerBox hosts and settings through a local MCP server in the app, and expose an authenticated MCP endpoint on Monitor with scoped API tokens and per-IP / per-token rate limiting.\n- **Expanded BMC (Redfish) management:** read and clear event logs, inspect drives and predictive failure status, set boot device overrides, mount or eject virtual media, and toggle the locator LED.\n- **SSH agent and jump-host multiplexing:** authenticate using keys from the system `ssh-agent`, forward the agent to terminal sessions, and connect through a jump host's existing OpenSSH ControlMaster.\n- **Agent secret redaction:** automatically redact sensitive tokens, keys and passwords before the Agent sends context to a model.\n- **Monitor fallback add…",
           "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1962/ServerBox_v1.0.1962_NoSign.ipa",
-          "size": 52388975,
-          "buildVersion": "1962",
-          "minOSVersion": "15.0"
+          "size": 52388975
         },
         {
           "version": "1.0.1925",
@@ -1262,13 +1269,6 @@
           "localizedDescription": "### Before you upgrade\n\n- **Usage analytics are removed**, along with the Full diagnostics level. Installations set to Full now use Basic, which uploads only errors and crashes.\n- **Monitor v0.4.0 uses a single account and signs in with a password only.** Signing in grants the permissions of the system account Monitor runs as; roles, per-feature permissions, file roots and read-only mode are removed. On upgrade, the oldest admin account is kept and other accounts' tasks, memory and desk data move to it. ServerBox no longer asks for a username, and offers to update Monitors older than v0.4.0 before signing in.\n- **Self-signed Monitor certificates are trusted once by fingerprint.** The \"ignore certificate\" toggle is replaced by SHA-256 fingerprint pinning: the first connection prompts you to…",
           "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1925/ServerBox_v1.0.1925_NoSign.ipa",
           "size": 49970752
-        },
-        {
-          "version": "1.0.1856",
-          "date": "2026-11-01T07:33:37Z",
-          "localizedDescription": "### Added\n\n- **Every block device in the server details:** the disk dialog lists all disks and partitions, including unmounted and blank disks, with model, size, type, connection and file system. Also in the Monitor panel (agent v0.3.0). Linux only.\n- **Android:** a redesigned home-screen widget that can be resized and shows more as it grows; Home-screen shortcuts to a server; a Quick Settings tile for sessions; share text and files from other apps into a snippet or a server; keyboard shortcuts; the app's language in system settings; and widget previews in the launcher.\n- **Editing files on Monitor-only servers and this device,** as on SSH servers. A file that changed on the server since it was opened is not overwritten without asking.\n- Persian (فارسی), the first right-to-left language.\n\n…",
-          "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1856/ServerBox_v1.0.1856_NoSign.ipa",
-          "size": 46255780
         }
       ]
     },
