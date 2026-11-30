@@ -413,15 +413,6 @@
     "size": 25470044,
     "source_repo": "Rone89/cilicili"
   },
-  "FrizzleM/SideInstaller@2.2.0": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.2.0",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 11642855,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "lwh0630/TokenBar@1.2.14": {
     "bundleIdentifier": "dev.tokenbar.app",
     "displayName": "TokenBar",
@@ -466,15 +457,6 @@
     "minOSVersion": "15.0",
     "size": 30376353,
     "source_repo": "Predidit/Kazumi"
-  },
-  "EhPanda-Team/EhPanda@3.1.0": {
-    "bundleIdentifier": "app.ehpanda.beta",
-    "displayName": "EhPanda Beta",
-    "version": "3.1.0",
-    "build": "166",
-    "minOSVersion": "27.0",
-    "size": 20848432,
-    "source_repo": "EhPanda-Team/EhPanda"
   },
   "czy0729/Bangumi@8.42.3": {
     "bundleIdentifier": "tv.bangumi.czy0729",
@@ -565,5 +547,23 @@
     "minOSVersion": "16.0",
     "size": 100153769,
     "source_repo": "Re13orn/IPA-Decrypt"
+  },
+  "FrizzleM/SideInstaller@2.3.0": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.3.0",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 11924303,
+    "source_repo": "FrizzleM/SideInstaller"
+  },
+  "EhPanda-Team/EhPanda@3.1.0-beta.1": {
+    "bundleIdentifier": "app.ehpanda.beta",
+    "displayName": "EhPanda Beta",
+    "version": "3.1.0",
+    "build": "169",
+    "minOSVersion": "27.0",
+    "size": 21024154,
+    "source_repo": "EhPanda-Team/EhPanda"
   }
 }
