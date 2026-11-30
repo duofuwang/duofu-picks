@@ -254,6 +254,10 @@
       "subtitle": "SwiftUI 原生音乐播放器「雲の音」"
     },
     {
+      "repo": "Wow-CaiCai/Coda",
+      "subtitle": "原生 SwiftUI 音乐客户端，一个界面里搜网易云 / QQ / 酷狗 / 汽水音乐"
+    },
+    {
       "repo": "pounat/absorb",
       "subtitle": "Audiobookshelf 有声书客户端",
       "includePrereleases": true

@@ -98,15 +98,6 @@
     "size": 4604223,
     "source_repo": "YangJiiii/3105"
   },
-  "weiran/Hackers@5.6.0+170": {
-    "bundleIdentifier": "com.weiranzhang.Hackers",
-    "displayName": "Hackers",
-    "version": "5.6.0",
-    "build": "170",
-    "minOSVersion": "26.0",
-    "size": 8938581,
-    "source_repo": "weiran/Hackers"
-  },
   "yattee/yattee@2.0.0-259": {
     "bundleIdentifier": "stream.yattee.app",
     "displayName": "Yattee",
@@ -332,15 +323,6 @@
     "size": 4329117,
     "source_repo": "wszqkzqk/PvZ-Portable"
   },
-  "deretame/Breeze@3.1.0": {
-    "bundleIdentifier": "com.zephyr.breeze",
-    "displayName": "Breeze",
-    "version": "3.1.0",
-    "build": "2226",
-    "minOSVersion": "15.0",
-    "size": 27861953,
-    "source_repo": "deretame/Breeze"
-  },
   "Termix-SSH/Mobile@2.1.0": {
     "bundleIdentifier": "com.karmaa.termix",
     "displayName": "Termix",
@@ -349,15 +331,6 @@
     "minOSVersion": "16.4",
     "size": 56987981,
     "source_repo": "Termix-SSH/Mobile"
-  },
-  "Chevey339/kelivo@1.3.7": {
-    "bundleIdentifier": "psyche.kelivo",
-    "displayName": "Kelivo",
-    "version": "1.3.7",
-    "build": "89",
-    "minOSVersion": "15.0",
-    "size": 49630149,
-    "source_repo": "Chevey339/kelivo"
   },
   "missuo/kumone@0.3.38": {
     "bundleIdentifier": "sb.moe.kumone-ios",
@@ -494,24 +467,6 @@
     "size": 48935599,
     "source_repo": "pounat/absorb"
   },
-  "Reukix/Reloc@1.0.7": {
-    "bundleIdentifier": "dev.reloc.ios",
-    "displayName": "Reloc",
-    "version": "1.0.7",
-    "build": "8",
-    "minOSVersion": "16.0",
-    "size": 4749498,
-    "source_repo": "Reukix/Reloc"
-  },
-  "mirazbakis/AltLoad@1.9.0": {
-    "bundleIdentifier": "com.mirazbakis.altload",
-    "displayName": "AltLoad",
-    "version": "1.9.0",
-    "build": "16",
-    "minOSVersion": "18.0",
-    "size": 13320571,
-    "source_repo": "mirazbakis/AltLoad"
-  },
   "liuliuya2333/LiLite@1.0.50": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
@@ -557,13 +512,58 @@
     "size": 11924303,
     "source_repo": "FrizzleM/SideInstaller"
   },
-  "EhPanda-Team/EhPanda@3.1.0-beta.1": {
-    "bundleIdentifier": "app.ehpanda.beta",
-    "displayName": "EhPanda Beta",
+  "mirazbakis/AltLoad@2.0.0": {
+    "bundleIdentifier": "com.mirazbakis.altload",
+    "displayName": "AltLoad",
+    "version": "2.0.0",
+    "build": "17",
+    "minOSVersion": "17.4",
+    "size": 13689198,
+    "source_repo": "mirazbakis/AltLoad"
+  },
+  "weiran/Hackers@5.6.3+173": {
+    "bundleIdentifier": "com.weiranzhang.Hackers",
+    "displayName": "Hackers",
+    "version": "5.6.3",
+    "build": "173",
+    "minOSVersion": "26.0",
+    "size": 11419473,
+    "source_repo": "weiran/Hackers"
+  },
+  "Chevey339/kelivo@1.3.8": {
+    "bundleIdentifier": "psyche.kelivo",
+    "displayName": "Kelivo",
+    "version": "1.3.8",
+    "build": "91",
+    "minOSVersion": "15.0",
+    "size": 53738899,
+    "source_repo": "Chevey339/kelivo"
+  },
+  "deretame/Breeze@3.1.1": {
+    "bundleIdentifier": "com.zephyr.breeze",
+    "displayName": "Breeze",
+    "version": "3.1.1",
+    "build": "2226",
+    "minOSVersion": "15.0",
+    "size": 27816907,
+    "source_repo": "deretame/Breeze"
+  },
+  "EhPanda-Team/EhPanda@3.1.0": {
+    "bundleIdentifier": "app.ehpanda",
+    "displayName": "EhPanda",
     "version": "3.1.0",
-    "build": "169",
+    "build": "170",
     "minOSVersion": "27.0",
-    "size": 21024154,
+    "size": 21045449,
     "source_repo": "EhPanda-Team/EhPanda"
+  },
+  "Wow-CaiCai/Coda@0.1.4": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "displayName": "Coda",
+    "version": "0.1.4",
+    "build": "8",
+    "minOSVersion": "16.0",
+    "size": 8940737,
+    "source_repo": "Wow-CaiCai/Coda"
   }
 }
