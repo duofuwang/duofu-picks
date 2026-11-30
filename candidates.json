@@ -545,6 +545,41 @@
       ]
     },
     {
+      "name": "IPA 解密",
+      "bundleIdentifier": "local.ipalab.app",
+      "developerName": "Re13orn",
+      "subtitle": "下载并解密 App Store / TestFlight 的 IPA，可回溯历史版本",
+      "localizedDescription": "Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.",
+      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/local.ipalab.app.png?v=250fad603a27",
+      "tintColor": "#6259b2",
+      "size": 100153769,
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-29T12:08:07Z",
+          "localizedDescription": "# IPA Decrypt · iOS 1.1.1 / macOS 1.2.0\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic executable memory and addressing the known permission-switch crash path in #3 and startup failure in #4.\n- Bundle and verify seven pinned native resources; first sign-in no longer extracts them from an Apple restore image on the device.\n- Distinguish missing, corrupt or unreadable resources and individual SAP setup/signing failures.\n\nThe maintainer confirmed successful sign-in in iAppVM. Cold-start resource loading, no-account provisioning, SAP signing, executable-memory denial regression and package checks passed. The original LCSign / TrollStore device configurations, downloads and decryption still require separate acceptance.\n\n## 中文\n\n…",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.1/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
+          "size": 100153769,
+          "buildVersion": "11",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-29T01:35:47Z",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.0 / iOS 1.1.0\n\nBoth apps now support English, Simplified Chinese, and System Default.\n\n- Switch in Mac Settings (⌘,) or iOS Apple Account → Interface Language.\n- The interface updates immediately and remembers your choice. Reopen the app to update system menus and dialogs.\n- Covers search, app details, historical versions, account verification, downloads, credential management, and extraction.\n- Language changes preserve your search, form inputs, selected accounts, Store region, and running tasks.\n\n两端新增中英文切换：Mac 在设置（⌘,），iOS 在 Apple 账户 → 界面语言中选择。支持即时更新、记忆偏好与跟随系统；系统菜单与窗口在重新打开 App 后更新。覆盖搜索、应用详情、历史版本、账户验证、下载、凭据管理及提取流程。\n\n**Downloads / 下载**\n\n- `IPA-Decrypt-macOS-1.2.0-arm64.dmg` — Apple Silicon, macOS 15+. Ad-hoc signed; not notarized.\n- `IPA-Decrypt-iOS-1.1.0-unsigned.…",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.0/IPA-Decrypt-iOS-1.1.0-unsigned.ipa",
+          "size": 47695492
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-11-28T20:13:38Z",
+          "localizedDescription": "# IPA 解密：iOS 1.0.6\n\n针对 [#3](https://github.com/Re13orn/IPA-Decrypt/issues/3) 报告的登录崩溃，增强设备证明引擎的运行环境预检。\n\n- 在实际写入内存后检查执行权限，并验证重复写入与权限切换，补全原先仅检查空白内存的预检。\n- App Store 登录、下载、获取授权及历史版本操作在启动引擎前统一检查；不支持时停止操作并显示诊断。\n- 重建双平台 iOS 原生组件，新增权限拒绝与资源清理测试。\n\n**范围说明**：本次针对系统拒绝执行内存时的已知闪退路径进行提前拦截，不授予 JIT 权限，也不保证受限环境能完成 App Store 登录。本地 IPA 和凭据处理仍可用。反馈中的 iPhone 16 Pro Max / iOS 27.0.1 真机尚待回测。\n\n**下载**：`IPA-Decrypt-iOS-1.0.6-unsigned.ipa`，iOS 16+，安装前需有效签名。附件含源码与 SHA256SUMS。\n\nMac 沿用 [1.1.0 安装包](https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.1.0/IPA-Decrypt-macOS-1.1.0-arm64.dmg)。\n\n已通过原生组件重建、真机 Release 构建、安装资源与离线回归检查；实际 ARM64 引擎自检在 iOS 26.3 模拟器上通过，未使用真实账户或网络请求。",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.1.2/IPA-Decrypt-iOS-1.0.6-unsigned.ipa",
+          "size": 47620103
+        }
+      ]
+    },
+    {
       "name": "iSH",
       "bundleIdentifier": "app.ish.iSH",
       "developerName": "ish-app",

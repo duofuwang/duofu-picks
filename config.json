@@ -178,6 +178,12 @@
       "subtitle": "在 iOS 27 设备上纯端侧安装 SideStore"
     },
     {
+      "repo": "Re13orn/IPA-Decrypt",
+      "subtitle": "下载并解密 App Store / TestFlight 的 IPA，可回溯历史版本",
+      "asset": "^IPA-Decrypt-iOS-.*\\.ipa$",
+      "versionFrom": "asset"
+    },
+    {
       "repo": "OnionBrowser/OnionBrowser",
       "subtitle": "基于 Tor 的隐私浏览器"
     },

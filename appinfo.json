@@ -556,5 +556,14 @@
     "minOSVersion": "14.0",
     "size": 21983825,
     "source_repo": "CyrilPeng/Venera-Next"
+  },
+  "Re13orn/IPA-Decrypt@1.1.1": {
+    "bundleIdentifier": "local.ipalab.app",
+    "displayName": "IPA 解密",
+    "version": "1.1.1",
+    "build": "11",
+    "minOSVersion": "16.0",
+    "size": 100153769,
+    "source_repo": "Re13orn/IPA-Decrypt"
   }
 }
