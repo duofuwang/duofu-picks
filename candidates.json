@@ -209,16 +209,23 @@
       "localizedDescription": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.zephyr.breeze.png?v=796a11be77ae",
       "tintColor": "#e22e2e",
-      "size": 27816907,
+      "size": 27840901,
       "versions": [
+        {
+          "version": "3.1.2",
+          "date": "2026-12-01T15:26:28Z",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.2]\n\n### 功能更新\n\n- 手机端书架筛选新增「网格列数」设置，支持选择自动或固定每行 2 / 3 / 4 / 5 列\n- 阅读器章节选择弹窗支持点击遮罩关闭，手机端支持下滑关闭\n\n### 修复\n\n- 修复开启插件同步后导致同步失败的问题\n- 修复搜索图源选择与聚合搜索中仍显示已禁用插件的问题\n- 修复阅读器顶栏返回按钮缺失的问题\n- 修复平板端侧边导航栏未避开顶部状态栏安全区的问题\n- 修复底部安全区重复留白及插件商店、评论区底部背景未铺到底的问题\n- 修复漫画详情页元数据标签胶囊与可点击标签高度未对齐的问题\n\n### 优化\n\n- 移动端界面接入按屏幕尺寸自适应的字号、图标与控件尺度，改善观感与触控体验\n\n### ui调整\n\n- 统一首页、云收藏与书架的顶栏及下划线标签栏样式，并对调发现页顶部搜索与排序按钮位置\n\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.2.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/windows-installer-v3.1.2.exe) |\n| **macOS** | [Breeze-macOS-v3.1.2.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-macOS-v3.1.2.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.2.apk](https://github.com/breeze-projec…",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+          "size": 27840901,
+          "buildVersion": "2226",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.1.1",
           "date": "2026-11-30T09:52:33Z",
           "localizedDescription": "## 📝 更新日志\n## [v3.1.1]\n\n### 功能更新\n\n- 书架文件夹支持显示封面，默认使用最新加入的漫画封面，也可手动从文件夹内挑选封面\n- 书架筛选新增「不显示文件夹」开关，开启后可直接平铺展示所有漫画\n- 搜索历史支持按当前输入内容实时模糊过滤（支持忽略大小写与简繁匹配）\n- 新增评论区屏蔽词功能，可在设置中添加关键词，自动过滤包含屏蔽词的评论与楼中楼回复\n- 完善云同步功能：\n  - 优化设置同步逻辑\n  - 支持自定义同步密钥，并在密钥不匹配时给出提示与手动覆盖确认\n  - 调整手上上传下载逻辑，调整为与自动同步逻辑一致\n  - 已读章节状态纳入云同步\n\n### 修复\n\n- 修复部分 32 位安卓设备无法正常使用的问题\n- 修复移动端滚动条无法直接拖动的问题\n- 修复进入书架子文件夹后返回上级目录时滚动位置重置的问题\n- 修复书架文件夹未将子文件夹内的漫画计入总数的问题\n- 修复部分情况下自动同步触发异常报错的问题\n\n### 优化\n\n- 优化性能\n- 优化首页与云收藏页切换漫画源的交互体验（窄屏支持右下角浮空胶囊滑动快切与自动隐藏，宽屏顶栏展示漫画源图标）\n- 优化搜索历史、弹出菜单、悬浮操作按钮与插件卡片的交互细节与多端适配\n\n### ui调整\n\n- 修改ui样式\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.1.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/windows-installer-v3.1.1.exe) |\n| **macOS** | [Breeze-macOS-v3.1.1.dmg](https://gith…",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
-          "size": 27816907,
-          "buildVersion": "2226",
-          "minOSVersion": "15.0"
+          "size": 27816907
         },
         {
           "version": "3.1.0",
@@ -226,13 +233,6 @@
           "localizedDescription": "## 📝 更新日志\r\n## [v3.1.0]\r\n\r\n### 功能更新\r\n\r\n- 添加鸿蒙（HarmonyOS NEXT）支持\r\n- 添加导入外部漫画功能，支持文件夹与 CBZ / CBR / CB7 / CBT 等压缩包\r\n- 编辑已下载漫画时支持导入章节与图片、编辑分卷\r\n- 外观设置新增「漫画详情页」样式，可分别隐藏点赞、评论、本地收藏与云收藏按钮\r\n- 新增显示滚动条与滚动条常驻开关\r\n- 同步设置支持自定义自动同步间隔\r\n- 阅读设置新增「条漫放大后连续滚动」实验性开关 by [0kitasan](https://github.com/0kitasan)\r\n\r\n### 修复\r\n\r\n- 修复书架文件夹的漫画数量不随来源筛选变化的问题\r\n- 修复下载任务重启后进度丢失的问题\r\n- 修复不包含下载内容的备份无法导入的问题\r\n\r\n### 优化\r\n\r\n- 优化插件启动速度\r\n- 优化内存占用\r\n\r\n### ui调整\r\n\r\n- 调整部分ui样式\r\n\r\n### 杂项\r\n\r\n- 数据存储全面迁移到 SQLite\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.1.0.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/windows-installer-v3.1.0.exe) |\r\n| **macOS** | [Breeze-macOS-v3.1.0.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-macOS-v3.1.0.dmg) |\r…",
           "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.0/Breeze-iOS-v3.1.0.ipa",
           "size": 27861953
-        },
-        {
-          "version": "3.0.38",
-          "date": "2026-11-15T09:03:41Z",
-          "localizedDescription": "## 📝 更新日志\r\n## [v3.0.38]\r\n\r\n### 功能更新\r\n\r\n- 添加编辑已下载漫画的功能\r\n- 添加章节已读标记\r\n- 移动端阅读新增「横屏自动双页」功能\r\n- 新增「内网拦截」开关\r\n- 更新弹窗支持「一周内不再提醒」\r\n- 新增「显示搜索书签」开关\r\n- 追更与更新日志新增 NEW 提示\r\n- 插件筛选面板新增下拉框支持\r\n- 添加doh支持\r\n- 网络层支持域名前置（IP 直连 / SNI 绕过）与 ECH，改善部分图源的连通性 with [daiwenwen3](https://github.com/daiwenwen3)\r\n\r\n### 修复\r\n\r\n- 修复导入漫画时失败的问题\r\n\r\n### 优化\r\n\r\n- 优化部分性能\r\n- 调整部分文本与ui样式\r\n\r\n### 杂项\r\n\r\n- 重做Windows安装器\r\n\r\n---\r\n\r\n### 📦 推荐下载\r\n| 平台 | 下载链接 |\r\n| :--- | :--- |\r\n| **Windows** | [windows-installer-v3.0.38.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/windows-installer-v3.0.38.exe) |\r\n| **macOS** | [Breeze-macOS-v3.0.38.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-macOS-v3.0.38.dmg) |\r\n| **Android** | [app-arm64-v8a-release-v3.0.38.apk](https://github.com/breeze-pro…",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.0.38/Breeze-iOS-v3.0.38.ipa",
-          "size": 27173399
         }
       ]
     },
@@ -349,16 +349,23 @@
       "localizedDescription": "crate: run Linux VMs on iPhone and iPad",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.amendez.crate.png?v=5c995a62cd1c",
       "tintColor": "#2a8bf5",
-      "size": 13636890,
+      "size": 16333812,
       "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-01T08:52:16Z",
+          "localizedDescription": "## What's new\n\n- **Vulkan on the GPU:** a VM's Vulkan programs now run on the iPhone's or iPad's GPU, through Venus on KosmicKrisp, Mesa's Vulkan driver for Metal, on an A14 or M1 and later. Their frames reach the desktop without a copy on the CPU. SuperTuxKart races at over 100 frames a second on an iPad Pro, and Blender's viewport draws on the GPU: [installing Blender](https://oneamendez.github.io/crate/guides/blender/).\n- **Per-VM setting:** each VM's settings have **Vulkan on the GPU**. Debian 13 VMs start with it off, since Debian's Mesa can't show GPU Vulkan in a window yet; the rest start with it on. **Settings › Graphics** picks KosmicKrisp or MoltenVK.\n- **The images:** today's images carry Mesa's Venus driver: Ubuntu 26.04 with Mesa 26.2, and Arch Linux ARM with `vulkan-virtio`. …",
+          "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.0/crate-unsigned.ipa",
+          "size": 16333812,
+          "buildVersion": "7",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.5",
           "date": "2026-11-16T00:28:19Z",
           "localizedDescription": "## What's new\n\n- **More memory sizes:** pick 2, 10 or 12 GB for a VM, beside 4, 6 and 8, when you install it or in its settings. On an iPad Pro with 16 GB, 10 and 12 GB are given in full. iPhones let crate use about 6 GB, so there a VM gets at most about 4 GB whatever you pick. A 2 GB VM leaves the most room for the desktop and apps: it kept Ubuntu running Chrome and YouTube on an iPhone 16.\n\ncrate v0.1.5 for iPhone and iPad, unsigned: sign it with your own Apple account, then install it. [INSTALL.md](https://github.com/oneamendez/crate-ios/blob/v0.1.5/INSTALL.md) has the steps, and a request to paste into Claude Code, which does them for you.\n\nBuilt from d3289faf94777da9fd35f4d0250568d87e8c29e3 with crate v0.1.1 and frameworks-2026.11.14, each attested. To check where this IPA came from: …",
           "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.1.5/crate-unsigned.ipa",
-          "size": 13636890,
-          "buildVersion": "6",
-          "minOSVersion": "18.0"
+          "size": 13636890
         },
         {
           "version": "0.1.4",
@@ -366,13 +373,6 @@
           "localizedDescription": "## What's new\n\n- **External monitor:** a connected monitor shows the VM's desktop at the monitor's resolution, and the iPhone or iPad becomes its trackpad. GNOME may need its resolution set in Settings → Displays to fill the monitor.\n- **Mouse and trackpad on iPad:** the wheel scrolls, the pointer follows the mouse, and right and middle click work.\n- **Disk size:** pick a VM's disk size when you install it, from 16 GB up to what your device holds.\n- **Memory setting:** change a VM's memory limit in its settings, on every device.\n- **Sturdier JIT:** turning JIT on waits for LocalDevVPN, tries again when you come back from it, and finds the Remote Pairing port if it isn't the usual one.\n- **Logs that survive a crash:** Export Logs includes the launch before, memory use is logged while a VM r…",
           "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.1.4/crate-unsigned.ipa",
           "size": 13636894
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-11-14T11:38:10Z",
-          "localizedDescription": "crate v0.1.3 for iPhone and iPad, unsigned: sign it with your own Apple account, then install it. [INSTALL.md](https://github.com/oneamendez/crate-ios/blob/v0.1.3/INSTALL.md) has the steps, and a request to paste into Claude Code, which does them for you.\n\nBuilt from 7c351b07262033e02548ad60b128d61e374dfe45 with crate v0.1.1 and frameworks-2026.11.14, each attested. To check where this IPA came from: `gh attestation verify crate-unsigned.ipa --repo oneamendez/crate-ios`\n\n    SHA-256 bb81053df316d8ac81cd896980cb7c76e9fe1e97329c31a859dcc724f9ef615d",
-          "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.1.3/crate-unsigned.ipa",
-          "size": 13587299
         }
       ]
     },
@@ -598,9 +598,9 @@
       "versions": [
         {
           "version": "1.1.1",
-          "date": "2026-11-29T12:08:07Z",
-          "localizedDescription": "# IPA Decrypt · iOS 1.1.1 / macOS 1.2.0\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic executable memory and addressing the known permission-switch crash path in #3 and startup failure in #4.\n- Bundle and verify seven pinned native resources; first sign-in no longer extracts them from an Apple restore image on the device.\n- Distinguish missing, corrupt or unreadable resources and individual SAP setup/signing failures.\n\nThe maintainer confirmed successful sign-in in iAppVM. Cold-start resource loading, no-account provisioning, SAP signing, executable-memory denial regression and package checks passed. The original LCSign / TrollStore device configurations, downloads and decryption still require separate acceptance.\n\n## 中文\n\n…",
-          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.1/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
+          "date": "2026-12-01T08:49:08Z",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.1 / iOS 1.1.1\n\n## macOS 1.2.1 (build 13)\n\n- Fix valid IPAs whose empty ZIP directory entries carry compressed metadata. The previous helper stopped with `zip: write to directory` after the FairPlay model had already matched and page decryption was ready.\n- Rewrite metadata-only directory entries while preserving the existing handling for regular files and empty directory markers.\n- Verified against matching local and TestFlight IMBX packages and an Xfinity package: all completed with `complete=true` and `plaintext_verified=true`.\n- Full Go tests, vet, race tests, the offline source suite, packaged-app signature checks and launch smoke tests pass.\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic exec…",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.2/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
           "size": 100153769,
           "buildVersion": "11",
           "minOSVersion": "16.0"
@@ -874,30 +874,30 @@
       "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=542fc66f452a",
       "tintColor": "#49a2f5",
-      "size": 34237463,
+      "size": 34670468,
       "versions": [
+        {
+          "version": "1.0.53",
+          "date": "2026-12-01T13:14:13Z",
+          "localizedDescription": "**播放**\n\n- 起播更快：画面和声音同时打开；画面出来之前不再弹控件，也不再闪上一个视频的画面和弹幕。\n- 详情页数据没到之前先显示灰块，到了一次换上；点开简介不再盖住下面的视频。\n- 长按倍速时，高帧率 4K 的画面不再落后于声音。\n- 新增音量均衡，按稿件自带的响度调整，默认关闭。\n- 视频页的点赞、不喜欢、投币、收藏、分享改成一排玻璃圆钮。\n- 竖屏视频：可以清屏，默认显示完整画面，不再放大裁切；「⋯」里可以选铺满（#17）。\n\n**列表与搜索**\n\n- 首页、分区、排行榜、收藏、历史、搜索结果、UP 主空间等统一成一套样式：封面上放时长、进度和角标，页签改成下划线。\n- 搜索结果按类型排版：番剧带评分和选集，用户带最近的视频，专栏标题两行。\n- 搜索结果里的特殊字符不再显示成代码。\n\n**离线缓存**\n\n- 全屏播放和在线使用同一套播放界面：更多、倍速、字幕、弹幕都有，旋转不再露白边。\n- 列表、缓存视频页、分组页重做，多选操作放到底栏，删除确认在按钮旁边。\n\n**直播**\n\n- 直播间和直播首页重做：页头、弹幕区、输入条、分区；竖屏直播铺满。\n\n**首页、动态与评论**\n\n- 推荐过滤可以按发布时间，首页卡片可以显示发布日期（默认关闭）；网页端推荐也能屏蔽竖屏视频。\n- 动态页顶部和两级标签重做，加了写动态按钮。\n- 评论可以按用户名正则屏蔽；评论设置、推荐过滤从返回键离开也会保存。\n\n**iOS 17、iOS 18**\n\n- 新增液态玻璃：底栏、导航栏按钮、搜索栏和播放器面板，样式参照 iOS 27。可以在「外观与布局」里关掉。\n- 列表边距、卡片、导航栏按钮和标题按 iOS 27 的位置重新对齐。\n- 首页返回时搜索框不再消失，底栏选中块不再停在上一个页签。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltS…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.53/LiLite-1.0.53-unsigned.ipa",
+          "size": 34670468,
+          "buildVersion": "78",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.52",
+          "date": "2026-11-30T22:51:54Z",
+          "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 Si…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
+          "size": 34346227
+        },
         {
           "version": "1.0.51",
           "date": "2026-11-30T17:52:41Z",
           "localizedDescription": "**评论**\n\n- 评论详情（楼内）重做打开过程：直接停在要看的那条，不再先抽动再跳位置，点得早也一样；从「相关回复」点进较后面的楼层时，可以往上翻看前面的回复。\n- 楼内滚动更顺：表情图片没到时先占好位置，短评论不再反复计算「展开」。\n- 「展开更多评论」按官方位置放进评论列表里，点一下就地展开，不再跳页。\n- 粉丝装扮卡与序号不再叠在一起；收藏集装扮按官方的样子显示勋章和序号。\n- 评论详情去掉下拉刷新。\n- 点赞、点踩、分享、回复换成同一套图标；「置顶」与正文同一行；回复预览显示表情图片；「展开」和文字同一行；评论字号跟随应用字体设置。\n- 滚动、按压时，名字、点赞图标不再从别的行掉下来。\n\n**播放**\n\n- 弹幕设置加「弹幕速度」，0.5 到 2 倍。\n- 双击中间始终是暂停或播放：快进、快退之后接着双击中间，不再被算成继续跳。\n- 双击快进、快退之后，隔开的单击不再当成继续跳。\n- 长按倍速的提示换成半透明的细胶囊；视频页按钮行跟着界面缩放。\n- 充电专属视频可以从简介或播放失败处去充电，充完自动刷新。\n- 后台没有东西在播时放开音频，不再和别的设备抢耳机；后台打开的视频等回到前台再播。\n\n**直播间**\n\n- 「更多」里加「弹幕设置」，弹幕的大小、速度、区域可以在直播间里直接调。\n- 竖屏直播铺满画面，聊天不再盖在中间那条画面上。\n- 聊天和输入条重做：连续开合键盘时整块一起升降，聊天不再变空白、不再一行行抽动。\n- 赛事直播间的「选手评分」显示选中的比赛。\n\n**动态与首页**\n\n- 修复动态页偶尔一直转圈、整页空白。\n- 修复推荐里「上次看到这里」前面空出一格。\n- 动态回到后台再回来停在原来的位置；有新动态时，下拉和再点一次底栏都能刷出来。\n- 动态详情、动态首页、收藏、直播等标签页可以左右滑动切换，点标签不再抽动。\n- 首页搜索页的打开、关闭动画重做：…",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.51/LiLite-1.0.51-unsigned.ipa",
-          "size": 34237463,
-          "buildVersion": "76",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.50",
-          "date": "2026-11-29T10:12:39Z",
-          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
-          "size": 29162122
-        },
-        {
-          "version": "1.0.49",
-          "date": "2026-11-29T06:00:22Z",
-          "localizedDescription": "**弹窗与输入栏动画**\n\n- 弹幕栏、评论输入面板、竖屏视频的弹幕栏和直播间输入栏的开合重做：跟着键盘从屏幕底边升起、一起落下，背后的页面和画面不再被推动。\n- 弹幕样式、表情、更多面板与键盘互换时，输入栏留在原处；键盘滑下露出面板，滑上盖住。\n- 修复评论面板关闭时先往上跳一下的问题。\n- 全屏「更多」侧边抽屉关闭时滑出，不再一帧消失；退出全屏时画面不再黑一下。\n- 应用内小窗关闭时缩小淡出；点弹幕弹出的操作条加上弹出、收回动画。\n\n**点按**\n\n- 修复「弹幕样式」等图标按钮点好几次才有反应的问题：整个按钮都能点，其他同类按钮的点击区一并扩大。\n- 竖屏视频底部的「发个弹幕」整条可点。\n\n**我的**\n\n- 头像上移到顶部，上滑时收进灵动岛，名字收成顶栏标题；下拉刷新的圆环画在头像四周。\n- 观看记录、收藏等卡片重新排版。四个快捷按钮拆掉：历史和收藏从各自卡片进入，稍后再看和离线缓存移到「资料库」。\n- 顶部「我的」标题去掉。\n\n**其他**\n\n- 加回「滚动时隐藏发评论按钮」开关（设置 › 评论设置）。\n- 修复番剧播放特别篇时，「选集」只列出特别篇、没有正片，以及列表滚动时被拉回的问题。\n- 修复专栏、音乐详情正文贴着屏幕边的问题。\n- 动态附加卡片按内容定高，不再多出空白。\n- 下拉刷新圆环的颜色跟随主题色。\n- iPhone Duo：「我的」页适配外屏和展开布局；展开横屏时动态页顶栏去掉多余空白。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
-          "size": 29023476
+          "size": 34237463
         }
       ]
     },
@@ -1154,14 +1154,14 @@
       "localizedDescription": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/org.provenance-emu.provenance.alpha.png?v=dbc8ca81dfc4",
       "tintColor": "#1899f5",
-      "size": 1199473038,
+      "size": 1200305438,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-11-30T11:37:20Z",
-          "localizedDescription": "## Alpha Build `9cd8b59`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`9cd8b59`](https://github.com/Provenance-Emu/Provenance/commit/9cd8b5945699e0aeb84176d471f05bdbc31b6eb1) |\n| **Built** | 2026-11-30 11:36 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/46396455736) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n9cd8b5945 feat: edit packaged skin controls and variants from the pause menu (#3890)\n631a2afad Use SkinKit controller clearance for clamshell layouts (#3889)\n44f152e52 [Agent] fix: address cheat menu review findings (#3876)\nd158a7b00 chore: au…",
+          "date": "2026-12-01T15:44:23Z",
+          "localizedDescription": "## Alpha Build `8007146`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`8007146`](https://github.com/Provenance-Emu/Provenance/commit/800714617ac383527df28aa9b4215495db7cc48a) |\n| **Built** | 2026-12-01 15:43 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/46650178828) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n800714617 Keep existing package PR CI when its merge result matches the update\n23f2426e6 Keep existing package PR CI when its merge result matches the update\n89874a9d2 Keep package update CI running across unrelated develop changes\n89d87d038 L…",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1199473038,
+          "size": 1200305438,
           "buildVersion": "11056",
           "minOSVersion": "17.0"
         }
@@ -1245,16 +1245,23 @@
       "localizedDescription": "ServerBox - high performance server toolbox app & server written in Flutter & Rust.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.lollipopkit.toolbox.png?v=9ac4188436ba",
       "tintColor": "#e0695e",
-      "size": 50438132,
+      "size": 50437895,
       "versions": [
+        {
+          "version": "1.0.1989",
+          "date": "2026-12-01T04:44:34Z",
+          "localizedDescription": "### Added\n\n- **Status tab:** the Server tab becomes the Status tab, listing servers and standalone BMCs together, with search, sorting, bulk selection and an automatic density that fits as many cards as the window shows.\n- **Standalone BMCs:** add a BMC without a server, see its power, health and sensors on a card, power it on from there, and keep it in backups and shares.\n- **Several SSH keys per server**, tried in the order you choose; a key that cannot be loaded no longer stops the others, and password or agent authentication still follows.\n- **Linux `.deb`, `.rpm` and portable `.tar.gz`** downloads next to the AppImage, and Windows installation through Scoop.\n- The Gruvbox themes in the theme store.\n- A server setting for the maximum number of connection retries.\n\n### Changed\n\n- The ba…",
+          "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1989/ServerBox_v1.0.1989_NoSign.ipa",
+          "size": 50437895,
+          "buildVersion": "1989",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.1986",
           "date": "2026-11-30T16:39:41Z",
-          "localizedDescription": "### Added\n\n- **Status tab:** the Server tab becomes the Status tab, listing servers and standalone BMCs together, with search, sorting, bulk selection and an automatic density that fits as many cards as the window shows.\n- **Standalone BMCs:** add a BMC without a server, see its power, health and sensors on a card, power it on from there, and keep it in backups and shares.\n- **Several SSH keys per server**, tried in the order you choose; a key that cannot be loaded no longer stops the others, and password or agent authentication still follows.\n- **Linux `.deb`, `.rpm` and portable `.tar.gz`** downloads next to the AppImage, and Windows installation through Scoop.\n- The Gruvbox themes in the theme store.\n- A server setting for the maximum number of connection retries.\n\n### Changed\n\n- The ba…",
+          "localizedDescription": "### Added\r\n\r\n- **Status tab:** the Server tab becomes the Status tab, listing servers and standalone BMCs together, with search, sorting, bulk selection and an automatic density that fits as many cards as the window shows.\r\n- **Standalone BMCs:** add a BMC without a server, see its power, health and sensors on a card, power it on from there, and keep it in backups and shares.\r\n- **Several SSH keys per server**, tried in the order you choose; a key that cannot be loaded no longer stops the others, and password or agent authentication still follows.\r\n- **Linux `.deb`, `.rpm` and portable `.tar.gz`** downloads next to the AppImage, and Windows installation through Scoop.\r\n- The Gruvbox themes in the theme store.\r\n- A server setting for the maximum number of connection retries.\r\n\r\n### Changed\r…",
           "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1986/ServerBox_v1.0.1986_NoSign.ipa",
-          "size": 50438132,
-          "buildVersion": "1986",
-          "minOSVersion": "15.0"
+          "size": 50438132
         },
         {
           "version": "1.0.1962",
@@ -1262,13 +1269,6 @@
           "localizedDescription": "### Added\n\n- **MCP server in the app and on Monitor:** expose ServerBox hosts and settings through a local MCP server in the app, and expose an authenticated MCP endpoint on Monitor with scoped API tokens and per-IP / per-token rate limiting.\n- **Expanded BMC (Redfish) management:** read and clear event logs, inspect drives and predictive failure status, set boot device overrides, mount or eject virtual media, and toggle the locator LED.\n- **SSH agent and jump-host multiplexing:** authenticate using keys from the system `ssh-agent`, forward the agent to terminal sessions, and connect through a jump host's existing OpenSSH ControlMaster.\n- **Agent secret redaction:** automatically redact sensitive tokens, keys and passwords before the Agent sends context to a model.\n- **Monitor fallback add…",
           "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1962/ServerBox_v1.0.1962_NoSign.ipa",
           "size": 52388975
-        },
-        {
-          "version": "1.0.1925",
-          "date": "2026-11-11T09:07:31Z",
-          "localizedDescription": "### Before you upgrade\n\n- **Usage analytics are removed**, along with the Full diagnostics level. Installations set to Full now use Basic, which uploads only errors and crashes.\n- **Monitor v0.4.0 uses a single account and signs in with a password only.** Signing in grants the permissions of the system account Monitor runs as; roles, per-feature permissions, file roots and read-only mode are removed. On upgrade, the oldest admin account is kept and other accounts' tasks, memory and desk data move to it. ServerBox no longer asks for a username, and offers to update Monitors older than v0.4.0 before signing in.\n- **Self-signed Monitor certificates are trusted once by fingerprint.** The \"ignore certificate\" toggle is replaced by SHA-256 fingerprint pinning: the first connection prompts you to…",
-          "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.1925/ServerBox_v1.0.1925_NoSign.ipa",
-          "size": 49970752
         }
       ]
     },
@@ -1280,16 +1280,23 @@
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.frizzlem.sideinstaller.png?v=88da5c621cdd",
       "tintColor": "#1243b2",
-      "size": 11924303,
+      "size": 11989802,
       "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "size": 11989802,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.3.0",
           "date": "2026-11-30T08:02:46Z",
           "localizedDescription": "# Added\n\n* Mobile Data Mode (beta). On mobile data without Wi-Fi, SideInstaller can still reach the iPhone through Airplane Mode: it tells you when to turn it on and off, and keeps the connection it opened. Wi-Fi stays the stable way.\n* Release notes in the app, under About and on the update banner (#173).\n* Routes from KML, GeoJSON, JSON, CSV and plain text files, not only GPX.\n* Pairing compatibility with Ksign, StosDebug and Auto Capture\n\n\n# Changed\n\n* From iOS 26.4, the developer disk image goes on as a cryptex, as StikDebug does, so Location spoofing and JIT work on newer iPhones.\n\n\n# Fixed\n\n* Connections on iOS 27.2 no longer cut each other off.\n* A steadier tunnel (jktcp 0.1.8).\n* Sideloaded StikDebug gets the pairing file where it reads it.\n* An install that has to pair no longer w…",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.3.0/SideInstaller.ipa",
-          "size": 11924303,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
+          "size": 11924303
         },
         {
           "version": "2.2.0",
@@ -1297,13 +1304,6 @@
           "localizedDescription": "# Added\n\n* JIT. Please keep SideInstaller in the background to keep JIT running\n* Sources. Add an AltStore-format source as an https link, an altstore:// or sidestore:// link, or a .json file. Thanks to @TinusTK (#143).\n* Shortcuts actions, such as location spoofing, app installing and app refreshing.\n* Pairing compatibility with ARMSX3\n\n\n# Fixed\n\n* Sign-in reports a current Mac again. 2.1.1 signed in as a Mac on macOS 10.15.7. Apple sometimes answers that Mac with a text-message code it never sends, or with -22410 or -23782. SideInstaller now signs in as the macOS 26.6 Mac it used up to 2.1.0, spelled \\\"Mac OS X\\\", and that Mac gets the code on trusted devices. The first sign-in with a password makes a new anisette identity, so Apple may ask for a code one more time.\n* SideStore gets clie…",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.2.0/SideInstaller.ipa",
           "size": 11642855
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-11-21T12:07:42Z",
-          "localizedDescription": "### Changed\n- **lillq is the first anisette server.** anisette.lillq.me, a pool of anisette servers that checks every hour which clients Apple lets through, is now on the list in Settings › Anisette Server, and a first sign-in starts there. With Auto on, it comes right after the server that signed in last and the others that share its anisette identity, which keep the saved sign-in.\n\n### Fixed\n- **Signing in to Apple works again.** Since 20 November Apple has answered sign-ins through every Mac anisette server with HTTP 503 (#146–#161), turning away any client that calls its system “macOS”. SideInstaller now signs in as a Mac on macOS 10.15.7, the newest that still calls itself “Mac OS X”, which Apple lets through and which is new enough for the accounts that need macOS 10.13 or later.\n- *…",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.1.1/SideInstaller.ipa",
-          "size": 10958767
         }
       ]
     },

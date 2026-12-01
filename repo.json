@@ -296,16 +296,23 @@
       "localizedDescription": "Torrent client for iOS 16+",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.xitrix.iTorrent2.png?v=876fcdb2ebae",
       "tintColor": "#f39a62",
-      "size": 24288935,
+      "size": 25073464,
       "versions": [
+        {
+          "version": "2.3.0-1",
+          "date": "2026-12-01T13:25:01Z",
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixes:\r\n- Fixed false download-complete notifications when reopening the app.\r\n- Fixed crashes when browsing torrent files or managing trackers.\r\n- Improved stability when switching background download mo…",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "buildVersion": "1",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.2.0-1",
           "date": "2026-07-19T09:59:41Z",
           "localizedDescription": "## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.\r\n\r\n## Improvements:\r\n* Refreshed the interface for iOS 26, with Liquid Glass styling, cleaner dialogs, and more polished navigation.\r\n* Made torrent details smoother and easier to use, with clearer d…",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
-          "size": 24288935,
-          "buildVersion": "1",
-          "minOSVersion": "16.0"
+          "size": 24288935
         },
         {
           "version": "2.1.1-1",
@@ -313,13 +320,6 @@
           "localizedDescription": "## What’s new\r\n* Import/Export of RSS channels\r\n\r\n## Improvements\r\n* Files thumbnails now looks properly\r\n* Minor UI changes\r\n\r\n## Fixes\r\n* HTTPS trackers now works!\r\n* App crash on launch fixed\r\n* RSS magnet links now works\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.0-1...v2.1.1-1",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.1-1/iTorrent.ipa",
           "size": 8362011
-        },
-        {
-          "version": "2.1.0-1",
-          "date": "2025-10-25T08:40:14Z",
-          "localizedDescription": "## What’s new\r\n* iOS 26 Support, iTorrent fully adopted new Liquid Glass design\r\n* LibTorrent updated to version 2.0.11\r\n* On first launch, app will ask if you'd like to use Cellular connection, instead of disabling it by default\r\n* Added German localization by @soebbing in https://github.com/XITRIX/iTorrent/pull/369\r\n* Added Italian localization by @fraucs in https://github.com/XITRIX/iTorrent/pull/385\r\n* Added Polish localization by @yaptx in https://github.com/XITRIX/iTorrent/pull/391\r\n* Added Spanish localization  by @Deci8BelioS in https://github.com/XITRIX/iTorrent/pull/396\r\n\r\n## Fixes\r\n* Crash on iOS <18 fixed\r\n\r\n## New Contributors\r\n* @soebbing made their first contribution in https://github.com/XITRIX/iTorrent/pull/369\r\n* @fraucs made their first contribution in https://github.com…",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.1.0-1/iTorrent.ipa",
-          "size": 7092275
         }
       ]
     },

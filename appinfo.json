@@ -26,15 +26,6 @@
     "size": 14241853,
     "source_repo": "claration/Feather"
   },
-  "XITRIX/iTorrent@2.2.0-1": {
-    "bundleIdentifier": "com.xitrix.iTorrent2",
-    "displayName": "iTorrent",
-    "version": "2.2.0",
-    "build": "1",
-    "minOSVersion": "16.0",
-    "size": 24288935,
-    "source_repo": "XITRIX/iTorrent"
-  },
   "infinityf4p/TiebaPure-iOS@1.4.15": {
     "bundleIdentifier": "dev.infinityf4p.tiebapure",
     "displayName": "TiebaPure",
@@ -250,15 +241,6 @@
     "minOSVersion": "15.0",
     "size": 65428219,
     "source_repo": "project-robius/robrix"
-  },
-  "oneamendez/crate-ios@0.1.5": {
-    "bundleIdentifier": "com.amendez.crate",
-    "displayName": "crate",
-    "version": "0.1.5",
-    "build": "6",
-    "minOSVersion": "18.0",
-    "size": 13636890,
-    "source_repo": "oneamendez/crate-ios"
   },
   "open-ani/animeko@6.4.1": {
     "bundleIdentifier": "org.animeko.animeko",
@@ -476,15 +458,6 @@
     "size": 100153769,
     "source_repo": "Re13orn/IPA-Decrypt"
   },
-  "FrizzleM/SideInstaller@2.3.0": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.3.0",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 11924303,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "mirazbakis/AltLoad@2.0.0": {
     "bundleIdentifier": "com.mirazbakis.altload",
     "displayName": "AltLoad",
@@ -512,15 +485,6 @@
     "size": 53738899,
     "source_repo": "Chevey339/kelivo"
   },
-  "deretame/Breeze@3.1.1": {
-    "bundleIdentifier": "com.zephyr.breeze",
-    "displayName": "Breeze",
-    "version": "3.1.1",
-    "build": "2226",
-    "minOSVersion": "15.0",
-    "size": 27816907,
-    "source_repo": "deretame/Breeze"
-  },
   "EhPanda-Team/EhPanda@3.1.0": {
     "bundleIdentifier": "app.ehpanda",
     "displayName": "EhPanda",
@@ -539,15 +503,6 @@
     "size": 8940737,
     "source_repo": "Wow-CaiCai/Coda"
   },
-  "lollipopkit/flutter_server_box@1.0.1986": {
-    "bundleIdentifier": "com.lollipopkit.toolbox",
-    "displayName": "ServerBox",
-    "version": "1.0.1986",
-    "build": "1986",
-    "minOSVersion": "15.0",
-    "size": 50438132,
-    "source_repo": "lollipopkit/flutter_server_box"
-  },
   "Rone89/cilicili@2.0.0": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -557,13 +512,58 @@
     "size": 27322877,
     "source_repo": "Rone89/cilicili"
   },
-  "liuliuya2333/LiLite@1.0.51": {
+  "XITRIX/iTorrent@2.3.0-1": {
+    "bundleIdentifier": "com.xitrix.iTorrent2",
+    "displayName": "iTorrent",
+    "version": "2.3.0",
+    "build": "1",
+    "minOSVersion": "16.0",
+    "size": 25073464,
+    "source_repo": "XITRIX/iTorrent"
+  },
+  "FrizzleM/SideInstaller@2.4.0": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.4.0",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 11989802,
+    "source_repo": "FrizzleM/SideInstaller"
+  },
+  "deretame/Breeze@3.1.2": {
+    "bundleIdentifier": "com.zephyr.breeze",
+    "displayName": "Breeze",
+    "version": "3.1.2",
+    "build": "2226",
+    "minOSVersion": "15.0",
+    "size": 27840901,
+    "source_repo": "deretame/Breeze"
+  },
+  "lollipopkit/flutter_server_box@1.0.1989": {
+    "bundleIdentifier": "com.lollipopkit.toolbox",
+    "displayName": "ServerBox",
+    "version": "1.0.1989",
+    "build": "1989",
+    "minOSVersion": "15.0",
+    "size": 50437895,
+    "source_repo": "lollipopkit/flutter_server_box"
+  },
+  "liuliuya2333/LiLite@1.0.53": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.51",
-    "build": "76",
+    "version": "1.0.53",
+    "build": "78",
     "minOSVersion": "17.0",
-    "size": 34237463,
+    "size": 34670468,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "oneamendez/crate-ios@0.2.0": {
+    "bundleIdentifier": "com.amendez.crate",
+    "displayName": "crate",
+    "version": "0.2.0",
+    "build": "7",
+    "minOSVersion": "18.0",
+    "size": 16333812,
+    "source_repo": "oneamendez/crate-ios"
   }
 }
