@@ -349,16 +349,23 @@
       "localizedDescription": "crate: run Linux VMs on iPhone and iPad",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.amendez.crate.png?v=5c995a62cd1c",
       "tintColor": "#2a8bf5",
-      "size": 16333812,
+      "size": 16387842,
       "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-01T23:37:42Z",
+          "localizedDescription": "## What's new\n\n- **Full screen:** a running VM fills the whole screen, edge to edge and under the camera too, with no bar or status bar. The terminal is full screen as well.\n- **One \"…\" button:** it holds Exit Full Screen, Show or Hide Keyboard, Take Screenshot, Terminal or Desktop, and Stop VM. Drag it to any corner and it stays there. Exit Full Screen brings the bar back, with Full Screen in its menu.\n- **iPhone Duo folded like a laptop:** the row of extra keys (esc, ctrl, the function keys and the arrows) now sits on the keyboard half, below the fold, for both the desktop and the terminal.\n- **Reboots restart in place:** restarting Linux (`sudo reboot`, or Restart in the desktop's menu) starts the VM again on the same screen. Shutting it down or tapping Stop VM goes back to Home. If a V…",
+          "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.1/crate-unsigned.ipa",
+          "size": 16387842,
+          "buildVersion": "8",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-01T08:52:16Z",
           "localizedDescription": "## What's new\n\n- **Vulkan on the GPU:** a VM's Vulkan programs now run on the iPhone's or iPad's GPU, through Venus on KosmicKrisp, Mesa's Vulkan driver for Metal, on an A14 or M1 and later. Their frames reach the desktop without a copy on the CPU. SuperTuxKart races at over 100 frames a second on an iPad Pro, and Blender's viewport draws on the GPU: [installing Blender](https://oneamendez.github.io/crate/guides/blender/).\n- **Per-VM setting:** each VM's settings have **Vulkan on the GPU**. Debian 13 VMs start with it off, since Debian's Mesa can't show GPU Vulkan in a window yet; the rest start with it on. **Settings › Graphics** picks KosmicKrisp or MoltenVK.\n- **The images:** today's images carry Mesa's Venus driver: Ubuntu 26.04 with Mesa 26.2, and Arch Linux ARM with `vulkan-virtio`. …",
           "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.0/crate-unsigned.ipa",
-          "size": 16333812,
-          "buildVersion": "7",
-          "minOSVersion": "18.0"
+          "size": 16333812
         },
         {
           "version": "0.1.5",
@@ -366,13 +373,6 @@
           "localizedDescription": "## What's new\n\n- **More memory sizes:** pick 2, 10 or 12 GB for a VM, beside 4, 6 and 8, when you install it or in its settings. On an iPad Pro with 16 GB, 10 and 12 GB are given in full. iPhones let crate use about 6 GB, so there a VM gets at most about 4 GB whatever you pick. A 2 GB VM leaves the most room for the desktop and apps: it kept Ubuntu running Chrome and YouTube on an iPhone 16.\n\ncrate v0.1.5 for iPhone and iPad, unsigned: sign it with your own Apple account, then install it. [INSTALL.md](https://github.com/oneamendez/crate-ios/blob/v0.1.5/INSTALL.md) has the steps, and a request to paste into Claude Code, which does them for you.\n\nBuilt from d3289faf94777da9fd35f4d0250568d87e8c29e3 with crate v0.1.1 and frameworks-2026.11.14, each attested. To check where this IPA came from: …",
           "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.1.5/crate-unsigned.ipa",
           "size": 13636890
-        },
-        {
-          "version": "0.1.4",
-          "date": "2026-11-15T02:32:42Z",
-          "localizedDescription": "## What's new\n\n- **External monitor:** a connected monitor shows the VM's desktop at the monitor's resolution, and the iPhone or iPad becomes its trackpad. GNOME may need its resolution set in Settings → Displays to fill the monitor.\n- **Mouse and trackpad on iPad:** the wheel scrolls, the pointer follows the mouse, and right and middle click work.\n- **Disk size:** pick a VM's disk size when you install it, from 16 GB up to what your device holds.\n- **Memory setting:** change a VM's memory limit in its settings, on every device.\n- **Sturdier JIT:** turning JIT on waits for LocalDevVPN, tries again when you come back from it, and finds the Remote Pairing port if it isn't the usual one.\n- **Logs that survive a crash:** Export Logs includes the launch before, memory use is logged while a VM r…",
-          "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.1.4/crate-unsigned.ipa",
-          "size": 13636894
         }
       ]
     },
@@ -419,30 +419,30 @@
       "localizedDescription": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/org.floeagent.ios.png?v=8d8fadd0e2ff",
       "tintColor": "#1662df",
-      "size": 736114779,
+      "size": 736081824,
       "versions": [
+        {
+          "version": "1.8.90",
+          "date": "2026-12-02T11:23:16Z",
+          "localizedDescription": "# Floe Agent 1.8.90（411）\n\n## 简体中文\n\n- 可以请聊天模型让本轮或整条对话不进入长期记忆。对话仍保留在聊天历史里。\n- 停写后仍可请模型只记住一件事，也可以明确要求从当前轮恢复记忆。此前排除的对话内容不会补录。\n\n## English\n\n- Ask the chat model to keep one turn or the whole conversation out of long-term memory. The conversation remains in chat history.\n- While memory is paused, you can ask to save one specific fact or resume memory from the current turn. Previously excluded content stays out of memory.\n\n> [!WARNING]\n> GitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。\n> The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.\n\n本次安装包由精确的本地设备构建打包并经工作流签名证明；私有符号与传输归档不会公开。\nThis installable was packaged from the exact local device build and attested by the workflow; private symbols and the transport archive are never public.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.90/Floe-Agent-1.8.90-build411-unsigned.ipa",
+          "size": 736081824,
+          "buildVersion": "411",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.8.89",
+          "date": "2026-12-02T07:16:11Z",
+          "localizedDescription": "# Floe Agent 1.8.89（410）\n\n## 简体中文\n\n- 聊天中的数学解释使用正文公式排版。明确索要 LaTeX 源码时，会保留可复制的代码块。\n- 失败或中断后，点「重试」或「继续」会使用当前选中的模型，并保留原任务、消息和已完成的工具结果。\n\n## English\n\n- Math explanations use rendered formulas in chat. When you ask for LaTeX source, it appears in a copyable code block.\n- Retry or continue a failed or interrupted task with the model you selected. The original task, message, and completed tool results carry over.\n\n> [!WARNING]\n> GitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。\n> The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.\n\n本次安装包由精确的本地设备构建打包并经工作流签名证明；私有符号与传输归档不会公开。\nThis installable was packaged from the exact local device build and attested by the workflow; private symbols and the transport archive are never public.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.89/Floe-Agent-1.8.89-build410-unsigned.ipa",
+          "size": 736022311
+        },
         {
           "version": "1.8.80",
           "date": "2026-11-24T14:27:46Z",
           "localizedDescription": "# Floe Agent 1.8.80（401）\n\n## 简体中文\n\n- 修复长会话加载末尾消息后偶尔停在较早位置的问题。\n- 点向下箭头可立即跳到最新消息。阅读较早消息或查看搜索结果时，保留当前位置。\n\n## English\n\n- Fix an issue where a long conversation sometimes stayed above the latest messages after they loaded.\n- Jump straight to the latest message with the down arrow. Keep your place while reading earlier messages or viewing a search result.\n\n> [!WARNING]\n> GitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。\n> The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.\n\n本次安装包由精确的本地设备构建打包并经工作流签名证明；私有符号与传输归档不会公开。\nThis installable was packaged from the exact local device build and attested by the workflow; private symbols and the transport archive are never public.",
           "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.80/Floe-Agent-1.8.80-build401-unsigned.ipa",
-          "size": 736114779,
-          "buildVersion": "401",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.8.79",
-          "date": "2026-11-24T12:52:56Z",
-          "localizedDescription": "# Floe Agent 1.8.79（400）\n\n## 简体中文\n\n- 减少长回复刷新时的重复解析，降低流式输出和回看历史回复的渲染开销。\n- 减少会话和任务列表在状态未变化时的界面刷新。\n- 优化长文本的用量估算，兼容中英文混排和表情。\n- 减少工具名称查找和工具列表排序的重复开销，加快工作区目录筛选。\n\n## English\n\n- Reduce repeated parsing during streaming and when revisiting long answers.\n- Avoid refreshing conversations and task lists when their displayed state has not changed.\n- Estimate usage for long drafts more efficiently, including mixed languages and emoji.\n- Reduce repeated tool lookup and catalog sorting work, and filter workspace directories more efficiently.\n\n> [!WARNING]\n> GitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。\n> The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.\n\n本次安装包由精确的本地设备构建打包并经工作流签名证明；私有符号与传输归档不会公开。\nThis installable was packaged from the exact local device build and…",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.79/Floe-Agent-1.8.79-build400-unsigned.ipa",
-          "size": 736113741
-        },
-        {
-          "version": "1.8.78",
-          "date": "2026-11-23T22:31:25Z",
-          "localizedDescription": "# Floe Agent 1.8.78（399）\n\n## 简体中文\n\n- 优化切回 App 和打开长会话的加载，后台任务状态会随当前运行结果更新。\n- 提问和任务进度更新直接执行。审批模型默认关闭思考，可在「Agent 与权限」开启。\n- 配对设备可同步用户附件。工作区文件的改名和删除可以单独开启同步，同步前会保留冲突版本。\n- 游戏工作台加入原生运行支持。游戏可以从工作台或 IDE 运行，存档按工程保留。\n- Studio 支持导入程序生成的像素帧并导出视频。语音接入 DeepSeek 流式输出。\n- 更新 App 内图文帮助，补充工作台用途与操作步骤。\n\n## English\n\n- Return to the app and open long conversations more quickly. Background task status follows the current run outcome.\n- Questions and task progress updates run directly. Approval model reasoning is off by default and can be enabled in Agent & Permissions.\n- Paired devices can sync user attachments. Workspace rename and deletion sync has its own setting, with conflicting versions preserved.\n- The game workbench adds native runtime support. Run games from the workbench or IDE, with saves kept per proje…",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.78/Floe-Agent-1.8.78-build399-unsigned.ipa",
-          "size": 736117257
+          "size": 736114779
         }
       ]
     },
@@ -454,16 +454,23 @@
       "localizedDescription": "一个 Linux.do 第三方客户端",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.github.lingyan000.fluxdo.png?v=2069ea0effe2",
       "tintColor": "#f5b018",
-      "size": 42460860,
+      "size": 48777090,
       "versions": [
+        {
+          "version": "0.2.32",
+          "date": "2026-12-02T07:50:27Z",
+          "localizedDescription": "这次更新大幅增强了看图与翻译能力，图片里可以直接划选文字、覆盖译图和播放 Live 图，发图前也能自动隐私打码。同时带来本地收藏库与多端同步、元宇宙插件、首贴纯净阅读模式，以及表情包、内置浏览器和连接稳定性的全面改进。\n\n### 🖼️ 看图识字、译图与隐私打码\n\n- 打开图片即可离线识别文字，支持在原图上直接拖选或长按划选，也能查看全文并在「智能分段」「保留换行」「合并单段」间即时切换。macOS 和 iOS 默认使用系统自带识别，免下载模型、速度更快；其他平台按需下载离线识字模型，可在设置中切换。\n- 支持整图覆盖翻译，译文按原图背景与排版还原并可保存译图，一键对照原图。帖子和图片翻译新增微软（免费）、Google、哔哩哔哩与 AI 服务切换，速度也更快。\n- 发图前可一键扫描手机号、邮箱、身份证、银行卡、密钥、IP 和二维码等敏感信息，支持马赛克、模糊、纯色遮挡，也能点击文字行补充或手动框选。\n- 支持上传、预览并点击播放 Live 图（可切回静态图），看图时还能直接编辑并带回原楼层回复。桌面端图片查看器改为顶栏、画布与底栏缩略图条的三分区布局，补齐旋转、1:1 原尺寸、适配宽度和点击暗幕关闭，修复开合闪烁与切图手势。\n\n### 📖 纯净阅读、话题交互与编辑器\n\n- 长文主楼支持进入「纯净阅读」，去掉回复干扰，提供目录与预计阅读时间，并可独立调整字号、行距、字重、字体和纸张底色（默认、暖纸、护眼绿）。\n- 跳楼或点开引用后会浮现轻量返回入口，支持逐级回到原阅读位置，滚回原处或继续向下浏览时自动消退。引用卡片补齐跳楼和原帖展开。\n- 话题底栏右侧支持原地展开双排宫格面板，集中放置阅读开关、筛选、话题内搜索、浮窗和订阅设置。树形视图优化时间线连接、排序切换与触底自动加载，修复从平铺切换时内容不全和按钮重叠。\n- 重新整理编辑器底栏与工具面板，支持在工具栏搜索功能，移动端可把…",
+          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.32/fluxdo-unsigned.ipa",
+          "size": 48777090,
+          "buildVersion": "2026120215",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.2.31",
           "date": "2026-11-20T05:13:46Z",
           "localizedDescription": "这次更新重做了话题页底栏，选楼、看时间线和回复都能在底栏完成。通知可以按分类浏览，原来的追觅换成了关注动态，私信和帖子回复的展示也做了调整。网络连接方面，新连接更快，修复了部分 Android 设备提示证书错误的问题。\n\n### 🧭 全新话题底栏\n\n- 在底栏上横向拖动即可选楼，松手后跳转。拖动时手指往上移，可以从按比例选楼切换到附近楼层或逐楼选择。停下时会显示目标楼层的日期和内容摘要。\n- 底栏右侧显示当前楼层和日期，顶边用已读、未读两种颜色的分界标出阅读进度。手机上底栏贴在屏幕底部，宽屏时是悬浮卡片；离开顶部后，回到顶部按钮跟着底栏出现。\n- 点楼层数打开时间线。时间线标出话题的起止日期、当前位置和上次读到的位置，左侧显示所选楼层的作者和摘要；拖动时手指离轨道越远，选楼越精细。\n- 屏幕足够宽时，帖子右侧常驻时间线、回复入口、筛选和自选的快捷操作，目录移到左侧并贴着正文；点目录跳转后，所选章节保持高亮。\n- 新增「底栏自动隐藏」开关：开启时向下阅读会收起底栏，向上滑重新出现。\n\n### ✍️ 在话题页直接回复\n\n- 点底栏的回复入口，快捷回复面板从入口处展开，可以插入表情和最近用过的表情，也能显示字数和最低字数要求，按 Ctrl/Cmd + Enter 发送。有未发送的草稿时，回复入口会显示草稿摘要。\n- 快捷回复可以展开为完整编辑器，已输入的内容会带过去，键盘不会收起。宽屏下，完整编辑器停靠在帖子列底部，可以调整高度或最小化。\n- 新增「回复方式」设置，可选自动、总是快捷回复或总是完整编辑器。自动模式下，如果开启了富文本编辑器，并且是引用回复或草稿中有块级格式，会直接打开完整编辑器。\n- 编辑页顶栏重新设计。编辑已有帖子时，关闭前会确认是否放弃修改；编辑器加载失败时也能正常退出。\n- 编辑器可以把选中内容标记为 AI 代码块、AI 引用或 AI 折叠详情。\n\n### …",
           "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.31/fluxdo-unsigned.ipa",
-          "size": 42460860,
-          "buildVersion": "2026112011",
-          "minOSVersion": "15.0"
+          "size": 42460860
         },
         {
           "version": "0.2.30",
@@ -471,13 +478,6 @@
           "localizedDescription": "这次更新带来了全新的主题画廊与自定义主题、应用广场，以及更完整的个人资料和论坛偏好设置。日常刷帖、打开网页、回应佬友和安装更新，也有了一批体验改进。\n\n### 🎨 把界面调成喜欢的样子\n\n- 外观设置新增主题画廊与实时预览，按动态取色、素雅、阅读和代码配色分组挑选。轻云、燕麦、纸张等主题各有风格，卡片、按钮、引用块和代码高亮也会随主题一起变化。\n- 可以基于现有主题创建自己的配色，分别调整浅色与深色外观、强调色、圆角，以及卡片、输入框等界面样式。编辑时可直接预览效果，还能查看文字对比度提示。\n- 喜欢的自定义主题可以复制为主题代码分享，也能从剪贴板导入他人的作品。圆角提供标准、适中、方正三档，强调色支持一键重置。\n- 自定义背景在话题卡片和正文区域的展示更完整，玻璃效果也会跟随主题配色与质感。\n\n### 🌸 字体与节日新装\n\n- 正文与代码字体可以分别选择，新增霞鹜文楷、霞鹜新晰黑、思源宋体和 Fira Code，也可跟随主题推荐或使用系统字体。\n- 字体改为按需下载，提供下载源选择。此前使用 MiSans 的用户，升级后会收到下载引导，可以转入后台下载，或先使用系统字体。\n- 传统节日期间会自动换上对应配色，配有节日问候和图案装饰。节日主题默认开启，可在外观设置中调整，也可仅关闭本次节日效果，节日结束后恢复原有主题。\n\n### 🧩 在应用广场发现工具与游戏\n\n- 新增应用广场，可以搜索佬友创作的小程序，按热度、评分等方式浏览，也能找到已收藏和最近使用的应用。首页继续下拉即可进入，也可从“我的”打开。\n- 帖子里的小程序可以直接打开，收起后继续阅读，再从底栏恢复。支持全屏和独立窗口，应用菜单中可收藏、评分、分享或打赏开发者。\n- 改进首次打开和再次进入时的加载流程，完善小屏卡片排版，并修复部分启动失败误报、滚动停顿和窗口关闭后重新出现的问题。\n\n### 👤 资料、偏好设置与…",
           "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.30/fluxdo-unsigned.ipa",
           "size": 41377170
-        },
-        {
-          "version": "0.2.29",
-          "date": "2026-10-20T08:49:53Z",
-          "localizedDescription": "这一版重点打磨了发帖与回复：编辑工具更顺手，草稿保存和附件上传的状态也更清楚。话题列表可按需展示摘要与图片，树形阅读支持续读，底栏和编辑工具栏则换上了新的玻璃质感。\n\n### ✍️ 更顺手的编辑体验\n\n- 发帖、编辑和回复的工具栏重新整理，支持切换富文本、源码和预览。手机上收起键盘后仍可使用工具，展开面板查找功能，也能搜索全部工具、挑选常用项。\n- 富文本编辑器仍为「实验性」功能。这次完善了文字选择、光标移动、链接编辑和图片操作，减少切换视图时失败、编辑链接后光标位置异常等问题。\n- 输入斜杠可查找要插入的内容；图片、引用、代码块等内容的操作入口也更统一。图片网格可以继续添加图片，并单独操作其中一张。\n- 手机端新增表格行列操作面板，点选单元格后即可插入或删除行列。编辑表格时会调整滚动位置，减少输入区域被键盘挡住的情况。\n\n### 📝 草稿保存更安心\n\n- 草稿会明确显示待保存、保存中、已保存或失败；只存到本机、尚未同步到云端时，也有单独提示。\n- 多设备修改同一份草稿发生冲突时，可以选择使用云端版本或用本机内容覆盖云端，取消则继续保留本机内容。\n- 修复云端草稿恢复、多设备同步和展开编辑器后自动保存的问题，也修复了舍弃草稿后旧内容又被重新保存、长草稿恢复时编辑区偶现空白的情况。\n\n### 📤 附件上传与视频压缩\n\n- 发帖、回复和聊天中的附件现在都有更清楚的任务状态，可以查看准备、上传和处理进度，失败后重试，也能取消或移除。\n- 富文本中的上传图片会在正文位置显示预览和状态，减少重复提示；还有附件未完成或失败时，会提示先处理再发布。\n- 超限音视频按社区允许的附件大小进行压缩。视频可选择「兼容优先」「录屏清晰优先」或「体积优先」；未超限的文件保留原文件。\n- 支持社区开启的分片上传，并修复空草稿选图后无法上传、部分上传创建失败和聊天图片处理不一致的问题。\n\n### 📖 列…",
-          "downloadURL": "https://github.com/Lingyan000/fluxdo/releases/download/v0.2.29/fluxdo-unsigned.ipa",
-          "size": 55505719
         }
       ]
     },
@@ -524,16 +524,23 @@
       "localizedDescription": "Hackers is an elegant iOS app for reading Hacker News written in Swift.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.weiranzhang.Hackers.png?v=375564c10d8b",
       "tintColor": "#b24c88",
-      "size": 11419473,
+      "size": 11420255,
       "versions": [
+        {
+          "version": "5.6.4+175",
+          "date": "2026-12-02T12:19:12Z",
+          "localizedDescription": "From Top, open one story’s comments and go back. Open a different story’s article and check that one Back tap returns to Top.",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
+          "size": 11420255,
+          "buildVersion": "175",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "5.6.3+173",
           "date": "2026-11-30T11:31:44Z",
           "localizedDescription": "Open a story with comments and verify the thread loads. If loading fails, use Retry on the comments screen.",
           "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.3%2B173/Hackers.ipa",
-          "size": 11419473,
-          "buildVersion": "173",
-          "minOSVersion": "26.0"
+          "size": 11419473
         },
         {
           "version": "5.6.0+170",
@@ -541,13 +548,6 @@
           "localizedDescription": "Support for iPhone Duo’s distinctive design.",
           "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.0%2B170/Hackers.ipa",
           "size": 8938581
-        },
-        {
-          "version": "5.5.0+167",
-          "date": "2026-09-12T12:06:47Z",
-          "localizedDescription": "Rebuilt with the final Xcode 27 SDK so 5.5.0 can ship on the App Store. Comment composer refresh: the composer now lives in a bottom bar, keeps your draft when you switch reply targets, and new replies appear first in comment threads.",
-          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.5.0%2B167/Hackers.ipa",
-          "size": 8870580
         }
       ]
     },
@@ -598,9 +598,9 @@
       "versions": [
         {
           "version": "1.1.1",
-          "date": "2026-12-01T08:49:08Z",
-          "localizedDescription": "# IPA Decrypt · macOS 1.2.1 / iOS 1.1.1\n\n## macOS 1.2.1 (build 13)\n\n- Fix valid IPAs whose empty ZIP directory entries carry compressed metadata. The previous helper stopped with `zip: write to directory` after the FairPlay model had already matched and page decryption was ready.\n- Rewrite metadata-only directory entries while preserving the existing handling for regular files and empty directory markers.\n- Verified against matching local and TestFlight IMBX packages and an Xfinity package: all completed with `complete=true` and `plaintext_verified=true`.\n- Full Go tests, vet, race tests, the offline source suite, packaged-app signature checks and launch smoke tests pass.\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic exec…",
-          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.2/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
+          "date": "2026-12-02T12:47:36Z",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.2 / iOS 1.1.1\n\n## macOS 1.2.2 (build 14)\n\n- Fix App Store SMS verification. The previous path requested an SMS challenge through a separate GrandSlam session, then submitted that code to a different pending Store login.\n- Add an App Store SMS option before sign-in. It completes the SMS challenge on a persistent AppleAuth device, establishes the PET-backed Mac Store session on the same device context, and imports that session into the existing download, version-history and licensing engine.\n- Keep trusted-device sign-in unchanged.\n- Redesign Mac account management. Account rows and the sign-in form are separate steps, verification methods use an explicit segmented control, and errors, diagnostics and session settings have dedicated sections.\n\n## macOS 1.2.1 (build …",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.3/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
           "size": 100153769,
           "buildVersion": "11",
           "minOSVersion": "16.0"
@@ -874,30 +874,30 @@
       "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=542fc66f452a",
       "tintColor": "#49a2f5",
-      "size": 34670468,
+      "size": 34876642,
       "versions": [
+        {
+          "version": "1.0.55",
+          "date": "2026-12-02T07:55:58Z",
+          "localizedDescription": "**直播**\n\n- 进直播间更快：点开就先显示房间封面，不再黑屏等画面。\n- 从后台回到直播间不再黑屏：先显示离开时的画面，再自动接到直播最新进度。\n- 直播和视频的画中画重新调过：开了自动画中画时回桌面直接进小窗，点回来无缝退回页面里接着播；直播的小窗里不能快进快退。\n- 底部加了渐变（参照官方），弹幕区顶部渐隐。\n\n**视频**\n\n- 竖屏视频上下滑到下一个时不再卡住不播（快滑、慢拖、滑回去都会接着播）。\n- 热门里的竖屏视频也和推荐一样，直接进上下滑的竖屏模式。\n- 番剧、影视的评论数打开就显示，不用先点评论。\n\n**首页、动态、我的**\n\n- 首页顶部标签间距收紧、居中。\n- 动态页顶部改成透明；切换「全部」和分类时标签不再跳。\n- 写动态：进页面就弹出键盘，底部不再先闪一下选项再切成工具栏。\n- UP 主空间顶栏的渐变改柔和，标签吸顶后变成实底。\n- 「我的」旋转屏幕后头像区不再错位；iPhone 横屏用紧凑布局。\n\n**设置和搜索**\n\n- 关闭搜索时页面不再抽动；键盘弹起时搜索结果不再被挡住；收起键盘时列表下面不再露出白条。\n\n**iOS 17、iOS 18**\n\n- 在二级页面打开液态玻璃再返回，底栏不再变成点不动的旧样式。\n- 导航栏标题不再贴着右上角的按钮。\n- 右滑返回时右上角「保存」这类按钮不再被截掉一半。\n- 弹层右上角的 ✕ 改成正圆；动态页顶部状态栏下不再透出内容；设置页标题和搜索框下不再透字。\n- 从「⋯」菜单打开页面时，等菜单收起再进入。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
+          "size": 34876642,
+          "buildVersion": "80",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.54",
+          "date": "2026-12-01T17:46:10Z",
+          "localizedDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
+          "size": 34765259
+        },
         {
           "version": "1.0.53",
           "date": "2026-12-01T13:14:13Z",
           "localizedDescription": "**播放**\n\n- 起播更快：画面和声音同时打开；画面出来之前不再弹控件，也不再闪上一个视频的画面和弹幕。\n- 详情页数据没到之前先显示灰块，到了一次换上；点开简介不再盖住下面的视频。\n- 长按倍速时，高帧率 4K 的画面不再落后于声音。\n- 新增音量均衡，按稿件自带的响度调整，默认关闭。\n- 视频页的点赞、不喜欢、投币、收藏、分享改成一排玻璃圆钮。\n- 竖屏视频：可以清屏，默认显示完整画面，不再放大裁切；「⋯」里可以选铺满（#17）。\n\n**列表与搜索**\n\n- 首页、分区、排行榜、收藏、历史、搜索结果、UP 主空间等统一成一套样式：封面上放时长、进度和角标，页签改成下划线。\n- 搜索结果按类型排版：番剧带评分和选集，用户带最近的视频，专栏标题两行。\n- 搜索结果里的特殊字符不再显示成代码。\n\n**离线缓存**\n\n- 全屏播放和在线使用同一套播放界面：更多、倍速、字幕、弹幕都有，旋转不再露白边。\n- 列表、缓存视频页、分组页重做，多选操作放到底栏，删除确认在按钮旁边。\n\n**直播**\n\n- 直播间和直播首页重做：页头、弹幕区、输入条、分区；竖屏直播铺满。\n\n**首页、动态与评论**\n\n- 推荐过滤可以按发布时间，首页卡片可以显示发布日期（默认关闭）；网页端推荐也能屏蔽竖屏视频。\n- 动态页顶部和两级标签重做，加了写动态按钮。\n- 评论可以按用户名正则屏蔽；评论设置、推荐过滤从返回键离开也会保存。\n\n**iOS 17、iOS 18**\n\n- 新增液态玻璃：底栏、导航栏按钮、搜索栏和播放器面板，样式参照 iOS 27。可以在「外观与布局」里关掉。\n- 列表边距、卡片、导航栏按钮和标题按 iOS 27 的位置重新对齐。\n- 首页返回时搜索框不再消失，底栏选中块不再停在上一个页签。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltS…",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.53/LiLite-1.0.53-unsigned.ipa",
-          "size": 34670468,
-          "buildVersion": "78",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.52",
-          "date": "2026-11-30T22:51:54Z",
-          "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 Si…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.52/LiLite-1.0.52-unsigned.ipa",
-          "size": 34346227
-        },
-        {
-          "version": "1.0.51",
-          "date": "2026-11-30T17:52:41Z",
-          "localizedDescription": "**评论**\n\n- 评论详情（楼内）重做打开过程：直接停在要看的那条，不再先抽动再跳位置，点得早也一样；从「相关回复」点进较后面的楼层时，可以往上翻看前面的回复。\n- 楼内滚动更顺：表情图片没到时先占好位置，短评论不再反复计算「展开」。\n- 「展开更多评论」按官方位置放进评论列表里，点一下就地展开，不再跳页。\n- 粉丝装扮卡与序号不再叠在一起；收藏集装扮按官方的样子显示勋章和序号。\n- 评论详情去掉下拉刷新。\n- 点赞、点踩、分享、回复换成同一套图标；「置顶」与正文同一行；回复预览显示表情图片；「展开」和文字同一行；评论字号跟随应用字体设置。\n- 滚动、按压时，名字、点赞图标不再从别的行掉下来。\n\n**播放**\n\n- 弹幕设置加「弹幕速度」，0.5 到 2 倍。\n- 双击中间始终是暂停或播放：快进、快退之后接着双击中间，不再被算成继续跳。\n- 双击快进、快退之后，隔开的单击不再当成继续跳。\n- 长按倍速的提示换成半透明的细胶囊；视频页按钮行跟着界面缩放。\n- 充电专属视频可以从简介或播放失败处去充电，充完自动刷新。\n- 后台没有东西在播时放开音频，不再和别的设备抢耳机；后台打开的视频等回到前台再播。\n\n**直播间**\n\n- 「更多」里加「弹幕设置」，弹幕的大小、速度、区域可以在直播间里直接调。\n- 竖屏直播铺满画面，聊天不再盖在中间那条画面上。\n- 聊天和输入条重做：连续开合键盘时整块一起升降，聊天不再变空白、不再一行行抽动。\n- 赛事直播间的「选手评分」显示选中的比赛。\n\n**动态与首页**\n\n- 修复动态页偶尔一直转圈、整页空白。\n- 修复推荐里「上次看到这里」前面空出一格。\n- 动态回到后台再回来停在原来的位置；有新动态时，下拉和再点一次底栏都能刷出来。\n- 动态详情、动态首页、收藏、直播等标签页可以左右滑动切换，点标签不再抽动。\n- 首页搜索页的打开、关闭动画重做：…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.51/LiLite-1.0.51-unsigned.ipa",
-          "size": 34237463
+          "size": 34670468
         }
       ]
     },
@@ -968,41 +968,6 @@
           "localizedDescription": "### Fixed\n- **Direct3D 9 and Direct3D 11 games run on iOS 26 again.** The graphics layer's built-in shader library was compiled for the newest Metal version (4.1), which only iOS 27 understands, so on iOS 26 every 64-bit D3D11 game and every 32-bit D3D9 and D3D11 game failed at start-up (\"This library is using language version 4.1 which is not supported on this OS\"). The library now targets Metal 3.1, which every supported iOS accepts. Affects v0.1.0 and v0.1.1. (#129)\n\n### Install\n- Requires **iOS 26 or later**.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- Enable JIT with Madeira's **Enable JIT** …",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
           "size": 142471753
-        }
-      ]
-    },
-    {
-      "name": "Mangayomi",
-      "bundleIdentifier": "com.kodjodevf.mangayomi",
-      "developerName": "kodjodevf",
-      "subtitle": "漫画 / 小说 / 视频阅读器，支持扩展源",
-      "localizedDescription": "Free and open source application for reading manga, novels, and watching animes available on Android, iOS, macOS, Linux and Windows",
-      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.kodjodevf.mangayomi.png?v=3b7171face5d",
-      "tintColor": "#d61f2b",
-      "size": 117415847,
-      "versions": [
-        {
-          "version": "0.9.97",
-          "date": "2026-11-20T16:46:43Z",
-          "localizedDescription": "## What's Changed\n* fix(sync): one row over a limit no longer stops every sync by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1168\n* fix(app): keep open pages when the lock screen comes and goes by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1172\n* fix(library): the extension filter offers every extension again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1173\n* fix(linux): a failed Discord connection no longer crashes the app by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1175\n* fix(sync-server): `pair` opens pairing again by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1177\n* fix(desktop): the window no longer comes back fullscreen by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1178\n* fix(reader): the ne…",
-          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
-          "size": 117415847,
-          "buildVersion": "130",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.9.96",
-          "date": "2026-11-14T17:16:59Z",
-          "localizedDescription": "## What's Changed\r\n* fix(appearance): bring back the app-wide Google Fonts picker by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1127\r\n* fix: make the genre chip's searches work, in the source and the library by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1129\r\n* fix(library) select between option by @Lukas-DS in https://github.com/kodjodevf/mangayomi/pull/1131\r\n* fix(js): send PUT, DELETE and PATCH from the extension client by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1132\r\n* fix(migrate): search a few sources at a time and open the dialog at once by @kodjodevf in https://github.com/kodjodevf/mangayomi/pull/1141\r\n* fix(sync): persist since and lastSync in one awaited write by @sergwei in https://github.com/kodjodevf/mangayomi/pull/1146\r\n* fix(fi…",
-          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.96/Mangayomi-v0.9.96-ios.ipa",
-          "size": 117340839
-        },
-        {
-          "version": "0.9.95",
-          "date": "2026-11-01T15:17:25Z",
-          "localizedDescription": "## Why 0.9.95 and not 1.0.0?\r\n\r\nThis release has almost everything planned for 1.0.0: a new design, a rebuilt player and hundreds of fixes. But so much has changed that it needs testing on more devices and libraries than we can cover ourselves.\r\n\r\nSo 0.9.95 is the last step before 1.0.0. The goal now is stability, not new features. If something breaks or looks wrong, please [open an issue](https://github.com/kodjodevf/mangayomi/issues) with your device and app version. 1.0.0 will come once this version has proven solid.\r\n\r\n## Highlights\r\n\r\n* **Shiori, a new design for the whole app:** every screen has been redrawn on one design system, with new navigation, transitions and an ergonomic pass throughout (#1077).\r\n* **A rebuilt video player:** new controls on phone, desktop and TV, plus video …",
-          "downloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.95/Mangayomi-v0.9.95-ios.ipa",
-          "size": 115450399
         }
       ]
     },
@@ -1154,14 +1119,14 @@
       "localizedDescription": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/org.provenance-emu.provenance.alpha.png?v=dbc8ca81dfc4",
       "tintColor": "#1899f5",
-      "size": 1200305438,
+      "size": 1202914592,
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-12-01T15:44:23Z",
-          "localizedDescription": "## Alpha Build `8007146`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`8007146`](https://github.com/Provenance-Emu/Provenance/commit/800714617ac383527df28aa9b4215495db7cc48a) |\n| **Built** | 2026-12-01 15:43 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/46650178828) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n800714617 Keep existing package PR CI when its merge result matches the update\n23f2426e6 Keep existing package PR CI when its merge result matches the update\n89874a9d2 Keep package update CI running across unrelated develop changes\n89d87d038 L…",
+          "date": "2026-12-02T07:44:16Z",
+          "localizedDescription": "## Alpha Build `10657b5`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`10657b5`](https://github.com/Provenance-Emu/Provenance/commit/10657b5febb2aee5fe6228d7f95a33735261d16f) |\n| **Built** | 2026-12-02 07:43 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/46832306950) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nadbeffb2d Pin SkinKit 0.14.0 in Provenance and both skin testers\n```\n\n### Merged PRs\n- #3944: Pin SkinKit 0.14.0 for Provenance and the skin testers\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall t…",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1200305438,
+          "size": 1202914592,
           "buildVersion": "11056",
           "minOSVersion": "17.0"
         }
@@ -1285,7 +1250,7 @@
         {
           "version": "2.4.0",
           "date": "2026-11-30T22:11:26Z",
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
           "size": 11989802,
           "buildVersion": "1",
