@@ -174,16 +174,23 @@
       "localizedDescription": ":electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. 一个无广告、以爱好为驱动、不以盈利为目的、专门做 ACG 的类似豆瓣的追番记录，bgm.tv 第三方客户端。为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。 目前已适配 iOS / Android。",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/tv.bangumi.czy0729.png?v=fc1d5950a9af",
       "tintColor": "#df271e",
-      "size": 31340480,
+      "size": 30154735,
       "versions": [
+        {
+          "version": "8.42.4",
+          "date": "2026-12-02T13:24:49Z",
+          "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/iF4Ib4i6duah)（要切换到电脑 UA 访问才能支持不登录下载）\r\n\r\n[v8a APK、IPA] 手动点击下方 Assets\r\n\r\n## 8.42.4 - 2026/12/02\r\n\r\n### 修复\r\n- [x] [进度] 修复了非动画类型的条目，列表项星星收藏按钮难以点击的问题\r\n- [x] [进度] 修复了条目收藏管理框非非动画类型的条目，状态切换难以点击的问题\r\n\r\n## 8.42.3 - 2026/11/27\r\n\r\n### 修复\r\n- [x] [安卓] 修复 11/26 之后登录无法成功的问题（Passkey 登录在这个版本之后未验证是否还可行，iOS 版仍在想办法修复，所以暂时不要随便登出，进度页下拉刷新通常就能重新授权）",
+          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "buildVersion": "1",
+          "minOSVersion": "16.4"
+        },
         {
           "version": "8.42.3",
           "date": "2026-11-22T17:22:01Z",
           "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/i6PFK4hi8q5e)（只能电脑UA访问） |  [123pan v8a APK](https://1819463884.share.123pan.cn/123pan/K0fQjv-0piH3)（需登录，zip 请自行解压） \r\n\r\n[v8a APK、IPA] 手动点击下方 Assets\r\n\r\n## 8.42.3 - 2026/11/27\r\n\r\n### 修复\r\n- [x] [安卓] 修复 11/26 之后登录无法成功的问题（Passkey 登录在这个版本之后未验证是否还可行，iOS 版仍在想办法修复，所以暂时不要随便登出，进度页下拉刷新通常就能重新授权）\r\n\r\n## 8.42.2 - 2026/11/23\r\n\r\n### 优化\r\n- [x] [目录详情] 工具栏收纳为设置菜单\r\n- [x] [安卓] 系统长按文字菜单入口，可在设置里关闭\r\n- [x] 统一全客户端文案叫法与标点，破坏性操作补齐危险确认\r\n- [x] 大量内部重构、类型收敛与补充单测，不详细说明\r\n\r\n### 修复\r\n- [x] 因官方备用 api 域名故障，临时换回去原本不能直连的 api 域名\r\n- [x] [组件] 修复浮层面板收起后可能残留透明遮罩、导致整页无法点击的问题\r\n- [x] [安卓] 修复关系图年份不显示的问题\r\n- [x] [安卓] 修复打开主站等网页时链接被客户端自身接管、无法在浏览器中打开的问题\r\n- [x] [安卓] 修复 Passkey 登录部分机型校验失败的问题；ECH 代理下改为弹窗引导切换直连\r\n- [x] [iOS] 修复部分机型顶部标签栏可…",
           "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.3/bangumi_v8.42.2.ipa",
-          "size": 31340480,
-          "buildVersion": "1",
-          "minOSVersion": "16.4"
+          "size": 31340480
         },
         {
           "version": "8.41.1",
@@ -191,13 +198,6 @@
           "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/i9zUd4alwcni) (只能电脑UA访问) |  [123pan v8a APK](https://1819463884.share.123pan.cn/123pan/K0fQjv-M84A3) (需登录, zip请自行解压) \r\n\r\n[v8a APK 或者 IPA] 手动点击下方 Assets\r\n\r\n## 8.41.1 - 2026/10/01\r\n\r\n### 优化\r\n- [x] [每日放送] 新增 2026S4 元数据\r\n- [x] [组件] Tab 页面改为按距当前页的距离保活（默认 2 页，可在设置里调整为 1 页或无限制），超出距离的失焦页面会停止常驻副作用并卸载内容，改善长时间使用的内存占用\r\n- [x] [游戏、ADV] 静态数据重建更新\r\n- [x] [设置] 底栏分组改名为「页面导航」，并调整了部分设置的分组位置\r\n- [x] [更多角色] 新增角色定位筛选工具条\r\n- [x] [组件] 隐藏右上角菜单的「网页版查看」项\r\n- [x] 大量内部重构、类型收敛与补充单测，不详细说明\r\n\r\n### 修复\r\n- [x] [iOS] 修复输入框长按菜单显示英文的问题\r\n- [x] [iOS] 修复用户页有概率视差背景图不显示的问题，并统一双端背景图的加载与失败回退表现\r\n- [x] [人物] 修复人物作品路由参数过窄的问题\r\n- [x] [好友] 修复代理模式下 p1 接口 /p1 前缀丢失的问题",
           "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.41.1/bangumi_v8.41.1.ipa",
           "size": 28323372
-        },
-        {
-          "version": "8.40.2",
-          "date": "2026-09-17T15:33:02Z",
-          "localizedDescription": "[图文说明](https://www.yuque.com/chenzhenyu-k0epm/znygb4/osqdpz?singleDoc)\r\n\r\n[蓝奏云 v8a APK](https://czy0729.lanzoub.com/iWOGc48vb3eh) (只能电脑UA访问) |  [123pan v8a APK](https://1819463884.share.123pan.cn/123pan/K0fQjv-J4iH3) (需登录, zip请自行解压)  | [v8a APK] 手动点击下方 Assets\r\n\r\n[蓝奏云 IPA](https://czy0729.lanzoub.com/ikUOE49083vg) (最新 Expo 版本下的公测版，目前可能会有很多小问题，遇到问题请反馈，持续优化发包后会一直替换这个下载地址)  | [github IPA] 手动点击下方 Assets\r\n\r\n## 8.40.2 - 2026/09/17\r\n\r\n### 优化\r\n- [x] [组件] 修复图片不能根据大小自动加载的问题，现在图片支持显示下载进度，加载失败后自动重试有次数上限；封面圆角与安卓卡片遮罩等视觉细节统一优化\r\n- [x] [条目] 优化续集条目的剧照匹配，并支持手动刷新\r\n- [x] [条目] 优化非动画类型条目的相关预览，视频点击优先唤起客户端\r\n- [x] [发现] 封面卡底部改为图片本色模糊的氛围色，按压反馈改为缩放\r\n\r\n### 修复\r\n- [x] [进度] 修复了收藏为空的用户被误判为授权过期、每次冷启动都重复要求重新授权的问题\r\n- [x] [条目] 修复取景地标截图因接口图片地址错误而全部加载失败的问题\r\n- [x] 修复开启过反代镜像，反代镜像失效后切换到新代理后，部分图片仍在使用过期缓存数据导致不能加载的问题\r\n- [x] 修复部分页面首屏渲染报…",
-          "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.40.2/bangumi_v8.40.2_build_20260919.ipa",
-          "size": 28173699
         }
       ]
     },
@@ -872,32 +872,32 @@
       "developerName": "liuliuya2333",
       "subtitle": "哔哩哔哩第三方客户端，SwiftUI 原生界面 + 液态玻璃，mpv / AVPlayer 双播放器",
       "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
-      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=542fc66f452a",
-      "tintColor": "#49a2f5",
-      "size": 34876642,
+      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=c5bd34c104f2",
+      "tintColor": "#46c5a2",
+      "size": 35248305,
       "versions": [
+        {
+          "version": "1.0.57",
+          "date": "2026-12-02T23:57:29Z",
+          "localizedDescription": "### MPV 播放 HDR 和杜比视界\n\n- 在 iPhone 或 iPad 上选择 MPV 后，支持硬解的 HDR 和杜比视界视频可直接由 MPV 播放。画面保留 10 位色深和逐帧杜比视界元数据，系统根据屏幕能力显示。\n- 切换画质时保留播放进度、倍速和静音状态。遇到不兼容的视频输出时，自动尝试 AVPlayer。\n- 修复杜比视界截图偏紫，改善 4K HDR 录制 GIF 的流畅度。截图和 GIF 以 SDR 色彩保存。\n\n已在 iPhone 15 Pro Max 上用 HDR10、杜比视界 Profile 5 和 4K Profile 8.4 样片验证播放，检查了画中画、跳转和截图。B 站测试账号此次最高获得 1080p，在线会员 HDR 片源仍待验证。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.57/LiLite-1.0.57-unsigned.ipa",
+          "size": 35248305,
+          "buildVersion": "82",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.56",
+          "date": "2026-12-02T20:02:42Z",
+          "localizedDescription": "### 首页和动态\n\n- 在「设置 → 外观与布局 → 导航布局」打开「横滑切换主栏目」，就能左右滑动切换首页、动态和我的。开启后，轻点顶栏切换频道和分类。\n- 浏览动态时，顶栏随向下浏览收起，往回滑就展开。分类里移除了「UP 主」，点头像仍可查看该 UP 主的动态。\n- 优化 iPad 顶栏首次出现的位置、多列动态滚动和横滑收尾。调整折叠屏展开与收起后的搜索布局。\n\n### 播放和评论\n\n- 楼内回复在评论区里作为二级页面打开。右滑返回，保留原楼层和阅读位置。点视频链接和短链可直接跳转，返回后接着看。\n- 竖屏视频打开评论时锁住视频切换手势。拖动评论抽屉时，画面和输入栏跟随移动。\n- 快捷收藏、取消收藏和手动选择收藏夹后显示轻哩提示。弹幕密集时也能看清结果。\n- 返回时声音逐渐减弱，中途撤回手势会恢复音量。优化连续打开视频、返回和从小窗还原时的画面与控件。\n- HDR 和杜比视界视频使用系统播放器输出，切回普通画质后恢复所选播放器。\n- 直播间竖屏上下滑动可切换房间。全屏时保留两侧调亮度和音量的手势。\n\n### 设备和系统\n\n- 修复部分重签包搜索投屏设备失败的问题，支持重新搜索和手动添加。\n- 改善 iPhone 备用图标的注册和切换，应用回到前台时同步当前图标。\n- 修复离线缓存选择文件夹、重新授权和迁移时的目录访问问题。\n- iOS 17、18 的液态玻璃选项只作用于底栏，其他控件使用系统样式。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.56/LiLite-1.0.56-unsigned.ipa",
+          "size": 35234006
+        },
         {
           "version": "1.0.55",
           "date": "2026-12-02T07:55:58Z",
           "localizedDescription": "**直播**\n\n- 进直播间更快：点开就先显示房间封面，不再黑屏等画面。\n- 从后台回到直播间不再黑屏：先显示离开时的画面，再自动接到直播最新进度。\n- 直播和视频的画中画重新调过：开了自动画中画时回桌面直接进小窗，点回来无缝退回页面里接着播；直播的小窗里不能快进快退。\n- 底部加了渐变（参照官方），弹幕区顶部渐隐。\n\n**视频**\n\n- 竖屏视频上下滑到下一个时不再卡住不播（快滑、慢拖、滑回去都会接着播）。\n- 热门里的竖屏视频也和推荐一样，直接进上下滑的竖屏模式。\n- 番剧、影视的评论数打开就显示，不用先点评论。\n\n**首页、动态、我的**\n\n- 首页顶部标签间距收紧、居中。\n- 动态页顶部改成透明；切换「全部」和分类时标签不再跳。\n- 写动态：进页面就弹出键盘，底部不再先闪一下选项再切成工具栏。\n- UP 主空间顶栏的渐变改柔和，标签吸顶后变成实底。\n- 「我的」旋转屏幕后头像区不再错位；iPhone 横屏用紧凑布局。\n\n**设置和搜索**\n\n- 关闭搜索时页面不再抽动；键盘弹起时搜索结果不再被挡住；收起键盘时列表下面不再露出白条。\n\n**iOS 17、iOS 18**\n\n- 在二级页面打开液态玻璃再返回，底栏不再变成点不动的旧样式。\n- 导航栏标题不再贴着右上角的按钮。\n- 右滑返回时右上角「保存」这类按钮不再被截掉一半。\n- 弹层右上角的 ✕ 改成正圆；动态页顶部状态栏下不再透出内容；设置页标题和搜索框下不再透字。\n- 从「⋯」菜单打开页面时，等菜单收起再进入。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.55/LiLite-1.0.55-unsigned.ipa",
-          "size": 34876642,
-          "buildVersion": "80",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.54",
-          "date": "2026-12-01T17:46:10Z",
-          "localizedDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.54/LiLite-1.0.54-unsigned.ipa",
-          "size": 34765259
-        },
-        {
-          "version": "1.0.53",
-          "date": "2026-12-01T13:14:13Z",
-          "localizedDescription": "**播放**\n\n- 起播更快：画面和声音同时打开；画面出来之前不再弹控件，也不再闪上一个视频的画面和弹幕。\n- 详情页数据没到之前先显示灰块，到了一次换上；点开简介不再盖住下面的视频。\n- 长按倍速时，高帧率 4K 的画面不再落后于声音。\n- 新增音量均衡，按稿件自带的响度调整，默认关闭。\n- 视频页的点赞、不喜欢、投币、收藏、分享改成一排玻璃圆钮。\n- 竖屏视频：可以清屏，默认显示完整画面，不再放大裁切；「⋯」里可以选铺满（#17）。\n\n**列表与搜索**\n\n- 首页、分区、排行榜、收藏、历史、搜索结果、UP 主空间等统一成一套样式：封面上放时长、进度和角标，页签改成下划线。\n- 搜索结果按类型排版：番剧带评分和选集，用户带最近的视频，专栏标题两行。\n- 搜索结果里的特殊字符不再显示成代码。\n\n**离线缓存**\n\n- 全屏播放和在线使用同一套播放界面：更多、倍速、字幕、弹幕都有，旋转不再露白边。\n- 列表、缓存视频页、分组页重做，多选操作放到底栏，删除确认在按钮旁边。\n\n**直播**\n\n- 直播间和直播首页重做：页头、弹幕区、输入条、分区；竖屏直播铺满。\n\n**首页、动态与评论**\n\n- 推荐过滤可以按发布时间，首页卡片可以显示发布日期（默认关闭）；网页端推荐也能屏蔽竖屏视频。\n- 动态页顶部和两级标签重做，加了写动态按钮。\n- 评论可以按用户名正则屏蔽；评论设置、推荐过滤从返回键离开也会保存。\n\n**iOS 17、iOS 18**\n\n- 新增液态玻璃：底栏、导航栏按钮、搜索栏和播放器面板，样式参照 iOS 27。可以在「外观与布局」里关掉。\n- 列表边距、卡片、导航栏按钮和标题按 iOS 27 的位置重新对齐。\n- 首页返回时搜索框不再消失，底栏选中块不再停在上一个页签。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltS…",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.53/LiLite-1.0.53-unsigned.ipa",
-          "size": 34670468
+          "size": 34876642
         }
       ]
     },
@@ -1507,6 +1507,41 @@
           "localizedDescription": "## What's Changed\n\n### Bug fixes\n* Log and alert when hardware decoding falls back to software mid-playback\n* Reload the avfoundation audio output when it restarts while paused\n* Keep the display link paused while the app is in the background\n* Open SwiftData and TipKit stores after didFinishLaunching on iOS",
           "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
           "size": 39795855
+        }
+      ]
+    },
+    {
+      "name": "文析助手",
+      "bundleIdentifier": "com.asterlink.app",
+      "developerName": "z7786",
+      "subtitle": "文析助手：聚合 17 家网盘的解析与管理，安卓 / iOS / Windows / macOS 都有",
+      "localizedDescription": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
+      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.asterlink.app.png?v=b44845379901",
+      "tintColor": "#2783f5",
+      "size": 40136908,
+      "versions": [
+        {
+          "version": "2.4.5+245",
+          "date": "2026-11-27T15:09:29Z",
+          "localizedDescription": "【新增】\n\n- 网盘备份账号信息。\n- 常见文档本地预览，支持 PDF、DOCX、表格、PPTX。\n- 设备互联支持网页文件传输。\n- 单文件批量分享，一次生成多个独立链接。\n- 支持添加 WebDAV 网盘。\n- 收藏分类设置。\n- 电脑下载目录选择与最近位置记忆。\n\n【修复】\n\n- 优化网盘传输的稳定性，使用上传功能的用户建议更新。\n- 修复天翼网页登录检测卡住、大文件下载校验失败。\n- 修复蓝奏部分链接下载异常。\n- 修复 PikPak 链接及密码识别。\n- 修复 Windows 最小化任务栏隐藏、Win+V 无法粘贴及部分启动异常。\n- 修复 UC 网盘视频下载。\n\n安装包包含 Android ARM64、Windows x64/ARM64 安装版与便携版、macOS ARM64，以及 iOS ARM64。iOS IPA 需自行签名；macOS 为未公证测试包。文件校验值见 `SHA256SUMS.txt`。",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.4.5%2B245/asterlink-2.4.5%2B245-ios-arm64-unsigned.ipa",
+          "size": 40136908,
+          "buildVersion": "245",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.3.5+235",
+          "date": "2026-11-16T05:15:46Z",
+          "localizedDescription": "## 文析助手 2.3.5\r\n\r\n1. 百度网盘下载已优化，低版本将逐步失效，请更新后再使用百度网盘\r\n2. 跨盘文件传输速度优化\r\n3. 修复天翼云盘大文件下载校验失败\r\n4. 修复移动云盘口令子目录解析失败\r\n5. 新增在线字幕\r\n6. 新增视频缩放功能\r\n7. 修复视频投屏\r\n8. 新增二维码链接识别\r\n9. 平板显示优化\r\n\r\n### 安装包\r\n\r\n- Android ARM64 APK，沿用原应用签名，可覆盖安装。\r\n- Windows x64 / ARM64 安装版及便携 ZIP。\r\n- macOS 苹果芯片 ARM64 测试 DMG 及 ZIP。\r\n- iOS ARM64 未签名 IPA，需自行签名安装。\r\n\r\nmacOS 包使用临时签名，尚未完成 Developer ID 签名和公证。SHA256SUMS.txt 可核对所有安装文件。\r\n\r\n各端由同一份前端源码经 GitHub Actions 构建，构建、测试及包检查记录：\r\n\r\n- [release.yml](https://github.com/z7786/wenxi/actions/runs/43838594465)\r\n- [ios.yml](https://github.com/z7786/wenxi/actions/runs/43838606342)\r\n- [macos.yml](https://github.com/z7786/wenxi/actions/runs/43838611968)\r\n\r\n- [Android ARM64 构建](https://github.com/z7786/wenxi/actions/runs/43824891586)\r\n\r\n[构建源码](https://github.com/z7786/wenxi/commit/1b2fc625109472793ceddc32ed…",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.3.5%2B235/asterlink-2.3.5%2B235-ios-arm64-unsigned.ipa",
+          "size": 36874704
+        },
+        {
+          "version": "2.3.1+231",
+          "date": "2026-11-11T18:18:59Z",
+          "localizedDescription": "## 文析助手 2.3.1+231\r\n\r\n全部平台按同一份客户端源码重新编译，覆盖本 Release 原有的 2.3.1 安装包。Android 沿用原签名，可覆盖安装。\r\n\r\n- 修复一次选择多个文件或整个文件夹跨盘传输仍逐个下载的问题：批量文件也会同时下载和上传，默认同时处理 3 个文件，可调为 1–8 个；多个批次共用此文件数上限，文件完成后自动补充。\r\n- 上传页面按下载页样式直接显示“同时处理数”，下拉提供 1、2、3、5、8 和自定义输入，修改后立即生效；调低上限时让已经开始的文件完成。\r\n- 解除下载内核固定 3 个任务的二次排队，普通下载与跨盘传输分别使用各自的并发设置；保留各网盘连接数与账号限制。\r\n- 跨盘批次独立停止、继续及显示进度，行内显示同时下载与上传的文件数并汇总速度；继续前等待全部旧文件结束，同名目标顺序处理，多个中转下载共同预留缓存空间，避免文件完成时误清理其他文件的中转缓存。\r\n- 修复磁力及种子解析没有文件夹的问题：按原目录层级显示，支持展开、收起和整夹勾选，保留原文件下载路径与在线播放。\r\n- 优化 Windows 与 iOS 点击搜索后的稳定性：需要隐藏网页的来源改用现有后台补搜，普通来源继续在本机搜索；iOS 本机来源最多同时运行两个，连续搜索等待旧任务释放后再启动。\r\n- 限制搜索缓存及封面解码尺寸，iOS 内存告警或进入后台时释放搜索资源；增加搜索阶段日志，方便继续定位概率闪退。\r\n- 修复 Android 铺满画面时视频信息和控制栏的水平偏移：两层分别按左右安全边距的较大值居中，避让刘海与导航区；尺寸变化后使用当前视口边距，布局独立于视频分辨率、比例、缩放和平移。\r\n- 保留 2.3.1 已有的夸克手机移动转存及网页回退、搜索网盘展示开关、拖动排序、无痕搜索、播放器和下载改进。\r\n\r\n## 下载与安装\r\n\r\nAndroid A…",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.3.1%2B231/asterlink-2.3.1%2B231-ios-arm64-unsigned.ipa",
+          "size": 36026427
         }
       ]
     }

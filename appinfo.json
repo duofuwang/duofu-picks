@@ -305,15 +305,6 @@
     "size": 4420454,
     "source_repo": "missuo/kumone"
   },
-  "itzzace/ytkace@1.1.9": {
-    "bundleIdentifier": "com.google.ios.youtube",
-    "displayName": "YouTube",
-    "version": "21.47.6",
-    "build": "21.47.6",
-    "minOSVersion": "17.0",
-    "size": 143414110,
-    "source_repo": "itzzace/ytkace"
-  },
   "darriousliu/PiPixiv@2.7.0": {
     "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
     "displayName": "PiPixiv",
@@ -367,15 +358,6 @@
     "minOSVersion": "15.0",
     "size": 30376353,
     "source_repo": "Predidit/Kazumi"
-  },
-  "czy0729/Bangumi@8.42.3": {
-    "bundleIdentifier": "tv.bangumi.czy0729",
-    "displayName": "Bangumi",
-    "version": "8.42.2",
-    "build": "1",
-    "minOSVersion": "16.4",
-    "size": 31340480,
-    "source_repo": "czy0729/Bangumi"
   },
   "Jellify-Music/App@1.4.2": {
     "bundleIdentifier": "com.cosmonautical.jellify",
@@ -539,15 +521,6 @@
     "size": 48777090,
     "source_repo": "Lingyan000/fluxdo"
   },
-  "liuliuya2333/LiLite@1.0.55": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.55",
-    "build": "80",
-    "minOSVersion": "17.0",
-    "size": 34876642,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "oneamendez/crate-ios@0.2.1": {
     "bundleIdentifier": "com.amendez.crate",
     "displayName": "crate",
@@ -556,5 +529,41 @@
     "minOSVersion": "18.0",
     "size": 16387842,
     "source_repo": "oneamendez/crate-ios"
+  },
+  "itzzace/ytkace@1.2.0": {
+    "bundleIdentifier": "com.google.ios.youtube",
+    "displayName": "YouTube",
+    "version": "21.47.6",
+    "build": "21.47.6",
+    "minOSVersion": "17.0",
+    "size": 143520669,
+    "source_repo": "itzzace/ytkace"
+  },
+  "czy0729/Bangumi@8.42.4": {
+    "bundleIdentifier": "tv.bangumi.czy0729",
+    "displayName": "Bangumi",
+    "version": "8.42.4",
+    "build": "1",
+    "minOSVersion": "16.4",
+    "size": 30154735,
+    "source_repo": "czy0729/Bangumi"
+  },
+  "z7786/wenxi@2.4.5+245": {
+    "bundleIdentifier": "com.asterlink.app",
+    "displayName": "文析助手",
+    "version": "2.4.5",
+    "build": "245",
+    "minOSVersion": "13.0",
+    "size": 40136908,
+    "source_repo": "z7786/wenxi"
+  },
+  "liuliuya2333/LiLite@1.0.57": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.57",
+    "build": "82",
+    "minOSVersion": "17.0",
+    "size": 35248305,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
