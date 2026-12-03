@@ -215,15 +215,6 @@
     "size": 8940737,
     "source_repo": "Wow-CaiCai/Coda"
   },
-  "Rone89/cilicili@2.0.0": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.0",
-    "build": "234",
-    "minOSVersion": "26.1",
-    "size": 27322877,
-    "source_repo": "Rone89/cilicili"
-  },
   "XITRIX/iTorrent@2.3.0-1": {
     "bundleIdentifier": "com.xitrix.iTorrent2",
     "displayName": "iTorrent",
@@ -268,5 +259,14 @@
     "minOSVersion": "13.0",
     "size": 40136908,
     "source_repo": "z7786/wenxi"
+  },
+  "Rone89/cilicili@2.0.1": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.0.1",
+    "build": "334",
+    "minOSVersion": "26.1",
+    "size": 27768231,
+    "source_repo": "Rone89/cilicili"
   }
 }
