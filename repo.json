@@ -258,7 +258,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "App Store 多区账号下载器，支持原生安装并覆盖保留数据",
-      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/app.local.iPadn.png?v=773c4b3e1220",
       "tintColor": "#6156e2",
       "size": 49971723,

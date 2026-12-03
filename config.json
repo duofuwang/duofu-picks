@@ -150,60 +150,9 @@
   },
   "candidates": [
     {
-      "repo": "utmapp/UTM",
-      "subtitle": "在 iPhone/iPad 上跑 Windows、Linux 虚拟机",
-      "asset": "^UTM-HV\\.ipa$"
-    },
-    {
-      "repo": "altstoreio/AltStore",
-      "subtitle": "AltStore 官方本体，非越狱设备自签商店"
-    },
-    {
-      "repo": "Lakr233/Asspp",
-      "subtitle": "多区 Apple ID 的 App Store 客户端，可下载已签名 IPA"
-    },
-    {
-      "repo": "ish-app/ish",
-      "subtitle": "iOS 上的 Linux shell（Alpine）",
-      "includePrereleases": true
-    },
-    {
-      "repo": "Provenance-Emu/Provenance",
-      "subtitle": "iOS/tvOS 多机种复古游戏模拟器前端",
-      "asset": "^Provenance-iOS\\.ipa$",
-      "includePrereleases": true
-    },
-    {
-      "repo": "FrizzleM/SideInstaller",
-      "subtitle": "在 iOS 27 设备上纯端侧安装 SideStore"
-    },
-    {
-      "repo": "Re13orn/IPA-Decrypt",
-      "subtitle": "下载并解密 App Store / TestFlight 的 IPA，可回溯历史版本",
-      "asset": "^IPA-Decrypt-iOS-.*\\.ipa$",
-      "versionFrom": "asset"
-    },
-    {
-      "repo": "OnionBrowser/OnionBrowser",
-      "subtitle": "基于 Tor 的隐私浏览器"
-    },
-    {
-      "repo": "mirazbakis/AltLoad",
-      "subtitle": "纯端侧安装/自动刷新 AltStore、SideStore",
-      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/site/AltLoad.png"
-    },
-    {
       "repo": "mxhm11cr/LinuxRunner",
       "subtitle": "在 iPhone/iPad 跑 ARM64 Linux 用户态与桌面程序",
       "iconURL": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/main/assets/branding/linuxrunner-icon.png"
-    },
-    {
-      "repo": "YangJiiii/3105",
-      "subtitle": "iOS 应用数据浏览器 + 便携补丁管理器"
-    },
-    {
-      "repo": "weiran/Hackers",
-      "subtitle": "SwiftUI 写的 Hacker News 阅读器"
     },
     {
       "repo": "Predidit/Kazumi",
@@ -218,40 +167,13 @@
       "subtitle": "漫画 / 小说 / 视频阅读器，支持扩展源"
     },
     {
-      "repo": "yattee/yattee",
-      "subtitle": "面向隐私的视频播放器（Invidious / Piped）",
-      "asset": "-iOS\\.ipa$",
-      "includePrereleases": true
-    },
-    {
-      "repo": "Chevey339/kelivo",
-      "subtitle": "Flutter 跨平台 LLM 聊天客户端"
-    },
-    {
       "repo": "jiangtian616/JHenTai",
       "subtitle": "e-hentai / exhentai 跨平台漫画客户端"
-    },
-    {
-      "repo": "deretame/Breeze",
-      "subtitle": "插件式漫画阅读器"
-    },
-    {
-      "repo": "CyrilPeng/Venera-Next",
-      "subtitle": "跨平台漫画阅读器，本地 / WebDAV / 网络源"
     },
     {
       "repo": "EhPanda-Team/EhPanda",
       "subtitle": "SwiftUI + TCA 的 E-Hentai 客户端",
       "includePrereleases": true
-    },
-    {
-      "repo": "Jellify-Music/App",
-      "subtitle": "Jellyfin 音乐播放器",
-      "asset": "^Jellify-.*\\.ipa$"
-    },
-    {
-      "repo": "missuo/kumone",
-      "subtitle": "SwiftUI 原生音乐播放器「雲の音」"
     },
     {
       "repo": "Wow-CaiCai/Coda",
@@ -263,77 +185,16 @@
       "includePrereleases": true
     },
     {
-      "repo": "GopeedLab/gopeed",
-      "subtitle": "现代下载管理器，HTTP / BT / 磁力",
-      "includePrereleases": true
-    },
-    {
-      "repo": "lollipopkit/flutter_server_box",
-      "subtitle": "ServerBox：服务器状态监控与运维工具箱"
-    },
-    {
-      "repo": "linroid/Ketch",
-      "subtitle": "跨平台开源下载管理器"
-    },
-    {
       "repo": "z7786/wenxi",
       "subtitle": "文析助手：聚合 17 家网盘的解析与管理，安卓 / iOS / Windows / macOS 都有"
-    },
-    {
-      "repo": "simonoppowa/OpenNutriTracker",
-      "subtitle": "开源卡路里 / 营养追踪"
-    },
-    {
-      "repo": "FriesI23/mhabit",
-      "subtitle": "习惯打卡，智能评分 + WebDAV 同步"
-    },
-    {
-      "repo": "ossappscollective/oss-weather",
-      "subtitle": "无广告开源天气应用"
     },
     {
       "repo": "Termix-SSH/Mobile",
       "subtitle": "Termix 服务器 / SSH 管理移动端"
     },
     {
-      "repo": "lwh0630/TokenBar",
-      "subtitle": "AI 额度监控（Codex / Claude / Cursor）"
-    },
-    {
-      "repo": "cogwheel0/conduit",
-      "subtitle": "Open WebUI / OpenAI 兼容接口的原生客户端"
-    },
-    {
-      "repo": "JiangNanGenius/floe-agent",
-      "subtitle": "iPad 优先的本地 AI Agent，带 3D/CAD 编辑"
-    },
-    {
-      "repo": "Lingyan000/fluxdo",
-      "subtitle": "Linux.do 论坛第三方客户端"
-    },
-    {
-      "repo": "aeharding/voyager",
-      "subtitle": "Lemmy / Piefed 社区客户端"
-    },
-    {
-      "repo": "project-robius/robrix",
-      "subtitle": "Rust 编写的 Matrix 聊天客户端"
-    },
-    {
-      "repo": "darriousliu/PiPixiv",
-      "subtitle": "Compose Multiplatform 的 Pixiv 客户端"
-    },
-    {
-      "repo": "willfaust/Madeira",
-      "subtitle": "用 FEX-Emu + Wine + DXMT 在 iOS 跑 x86 Windows 游戏"
-    },
-    {
       "repo": "Leviidev/Husk",
       "subtitle": "在 iOS 上原生 / 模拟运行 Android"
-    },
-    {
-      "repo": "wszqkzqk/PvZ-Portable",
-      "subtitle": "植物大战僵尸社区重实现"
     },
     {
       "repo": "Rone89/cilicili",
@@ -342,10 +203,6 @@
     {
       "repo": "liuliuya2333/LiLite",
       "subtitle": "哔哩哔哩第三方客户端，SwiftUI 原生界面 + 液态玻璃，mpv / AVPlayer 双播放器"
-    },
-    {
-      "repo": "oneamendez/crate-ios",
-      "subtitle": "在 iPhone / iPad 上跑 Linux 桌面虚拟机，需 JIT 与 LocalDevVPN"
     }
   ],
   "maxVersions": 3,
