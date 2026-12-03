@@ -394,7 +394,7 @@
       "size": 40136908,
       "versions": [
         {
-          "version": "2.4.5+245",
+          "version": "2.4.5",
           "date": "2026-11-27T15:09:29Z",
           "localizedDescription": "【新增】\n\n- 网盘备份账号信息。\n- 常见文档本地预览，支持 PDF、DOCX、表格、PPTX。\n- 设备互联支持网页文件传输。\n- 单文件批量分享，一次生成多个独立链接。\n- 支持添加 WebDAV 网盘。\n- 收藏分类设置。\n- 电脑下载目录选择与最近位置记忆。\n\n【修复】\n\n- 优化网盘传输的稳定性，使用上传功能的用户建议更新。\n- 修复天翼网页登录检测卡住、大文件下载校验失败。\n- 修复蓝奏部分链接下载异常。\n- 修复 PikPak 链接及密码识别。\n- 修复 Windows 最小化任务栏隐藏、Win+V 无法粘贴及部分启动异常。\n- 修复 UC 网盘视频下载。\n\n安装包包含 Android ARM64、Windows x64/ARM64 安装版与便携版、macOS ARM64，以及 iOS ARM64。iOS IPA 需自行签名；macOS 为未公证测试包。文件校验值见 `SHA256SUMS.txt`。",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.4.5%2B245/asterlink-2.4.5%2B245-ios-arm64-unsigned.ipa",
@@ -403,14 +403,14 @@
           "minOSVersion": "13.0"
         },
         {
-          "version": "2.3.5+235",
+          "version": "2.3.5",
           "date": "2026-11-16T05:15:46Z",
           "localizedDescription": "## 文析助手 2.3.5\r\n\r\n1. 百度网盘下载已优化，低版本将逐步失效，请更新后再使用百度网盘\r\n2. 跨盘文件传输速度优化\r\n3. 修复天翼云盘大文件下载校验失败\r\n4. 修复移动云盘口令子目录解析失败\r\n5. 新增在线字幕\r\n6. 新增视频缩放功能\r\n7. 修复视频投屏\r\n8. 新增二维码链接识别\r\n9. 平板显示优化\r\n\r\n### 安装包\r\n\r\n- Android ARM64 APK，沿用原应用签名，可覆盖安装。\r\n- Windows x64 / ARM64 安装版及便携 ZIP。\r\n- macOS 苹果芯片 ARM64 测试 DMG 及 ZIP。\r\n- iOS ARM64 未签名 IPA，需自行签名安装。\r\n\r\nmacOS 包使用临时签名，尚未完成 Developer ID 签名和公证。SHA256SUMS.txt 可核对所有安装文件。\r\n\r\n各端由同一份前端源码经 GitHub Actions 构建，构建、测试及包检查记录：\r\n\r\n- [release.yml](https://github.com/z7786/wenxi/actions/runs/43838594465)\r\n- [ios.yml](https://github.com/z7786/wenxi/actions/runs/43838606342)\r\n- [macos.yml](https://github.com/z7786/wenxi/actions/runs/43838611968)\r\n\r\n- [Android ARM64 构建](https://github.com/z7786/wenxi/actions/runs/43824891586)\r\n\r\n[构建源码](https://github.com/z7786/wenxi/commit/1b2fc625109472793ceddc32ed…",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.3.5%2B235/asterlink-2.3.5%2B235-ios-arm64-unsigned.ipa",
           "size": 36874704
         },
         {
-          "version": "2.3.1+231",
+          "version": "2.3.1",
           "date": "2026-11-11T18:18:59Z",
           "localizedDescription": "## 文析助手 2.3.1+231\r\n\r\n全部平台按同一份客户端源码重新编译，覆盖本 Release 原有的 2.3.1 安装包。Android 沿用原签名，可覆盖安装。\r\n\r\n- 修复一次选择多个文件或整个文件夹跨盘传输仍逐个下载的问题：批量文件也会同时下载和上传，默认同时处理 3 个文件，可调为 1–8 个；多个批次共用此文件数上限，文件完成后自动补充。\r\n- 上传页面按下载页样式直接显示“同时处理数”，下拉提供 1、2、3、5、8 和自定义输入，修改后立即生效；调低上限时让已经开始的文件完成。\r\n- 解除下载内核固定 3 个任务的二次排队，普通下载与跨盘传输分别使用各自的并发设置；保留各网盘连接数与账号限制。\r\n- 跨盘批次独立停止、继续及显示进度，行内显示同时下载与上传的文件数并汇总速度；继续前等待全部旧文件结束，同名目标顺序处理，多个中转下载共同预留缓存空间，避免文件完成时误清理其他文件的中转缓存。\r\n- 修复磁力及种子解析没有文件夹的问题：按原目录层级显示，支持展开、收起和整夹勾选，保留原文件下载路径与在线播放。\r\n- 优化 Windows 与 iOS 点击搜索后的稳定性：需要隐藏网页的来源改用现有后台补搜，普通来源继续在本机搜索；iOS 本机来源最多同时运行两个，连续搜索等待旧任务释放后再启动。\r\n- 限制搜索缓存及封面解码尺寸，iOS 内存告警或进入后台时释放搜索资源；增加搜索阶段日志，方便继续定位概率闪退。\r\n- 修复 Android 铺满画面时视频信息和控制栏的水平偏移：两层分别按左右安全边距的较大值居中，避让刘海与导航区；尺寸变化后使用当前视口边距，布局独立于视频分辨率、比例、缩放和平移。\r\n- 保留 2.3.1 已有的夸克手机移动转存及网页回退、搜索网盘展示开关、拖动排序、无痕搜索、播放器和下载改进。\r\n\r\n## 下载与安装\r\n\r\nAndroid A…",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.3.1%2B231/asterlink-2.3.1%2B231-ios-arm64-unsigned.ipa",

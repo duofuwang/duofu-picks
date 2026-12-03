@@ -186,7 +186,9 @@
     },
     {
       "repo": "z7786/wenxi",
-      "subtitle": "文析助手：聚合 17 家网盘的解析与管理，安卓 / iOS / Windows / macOS 都有"
+      "subtitle": "文析助手：聚合 17 家网盘的解析与管理，安卓 / iOS / Windows / macOS 都有",
+      "versionFrom": "asset",
+      "asset": "-ios-arm64-unsigned\\.ipa$"
     },
     {
       "repo": "Termix-SSH/Mobile",
