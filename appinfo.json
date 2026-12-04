@@ -242,15 +242,6 @@
     "size": 30154735,
     "source_repo": "czy0729/Bangumi"
   },
-  "liuliuya2333/LiLite@1.0.58": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.58",
-    "build": "83",
-    "minOSVersion": "17.0",
-    "size": 35253874,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "z7786/wenxi@2.4.5": {
     "bundleIdentifier": "com.asterlink.app",
     "displayName": "文析助手",
@@ -268,5 +259,14 @@
     "minOSVersion": "26.1",
     "size": 27768231,
     "source_repo": "Rone89/cilicili"
+  },
+  "liuliuya2333/LiLite@1.0.59": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.59",
+    "build": "84",
+    "minOSVersion": "17.0",
+    "size": 35289116,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
