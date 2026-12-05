@@ -118,14 +118,14 @@
       "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/wow.caicai.coda.png?v=803beae61515",
       "tintColor": "#187ef5",
-      "size": 10021259,
+      "size": 10058226,
       "versions": [
         {
           "version": "0.1.5",
-          "date": "2026-12-05T07:18:47Z",
+          "date": "2026-12-05T12:31:45Z",
           "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中…",
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.5/Coda-iOS-0.1.5.ipa",
-          "size": 10021259,
+          "size": 10058226,
           "buildVersion": "12",
           "minOSVersion": "16.0"
         },
@@ -293,30 +293,30 @@
       "localizedDescription": "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。Native third-party Bilibili client for iOS. Unsigned IPA for sideloading.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.liuliuya.PiliNative.png?v=c5bd34c104f2",
       "tintColor": "#46c5a2",
-      "size": 35316205,
+      "size": 35833118,
       "versions": [
+        {
+          "version": "1.0.63",
+          "date": "2026-12-05T11:58:51Z",
+          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.63/LiLite-1.0.63-unsigned.ipa",
+          "size": 35833118,
+          "buildVersion": "88",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.62",
+          "date": "2026-12-05T09:50:25Z",
+          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳过，跳过后可以「回看」。需要自己填写模型服务的 API Key（默认 DeepSeek，也支持 OpenAI 兼容接口），Key 只存在钥匙串里、不进备份，用量由你自己的账号计费。和普通空降助手二选一；没有字幕的视频不会分析。\n\n### 空降助手\n\n- 服务器改为 bsb.prts.cc，连不上时自动换到备用的 bsb.mugendaimewtype.com。也可以在 设置 › 播放器 › 空降助…",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.62/LiLite-1.0.62-unsigned.ipa",
+          "size": 35824375
+        },
         {
           "version": "1.0.61",
           "date": "2026-12-04T18:25:32Z",
           "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
           "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.61/LiLite-1.0.61-unsigned.ipa",
-          "size": 35316205,
-          "buildVersion": "86",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.60",
-          "date": "2026-12-04T01:13:54Z",
-          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
-          "size": 35311561
-        },
-        {
-          "version": "1.0.59",
-          "date": "2026-12-03T18:09:05Z",
-          "localizedDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n- iPad 和 iPhone Duo 展开时，评论区显示在右侧栏，楼中楼在栏内展开。右侧评论栏不再被竖向标签栏挡住，右边不再空出一条。\n- iPhone Duo 外屏打开评论后展开，评论转到右侧栏，视频停在原来那一页；外屏进入竖屏视频再展开，不再出现空白侧栏和底栏。\n- 从推荐页进入竖屏视频时，已关注的 UP 主不再显示「+关注」。\n- 上下滑动切换视频时不再有触感反馈。\n\n### 首页、动态和播放\n\n- iPad 启动时，首页顶栏不再在顶部标签栏旁边和下一行之间来回跳动。\n- 优化 iPad 动态瀑布流的上下滚动性能。动态页顶栏不再随滚动自动收起，修复顶栏高度来回抽动。\n- 锁屏或切到后台一会儿再回来，系统播放器不再黑屏一直加载。\n- 应用内小窗可以用双指缩放大小，松手后记住。\n- 投币成功、已投过币和已完成三连改为轻提示，不再弹出需要关闭的对话框。\n- iOS 26 起，「点我发弹幕」和关注按钮使用液态玻璃。直播页分区改为胶囊标签。\n\n### 设备和系统\n\n- iOS 27 进入设置、关注列表等带搜索框的页面时，搜索框不再先丢失玻璃样式再恢复。\n- 选择缓存和图片保存文件夹改由系统直接弹出文件选择器，自签安装点「打开」也能选中文件夹。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.59/LiLite-1.0.59-unsigned.ipa",
-          "size": 35289116
+          "size": 35316205
         }
       ]
     },
@@ -391,16 +391,23 @@
       "localizedDescription": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.asterlink.app.png?v=b44845379901",
       "tintColor": "#2783f5",
-      "size": 40136908,
+      "size": 40347377,
       "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-05T09:08:01Z",
+          "localizedDescription": "- 播放保留双指缩放，三指和四指触摸立即撤回本轮变换。播放器新增字幕文字颜色设置，同目录下一集可延续手动音轨和内嵌字幕选择。\r\n- WebDAV 上传成功后清理 Android 文件选择器的缓存副本，失败时保留供重试。FTP、SMB 支持文件浏览、上传、下载和分类备份恢复。\r\n- 收藏恢复后显示内容和分类，缺少账号的收藏可从收藏页关联后打开。\r\n- 整文件夹下载按文件夹显示整体进度，点击后查看和管理各个文件，重启后保留分组。\r\n- 夸克账号下载优先使用快传，实验性功能新增默认开启的“夸克下载新接口”开关，关闭后重新取链和失败重试使用普通接口。\r\n- 更新夸克与 UC 游客下载受限提示，引导登录对应网盘并重新解析分享链接后下载。\r\n- 推荐资源预览支持文件下载与转存，优化搜索及解析页面的操作体验。\r\n- 优化播放器横竖屏切换、双击暂停和画面控制，改进下载管理布局。\r\n- 修复文件夹上传、跨盘传输和 Android 局域网传输的兼容问题。\r\n\r\n包含 Android ARM64 APK、Windows x64/ARM64 安装版与便携版、macOS Apple 芯片/Intel DMG 与 ZIP，以及 iOS ARM64 IPA。iOS IPA 需自行签名，macOS 为未公证测试包。校验值见 `SHA256SUMS.txt`。\r\n\r\n各平台产物来自同一源码提交 `a2d9f036608aab9079f560b9b7a861eaf2c095f5`，由 GitHub Actions 构建并通过对应检查。Android 签名与上一版一致。尚未进行全部平台真机覆盖安装验收。",
+          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
+          "size": 40347377,
+          "buildVersion": "260",
+          "minOSVersion": "13.0"
+        },
         {
           "version": "2.4.5",
           "date": "2026-11-27T15:09:29Z",
           "localizedDescription": "【新增】\n\n- 网盘备份账号信息。\n- 常见文档本地预览，支持 PDF、DOCX、表格、PPTX。\n- 设备互联支持网页文件传输。\n- 单文件批量分享，一次生成多个独立链接。\n- 支持添加 WebDAV 网盘。\n- 收藏分类设置。\n- 电脑下载目录选择与最近位置记忆。\n\n【修复】\n\n- 优化网盘传输的稳定性，使用上传功能的用户建议更新。\n- 修复天翼网页登录检测卡住、大文件下载校验失败。\n- 修复蓝奏部分链接下载异常。\n- 修复 PikPak 链接及密码识别。\n- 修复 Windows 最小化任务栏隐藏、Win+V 无法粘贴及部分启动异常。\n- 修复 UC 网盘视频下载。\n\n安装包包含 Android ARM64、Windows x64/ARM64 安装版与便携版、macOS ARM64，以及 iOS ARM64。iOS IPA 需自行签名；macOS 为未公证测试包。文件校验值见 `SHA256SUMS.txt`。",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.4.5%2B245/asterlink-2.4.5%2B245-ios-arm64-unsigned.ipa",
-          "size": 40136908,
-          "buildVersion": "245",
-          "minOSVersion": "13.0"
+          "size": 40136908
         },
         {
           "version": "2.3.5",
@@ -408,13 +415,6 @@
           "localizedDescription": "## 文析助手 2.3.5\r\n\r\n1. 百度网盘下载已优化，低版本将逐步失效，请更新后再使用百度网盘\r\n2. 跨盘文件传输速度优化\r\n3. 修复天翼云盘大文件下载校验失败\r\n4. 修复移动云盘口令子目录解析失败\r\n5. 新增在线字幕\r\n6. 新增视频缩放功能\r\n7. 修复视频投屏\r\n8. 新增二维码链接识别\r\n9. 平板显示优化\r\n\r\n### 安装包\r\n\r\n- Android ARM64 APK，沿用原应用签名，可覆盖安装。\r\n- Windows x64 / ARM64 安装版及便携 ZIP。\r\n- macOS 苹果芯片 ARM64 测试 DMG 及 ZIP。\r\n- iOS ARM64 未签名 IPA，需自行签名安装。\r\n\r\nmacOS 包使用临时签名，尚未完成 Developer ID 签名和公证。SHA256SUMS.txt 可核对所有安装文件。\r\n\r\n各端由同一份前端源码经 GitHub Actions 构建，构建、测试及包检查记录：\r\n\r\n- [release.yml](https://github.com/z7786/wenxi/actions/runs/43838594465)\r\n- [ios.yml](https://github.com/z7786/wenxi/actions/runs/43838606342)\r\n- [macos.yml](https://github.com/z7786/wenxi/actions/runs/43838611968)\r\n\r\n- [Android ARM64 构建](https://github.com/z7786/wenxi/actions/runs/43824891586)\r\n\r\n[构建源码](https://github.com/z7786/wenxi/commit/1b2fc625109472793ceddc32ed…",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.3.5%2B235/asterlink-2.3.5%2B235-ios-arm64-unsigned.ipa",
           "size": 36874704
-        },
-        {
-          "version": "2.3.1",
-          "date": "2026-11-11T18:18:59Z",
-          "localizedDescription": "## 文析助手 2.3.1+231\r\n\r\n全部平台按同一份客户端源码重新编译，覆盖本 Release 原有的 2.3.1 安装包。Android 沿用原签名，可覆盖安装。\r\n\r\n- 修复一次选择多个文件或整个文件夹跨盘传输仍逐个下载的问题：批量文件也会同时下载和上传，默认同时处理 3 个文件，可调为 1–8 个；多个批次共用此文件数上限，文件完成后自动补充。\r\n- 上传页面按下载页样式直接显示“同时处理数”，下拉提供 1、2、3、5、8 和自定义输入，修改后立即生效；调低上限时让已经开始的文件完成。\r\n- 解除下载内核固定 3 个任务的二次排队，普通下载与跨盘传输分别使用各自的并发设置；保留各网盘连接数与账号限制。\r\n- 跨盘批次独立停止、继续及显示进度，行内显示同时下载与上传的文件数并汇总速度；继续前等待全部旧文件结束，同名目标顺序处理，多个中转下载共同预留缓存空间，避免文件完成时误清理其他文件的中转缓存。\r\n- 修复磁力及种子解析没有文件夹的问题：按原目录层级显示，支持展开、收起和整夹勾选，保留原文件下载路径与在线播放。\r\n- 优化 Windows 与 iOS 点击搜索后的稳定性：需要隐藏网页的来源改用现有后台补搜，普通来源继续在本机搜索；iOS 本机来源最多同时运行两个，连续搜索等待旧任务释放后再启动。\r\n- 限制搜索缓存及封面解码尺寸，iOS 内存告警或进入后台时释放搜索资源；增加搜索阶段日志，方便继续定位概率闪退。\r\n- 修复 Android 铺满画面时视频信息和控制栏的水平偏移：两层分别按左右安全边距的较大值居中，避让刘海与导航区；尺寸变化后使用当前视口边距，布局独立于视频分辨率、比例、缩放和平移。\r\n- 保留 2.3.1 已有的夸克手机移动转存及网页回退、搜索网盘展示开关、拖动排序、无痕搜索、播放器和下载改进。\r\n\r\n## 下载与安装\r\n\r\nAndroid A…",
-          "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.3.1%2B231/asterlink-2.3.1%2B231-ios-arm64-unsigned.ipa",
-          "size": 36026427
         }
       ]
     }

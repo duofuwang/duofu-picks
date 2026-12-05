@@ -233,15 +233,6 @@
     "size": 30154735,
     "source_repo": "czy0729/Bangumi"
   },
-  "z7786/wenxi@2.4.5": {
-    "bundleIdentifier": "com.asterlink.app",
-    "displayName": "文析助手",
-    "version": "2.4.5",
-    "build": "245",
-    "minOSVersion": "13.0",
-    "size": 40136908,
-    "source_repo": "z7786/wenxi"
-  },
   "Rone89/cilicili@2.0.1": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -251,15 +242,6 @@
     "size": 27768231,
     "source_repo": "Rone89/cilicili"
   },
-  "liuliuya2333/LiLite@1.0.61": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.61",
-    "build": "86",
-    "minOSVersion": "17.0",
-    "size": 35316205,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "Wow-CaiCai/Coda@0.1.5": {
     "bundleIdentifier": "wow.caicai.coda",
     "displayName": "Coda",
@@ -268,5 +250,23 @@
     "minOSVersion": "16.0",
     "size": 10021259,
     "source_repo": "Wow-CaiCai/Coda"
+  },
+  "z7786/wenxi@2.6.0": {
+    "bundleIdentifier": "com.asterlink.app",
+    "displayName": "文析助手",
+    "version": "2.6.0",
+    "build": "260",
+    "minOSVersion": "13.0",
+    "size": 40347377,
+    "source_repo": "z7786/wenxi"
+  },
+  "liuliuya2333/LiLite@1.0.63": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.63",
+    "build": "88",
+    "minOSVersion": "17.0",
+    "size": 35833118,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
