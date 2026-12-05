@@ -206,15 +206,6 @@
     "size": 21045449,
     "source_repo": "EhPanda-Team/EhPanda"
   },
-  "Wow-CaiCai/Coda@0.1.4": {
-    "bundleIdentifier": "wow.caicai.coda",
-    "displayName": "Coda",
-    "version": "0.1.4",
-    "build": "8",
-    "minOSVersion": "16.0",
-    "size": 8940737,
-    "source_repo": "Wow-CaiCai/Coda"
-  },
   "XITRIX/iTorrent@2.3.0-1": {
     "bundleIdentifier": "com.xitrix.iTorrent2",
     "displayName": "iTorrent",
@@ -268,5 +259,14 @@
     "minOSVersion": "17.0",
     "size": 35316205,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "Wow-CaiCai/Coda@0.1.5": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "displayName": "Coda",
+    "version": "0.1.5",
+    "build": "12",
+    "minOSVersion": "16.0",
+    "size": 10021259,
+    "source_repo": "Wow-CaiCai/Coda"
   }
 }
