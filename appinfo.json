@@ -152,15 +152,6 @@
     "size": 14916202,
     "source_repo": "huamurui/zhihu-minus-minus"
   },
-  "Predidit/Kazumi@2.4.7": {
-    "bundleIdentifier": "com.example.kazumi",
-    "displayName": "Kazumi",
-    "version": "2.4.7",
-    "build": "20407",
-    "minOSVersion": "15.0",
-    "size": 30376353,
-    "source_repo": "Predidit/Kazumi"
-  },
   "Kianuni/Erosion-CN@1.0.8": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
@@ -224,15 +215,6 @@
     "size": 30154735,
     "source_repo": "czy0729/Bangumi"
   },
-  "Rone89/cilicili@2.0.1": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.0.1",
-    "build": "334",
-    "minOSVersion": "26.1",
-    "size": 27768231,
-    "source_repo": "Rone89/cilicili"
-  },
   "Wow-CaiCai/Coda@0.1.5": {
     "bundleIdentifier": "wow.caicai.coda",
     "displayName": "Coda",
@@ -260,13 +242,31 @@
     "size": 3381818,
     "source_repo": "ResistanceTo/MiniWatts"
   },
-  "liuliuya2333/LiLite@1.0.65": {
+  "Predidit/Kazumi@2.4.8": {
+    "bundleIdentifier": "com.example.kazumi",
+    "displayName": "Kazumi",
+    "version": "2.4.8",
+    "build": "20408",
+    "minOSVersion": "15.0",
+    "size": 30473508,
+    "source_repo": "Predidit/Kazumi"
+  },
+  "Rone89/cilicili@2.0.2": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.0.2",
+    "build": "503",
+    "minOSVersion": "26.1",
+    "size": 27564242,
+    "source_repo": "Rone89/cilicili"
+  },
+  "liuliuya2333/LiLite@1.0.66": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.65",
-    "build": "90",
+    "version": "1.0.66",
+    "build": "91",
     "minOSVersion": "17.0",
-    "size": 35969973,
+    "size": 35999434,
     "source_repo": "liuliuya2333/LiLite"
   }
 }
