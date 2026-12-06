@@ -62,15 +62,6 @@
     "size": 142303569,
     "source_repo": "Leviidev/Husk"
   },
-  "ResistanceTo/MiniWatts@1.7.0": {
-    "bundleIdentifier": "org.zhaohe.MiniWatts",
-    "displayName": "MiniWatts",
-    "version": "1.7.0",
-    "build": "22",
-    "minOSVersion": "17.0",
-    "size": 3374224,
-    "source_repo": "ResistanceTo/MiniWatts"
-  },
   "StikDebug/StikDebug@3.2.2": {
     "bundleIdentifier": "com.stik.stikdebug",
     "displayName": "StikDebug",
@@ -260,13 +251,22 @@
     "size": 40347377,
     "source_repo": "z7786/wenxi"
   },
-  "liuliuya2333/LiLite@1.0.63": {
+  "ResistanceTo/MiniWatts@1.7.1": {
+    "bundleIdentifier": "org.zhaohe.MiniWatts",
+    "displayName": "MiniWatts",
+    "version": "1.7.1",
+    "build": "23",
+    "minOSVersion": "17.0",
+    "size": 3381818,
+    "source_repo": "ResistanceTo/MiniWatts"
+  },
+  "liuliuya2333/LiLite@1.0.65": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.63",
-    "build": "88",
+    "version": "1.0.65",
+    "build": "90",
     "minOSVersion": "17.0",
-    "size": 35833118,
+    "size": 35969973,
     "source_repo": "liuliuya2333/LiLite"
   }
 }
