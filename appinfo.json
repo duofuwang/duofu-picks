@@ -188,15 +188,6 @@
     "size": 25073464,
     "source_repo": "XITRIX/iTorrent"
   },
-  "itzzace/ytkace@1.2.0": {
-    "bundleIdentifier": "com.google.ios.youtube",
-    "displayName": "YouTube",
-    "version": "21.47.6",
-    "build": "21.47.6",
-    "minOSVersion": "17.0",
-    "size": 143520669,
-    "source_repo": "itzzace/ytkace"
-  },
   "czy0729/Bangumi@8.42.4": {
     "bundleIdentifier": "tv.bangumi.czy0729",
     "displayName": "Bangumi",
@@ -224,33 +215,6 @@
     "size": 3381818,
     "source_repo": "ResistanceTo/MiniWatts"
   },
-  "Predidit/Kazumi@2.4.8": {
-    "bundleIdentifier": "com.example.kazumi",
-    "displayName": "Kazumi",
-    "version": "2.4.8",
-    "build": "20408",
-    "minOSVersion": "15.0",
-    "size": 30473508,
-    "source_repo": "Predidit/Kazumi"
-  },
-  "Rone89/cilicili@2.0.2": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.0.2",
-    "build": "503",
-    "minOSVersion": "26.1",
-    "size": 27564242,
-    "source_repo": "Rone89/cilicili"
-  },
-  "liuliuya2333/LiLite@1.0.66": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.66",
-    "build": "91",
-    "minOSVersion": "17.0",
-    "size": 35999434,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "duofuwang/feather@2.10.0-1": {
     "bundleIdentifier": "thewonderofyou.Feather",
     "displayName": "Feather",
@@ -268,5 +232,41 @@
     "minOSVersion": "15.0",
     "size": 296052296,
     "source_repo": "NeoFreeBird/app"
+  },
+  "itzzace/ytkace@1.2.1": {
+    "bundleIdentifier": "com.google.ios.youtube",
+    "displayName": "YouTube",
+    "version": "21.49.5",
+    "build": "21.49.5",
+    "minOSVersion": "17.0",
+    "size": 145153499,
+    "source_repo": "itzzace/ytkace"
+  },
+  "Predidit/Kazumi@2.4.9": {
+    "bundleIdentifier": "com.example.kazumi",
+    "displayName": "Kazumi",
+    "version": "2.4.9",
+    "build": "20409",
+    "minOSVersion": "15.0",
+    "size": 30514267,
+    "source_repo": "Predidit/Kazumi"
+  },
+  "Rone89/cilicili@2.0.3": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.0.3",
+    "build": "569",
+    "minOSVersion": "26.1",
+    "size": 27994435,
+    "source_repo": "Rone89/cilicili"
+  },
+  "liuliuya2333/LiLite@1.0.67": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.67",
+    "build": "92",
+    "minOSVersion": "17.0",
+    "size": 37003036,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
