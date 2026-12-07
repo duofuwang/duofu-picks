@@ -206,15 +206,6 @@
     "size": 30154735,
     "source_repo": "czy0729/Bangumi"
   },
-  "Wow-CaiCai/Coda@0.1.5": {
-    "bundleIdentifier": "wow.caicai.coda",
-    "displayName": "Coda",
-    "version": "0.1.5",
-    "build": "12",
-    "minOSVersion": "16.0",
-    "size": 10021259,
-    "source_repo": "Wow-CaiCai/Coda"
-  },
   "z7786/wenxi@2.6.0": {
     "bundleIdentifier": "com.asterlink.app",
     "displayName": "文析助手",
