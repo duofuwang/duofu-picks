@@ -199,6 +199,12 @@
       "subtitle": "在 iOS 上原生 / 模拟运行 Android"
     },
     {
+      "repo": "NeoFreeBird/app",
+      "name": "NeoFreeBird",
+      "subtitle": "改版 X/Twitter 客户端：还原旧品牌，内建 BHTwitter 等增强（7.x 主线，X 品牌包）",
+      "asset": "^NeoFreeBird-sideloaded-X_7\\.\\d"
+    },
+    {
       "repo": "Rone89/cilicili",
       "subtitle": "iOS 原生第三方哔哩哔哩客户端，支持弹幕、字幕与听视频"
     },

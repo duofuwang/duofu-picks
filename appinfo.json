@@ -116,15 +116,6 @@
     "size": 48615556,
     "source_repo": "open-ani/animeko"
   },
-  "duofuwang/feather@2.9.0-4": {
-    "bundleIdentifier": "thewonderofyou.Feather",
-    "displayName": "Feather",
-    "version": "2.9.0",
-    "build": "802b276a17eb88b31c8e375ca652798a080c55a7",
-    "minOSVersion": "16.0",
-    "size": 14163613,
-    "source_repo": "duofuwang/feather"
-  },
   "Termix-SSH/Mobile@2.1.0": {
     "bundleIdentifier": "com.karmaa.termix",
     "displayName": "Termix",
@@ -268,5 +259,23 @@
     "minOSVersion": "17.0",
     "size": 35999434,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "duofuwang/feather@2.10.0-1": {
+    "bundleIdentifier": "thewonderofyou.Feather",
+    "displayName": "Feather",
+    "version": "2.10.0",
+    "build": "6b07d4509acbb74a2f0da04566eadae834dc409e",
+    "minOSVersion": "16.0",
+    "size": 14185487,
+    "source_repo": "duofuwang/feather"
+  },
+  "NeoFreeBird/app@7.4.0": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "displayName": "X",
+    "version": "12.46.1",
+    "build": "1",
+    "minOSVersion": "15.0",
+    "size": 296052296,
+    "source_repo": "NeoFreeBird/app"
   }
 }
