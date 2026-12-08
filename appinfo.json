@@ -260,13 +260,13 @@
     "size": 27994435,
     "source_repo": "Rone89/cilicili"
   },
-  "liuliuya2333/LiLite@1.0.67": {
+  "liuliuya2333/LiLite@1.0.68": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.67",
-    "build": "92",
+    "version": "1.0.68",
+    "build": "93",
     "minOSVersion": "17.0",
-    "size": 37003036,
+    "size": 37140992,
     "source_repo": "liuliuya2333/LiLite"
   }
 }
