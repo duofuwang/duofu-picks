@@ -17,15 +17,6 @@
     "size": 35403538,
     "source_repo": "LiveContainer/LiveContainer"
   },
-  "claration/Feather@2.9.0": {
-    "bundleIdentifier": "thewonderofyou.Feather",
-    "displayName": "Feather",
-    "version": "2.9.0",
-    "build": "1",
-    "minOSVersion": "16.0",
-    "size": 14241853,
-    "source_repo": "claration/Feather"
-  },
   "infinityf4p/TiebaPure-iOS@1.4.15": {
     "bundleIdentifier": "dev.infinityf4p.tiebapure",
     "displayName": "TiebaPure",
@@ -251,15 +242,6 @@
     "size": 27994435,
     "source_repo": "Rone89/cilicili"
   },
-  "liuliuya2333/LiLite@1.0.68": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.68",
-    "build": "93",
-    "minOSVersion": "17.0",
-    "size": 37140992,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "pounat/absorb@1.15.1-314": {
     "bundleIdentifier": "com.barnabas.absorb",
     "displayName": "Absorb",
@@ -268,5 +250,23 @@
     "minOSVersion": "15.0",
     "size": 49089951,
     "source_repo": "pounat/absorb"
+  },
+  "claration/Feather@2.10.1": {
+    "bundleIdentifier": "thewonderofyou.Feather",
+    "displayName": "Feather",
+    "version": "2.10.0",
+    "build": "2.10.0",
+    "minOSVersion": "16.0",
+    "size": 14207944,
+    "source_repo": "claration/Feather"
+  },
+  "liuliuya2333/LiLite@1.0.69": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.69",
+    "build": "94",
+    "minOSVersion": "17.0",
+    "size": 37302136,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
