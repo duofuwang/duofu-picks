@@ -159,27 +159,27 @@
       "localizedDescription": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/thewonderofyou.Feather.png?v=a19f4038904c",
       "tintColor": "#6874f1",
-      "size": 14185487,
+      "size": 14185492,
       "versions": [
+        {
+          "version": "2.10.0-2",
+          "date": "2026-12-10T07:26:41Z",
+          "downloadURL": "https://github.com/duofuwang/feather/releases/download/v2.10.0-2/Feather.ipa",
+          "size": 14185492,
+          "buildVersion": "31a0e6a54e04587e405c832806126156ea0da9ed",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.10.0-1",
           "date": "2026-12-06T23:53:12Z",
           "downloadURL": "https://github.com/duofuwang/feather/releases/download/v2.10.0-1/Feather.ipa",
-          "size": 14185487,
-          "buildVersion": "6b07d4509acbb74a2f0da04566eadae834dc409e",
-          "minOSVersion": "16.0"
+          "size": 14185487
         },
         {
           "version": "2.9.0-4",
           "date": "2026-11-20T23:39:34Z",
           "downloadURL": "https://github.com/duofuwang/feather/releases/download/v2.9.0-4/Feather.ipa",
           "size": 14163613
-        },
-        {
-          "version": "2.9.0-3",
-          "date": "2026-11-05T23:11:58Z",
-          "downloadURL": "https://github.com/duofuwang/feather/releases/download/v2.9.0-3/Feather.ipa",
-          "size": 14163630
         }
       ]
     },

@@ -188,15 +188,6 @@
     "size": 3381818,
     "source_repo": "ResistanceTo/MiniWatts"
   },
-  "duofuwang/feather@2.10.0-1": {
-    "bundleIdentifier": "thewonderofyou.Feather",
-    "displayName": "Feather",
-    "version": "2.10.0",
-    "build": "6b07d4509acbb74a2f0da04566eadae834dc409e",
-    "minOSVersion": "16.0",
-    "size": 14185487,
-    "source_repo": "duofuwang/feather"
-  },
   "itzzace/ytkace@1.2.1": {
     "bundleIdentifier": "com.google.ios.youtube",
     "displayName": "YouTube",
@@ -268,5 +259,14 @@
     "minOSVersion": "15.4",
     "size": 268417642,
     "source_repo": "NeoFreeBird/app"
+  },
+  "duofuwang/feather@2.10.0-2": {
+    "bundleIdentifier": "thewonderofyou.Feather",
+    "displayName": "Feather",
+    "version": "2.10.0",
+    "build": "31a0e6a54e04587e405c832806126156ea0da9ed",
+    "minOSVersion": "16.0",
+    "size": 14185492,
+    "source_repo": "duofuwang/feather"
   }
 }
