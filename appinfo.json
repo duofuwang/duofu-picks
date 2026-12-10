@@ -206,24 +206,6 @@
     "size": 30514267,
     "source_repo": "Predidit/Kazumi"
   },
-  "Rone89/cilicili@2.0.3": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.0.3",
-    "build": "569",
-    "minOSVersion": "26.1",
-    "size": 27994435,
-    "source_repo": "Rone89/cilicili"
-  },
-  "pounat/absorb@1.15.1-314": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.15.1",
-    "build": "314",
-    "minOSVersion": "15.0",
-    "size": 49089951,
-    "source_repo": "pounat/absorb"
-  },
   "claration/Feather@2.10.1": {
     "bundleIdentifier": "thewonderofyou.Feather",
     "displayName": "Feather",
@@ -268,5 +250,23 @@
     "minOSVersion": "16.0",
     "size": 14185492,
     "source_repo": "duofuwang/feather"
+  },
+  "pounat/absorb@1.15.1-315": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.15.1",
+    "build": "315",
+    "minOSVersion": "15.0",
+    "size": 49211149,
+    "source_repo": "pounat/absorb"
+  },
+  "Rone89/cilicili@2.1": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.1",
+    "build": "797",
+    "minOSVersion": "26.1",
+    "size": 29586153,
+    "source_repo": "Rone89/cilicili"
   }
 }
