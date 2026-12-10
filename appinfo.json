@@ -53,15 +53,6 @@
     "size": 142303569,
     "source_repo": "Leviidev/Husk"
   },
-  "StikDebug/StikDebug@3.2.2": {
-    "bundleIdentifier": "com.stik.stikdebug",
-    "displayName": "StikDebug",
-    "version": "3.2.2",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 16924687,
-    "source_repo": "StikDebug/StikDebug"
-  },
   "Leviidev/Henge@0.3": {
     "bundleIdentifier": "com.henge.app",
     "displayName": "Henge",
@@ -260,13 +251,22 @@
     "size": 14207944,
     "source_repo": "claration/Feather"
   },
-  "liuliuya2333/LiLite@1.0.69": {
+  "StikDebug/StikDebug@3.3.0": {
+    "bundleIdentifier": "com.stik.stikdebug",
+    "displayName": "StikDebug",
+    "version": "3.3.0",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 17353262,
+    "source_repo": "StikDebug/StikDebug"
+  },
+  "liuliuya2333/LiLite@1.0.70": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.69",
-    "build": "94",
+    "version": "1.0.70",
+    "build": "95",
     "minOSVersion": "17.0",
-    "size": 37302136,
+    "size": 37697627,
     "source_repo": "liuliuya2333/LiLite"
   }
 }
