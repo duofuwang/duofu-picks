@@ -197,15 +197,6 @@
     "size": 14185487,
     "source_repo": "duofuwang/feather"
   },
-  "NeoFreeBird/app@7.4.0": {
-    "bundleIdentifier": "com.atebits.Tweetie2",
-    "displayName": "X",
-    "version": "12.46.1",
-    "build": "1",
-    "minOSVersion": "15.0",
-    "size": 296052296,
-    "source_repo": "NeoFreeBird/app"
-  },
   "itzzace/ytkace@1.2.1": {
     "bundleIdentifier": "com.google.ios.youtube",
     "displayName": "YouTube",
@@ -268,5 +259,14 @@
     "minOSVersion": "17.0",
     "size": 37697627,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "NeoFreeBird/app@7.4.1": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "displayName": "X",
+    "version": "12.51",
+    "build": "29",
+    "minOSVersion": "15.4",
+    "size": 268417642,
+    "source_repo": "NeoFreeBird/app"
   }
 }
