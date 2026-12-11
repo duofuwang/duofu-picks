@@ -215,6 +215,10 @@
     {
       "repo": "FrizzleM/SideInstaller",
       "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程无需电脑"
+    },
+    {
+      "repo": "copymuse/iReloc",
+      "subtitle": "Reloc 的维护分支，通过本机虚拟外设注入定位，支持 iOS 16+，多语言界面"
     }
   ],
   "maxVersions": 3,

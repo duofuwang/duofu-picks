@@ -277,5 +277,14 @@
     "minOSVersion": "17.4",
     "size": 12088921,
     "source_repo": "FrizzleM/SideInstaller"
+  },
+  "copymuse/iReloc@1.1.0": {
+    "bundleIdentifier": "com.ireloc.ios",
+    "displayName": "iReloc",
+    "version": "1.1.0",
+    "build": "10",
+    "minOSVersion": "16.0",
+    "size": 6845016,
+    "source_repo": "copymuse/iReloc"
   }
 }
