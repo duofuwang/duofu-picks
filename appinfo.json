@@ -224,15 +224,6 @@
     "size": 17353262,
     "source_repo": "StikDebug/StikDebug"
   },
-  "liuliuya2333/LiLite@1.0.70": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.70",
-    "build": "95",
-    "minOSVersion": "17.0",
-    "size": 37697627,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "duofuwang/feather@2.10.0-2": {
     "bundleIdentifier": "thewonderofyou.Feather",
     "displayName": "Feather",
@@ -268,5 +259,23 @@
     "minOSVersion": "15.4",
     "size": 268423146,
     "source_repo": "NeoFreeBird/app"
+  },
+  "liuliuya2333/LiLite@1.0.71": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.71",
+    "build": "96",
+    "minOSVersion": "17.0",
+    "size": 37794235,
+    "source_repo": "liuliuya2333/LiLite"
+  },
+  "FrizzleM/SideInstaller@2.5.0": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.5.0",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 12088921,
+    "source_repo": "FrizzleM/SideInstaller"
   }
 }

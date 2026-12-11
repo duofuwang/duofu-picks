@@ -72,6 +72,10 @@
       "subtitle": "第三方哔哩哔哩客户端"
     },
     {
+      "repo": "liuliuya2333/LiLite",
+      "subtitle": "哔哩哔哩第三方客户端，SwiftUI 原生界面 + 液态玻璃，mpv / AVPlayer 双播放器"
+    },
+    {
       "repo": "infinityf4p/TiebaPure-iOS",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "name": "TiebaPure",
@@ -209,8 +213,8 @@
       "subtitle": "iOS 原生第三方哔哩哔哩客户端，支持弹幕、字幕与听视频"
     },
     {
-      "repo": "liuliuya2333/LiLite",
-      "subtitle": "哔哩哔哩第三方客户端，SwiftUI 原生界面 + 液态玻璃，mpv / AVPlayer 双播放器"
+      "repo": "FrizzleM/SideInstaller",
+      "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程无需电脑"
     }
   ],
   "maxVersions": 3,
