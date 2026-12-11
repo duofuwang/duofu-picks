@@ -328,16 +328,23 @@
       "localizedDescription": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.atebits.Tweetie2.png?v=b9ece9b5d8b4",
       "tintColor": "#6156e2",
-      "size": 268417642,
+      "size": 268423146,
       "versions": [
+        {
+          "version": "7.4.2",
+          "date": "2026-12-10T22:04:15Z",
+          "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "size": 268423146,
+          "buildVersion": "29",
+          "minOSVersion": "15.4"
+        },
         {
           "version": "7.4.1",
           "date": "2026-12-10T04:09:31Z",
           "localizedDescription": "# Version 7.4.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Added a manual login button (click this once you’ve finished logging in through the web view but are stuck at the home timeline)\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not working\r\n- Fixed the video timestamp option not working\r\n- Fixed the spaces…",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.1/NeoFreeBird-sideloaded-X_7.4.1_12.51.ipa",
-          "size": 268417642,
-          "buildVersion": "29",
-          "minOSVersion": "15.4"
+          "size": 268417642
         },
         {
           "version": "7.4.0",
@@ -345,13 +352,6 @@
           "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://github.com/NeoFreeBird/app/pull/317\r\n\r\n## Fixes\r\n- Fixed the message bar not showing up on iPad\r\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\r\n- Fixed some issues wit…",
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
           "size": 296052296
-        },
-        {
-          "version": "7.3.1",
-          "date": "2026-11-06T21:49:13Z",
-          "localizedDescription": "# Version 7.3.1\r\n\r\n## New Features\r\n- Add a toggle for the Split View on iPad\r\n- Add support for the Split View on macOS (tested) and iPhone Duo (untested)\r\n- Added a toggle to hide the “Made on X” footer\r\n- Added a section in settings to thank all translators for NeoFreeBird!\r\n- Updated X to 12.39\r\n\r\n## Fixes\r\n- Fixed the sharing domain not working\r\n- Fixed issues with custom tints and the classic tab bar\r\n- Fixed tab labels not showing on the old design\r\n- Fixed the legacy tab selector not respecting the profile button\r\n- Fixed the blur when scrolling from not being dim when dim theme was enabled\r\n- Fixed stale cached text overwriting others, causing text errors in the app\r\n- Fixed the padlock screen sometimes showing a black screen until a restart\r\n- Fixed the autoplay accessibility set…",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.1/NeoFreeBird-sideloaded-X_7.3.1_12.39.ipa",
-          "size": 276966090
         }
       ]
     },
