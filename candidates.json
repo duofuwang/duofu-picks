@@ -13,16 +13,23 @@
       "localizedDescription": "A cross platform Audiobookshelf client for Android and iOS",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.barnabas.absorb.png?v=be00d8b6da96",
       "tintColor": "#5fbdb5",
-      "size": 49211149,
+      "size": 49267843,
       "versions": [
+        {
+          "version": "1.15.1-316",
+          "date": "2026-12-12T07:19:19Z",
+          "localizedDescription": "# v1.15.1-316\n\n## Beta 8\n\n### All platforms\n- **New** - Tonal style that colors the whole app from the book cover, with a strength slider\n- **New** - Round card buttons as a choice beside the pills, with progress rings\n- **New** - Turn reader pages by tap, swipe or both\n- **Improved** - Reader chapter lists open at the current chapter\n- **Fix** - Progress keeps saving after leaving home Wi-Fi\n- **Fix** - BookOrbit sessions on the stats page show their positions\n\n### Android\n- **New** - Use the system wallpaper color as the app color\n\n### Windows\n- **New** - Redesigned player with a chapter pop-up and round buttons\n- **New** - Mini player window that stays on top\n- **Improved** - Start screen, Title under the cover and Shapes around the controls now work\n- **Improved** - Hand cursor over an…",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-316/absorb-1.15.1-316-pre.ipa",
+          "size": 49267843,
+          "buildVersion": "316",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.15.1-315",
           "date": "2026-12-10T17:30:18Z",
           "localizedDescription": "# v1.15.1-315\n\n## Beta 7\n\n### All platforms\n- **New** - Year in review picture to share, with layouts, colors and filters\n- **New** - Options for the title under the cover and shapes around the controls\n- **New** - Save a copy of any file from File info to the device\n- **New** - Sort BookOrbit book requests by status or date\n- **Improved** - The page name now sits at the top of each page in place of the ABSORB line, leaving more room\n- **Fix** - A playlist or collection queue keeps its order with no connection, so Up next still shows\n- **Fix** - Up next updates when a book is added to the series or renamed on the server\n\n### Android\n- Nothing Android specific in this build\n\n### Windows\n- **New** - Download books and listen offline\n- **New** - The app updates itself from GitHub releases\n- *…",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-315/absorb-1.15.1-315-pre.ipa",
-          "size": 49211149,
-          "buildVersion": "315",
-          "minOSVersion": "15.0"
+          "size": 49211149
         },
         {
           "version": "1.15.1-314",
@@ -30,13 +37,6 @@
           "localizedDescription": "# v1.15.1-314\n\n## Beta 6\n\n### Player\n- **New** - Options for chapter marks on the progress bar and chapter buttons on the chapter bar\n- **Fix** - A paused book no longer starts playing on the phone when the car is turned off\n\n### Look\n- **New** - Tonal, Hydro dip, Soak and Soak in card backgrounds made from the cover's colors\n- **Improved** - More of the Expressive look: sleep timer button, progress bar, joined cards\n\n### Car mode\n- **Improved** - Reworked with the book's colors, bigger buttons and a landscape layout\n\n### History and stats\n- **New** - Playback history as a timeline for each day\n- **Improved** - Redesigned stats widget\n\n### Reader\n- **New** - Disappearing Ink read along look\n- **Fix** - Highlight taps and page swipes on iPhone and iPad\n\n### Watch\n- **New** - The GitHub watc…",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-314/absorb-1.15.1-314-pre.ipa",
           "size": 49089951
-        },
-        {
-          "version": "1.15.1-313",
-          "date": "2026-11-28T02:09:32Z",
-          "localizedDescription": "# v1.15.1-313\n\n## Beta 5\n\n### BookOrbit\n- **New** - Request settings for admins: download without asking, try the next release when one fails, and keep looking when nothing is found\n- **New** - Book Dock settings, and a docked file can join a book you already have as another format\n- **New** - Hold a picked release for review before it goes into the library\n\n### Requests\n- **New** - Select several books in a series or Upcoming Releases and request them all at once\n\n### Player\n- **Improved** - Absorbing cards stretch the cover and chapter bar out to the edges, like the full player\n\n### Watch\n- **New** - The watch can download the books you have downloaded on your phone\n\n### Android TV\n- **Improved** - Keyboard rows wrap around at the ends\n\n### Settings\n- **Fix** - Icons on the settings head…",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-313/absorb-1.15.1-313-pre.ipa",
-          "size": 48935599
         }
       ]
     },

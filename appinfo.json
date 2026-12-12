@@ -224,24 +224,6 @@
     "size": 17353262,
     "source_repo": "StikDebug/StikDebug"
   },
-  "duofuwang/feather@2.10.0-2": {
-    "bundleIdentifier": "thewonderofyou.Feather",
-    "displayName": "Feather",
-    "version": "2.10.0",
-    "build": "31a0e6a54e04587e405c832806126156ea0da9ed",
-    "minOSVersion": "16.0",
-    "size": 14185492,
-    "source_repo": "duofuwang/feather"
-  },
-  "pounat/absorb@1.15.1-315": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.15.1",
-    "build": "315",
-    "minOSVersion": "15.0",
-    "size": 49211149,
-    "source_repo": "pounat/absorb"
-  },
   "NeoFreeBird/app@7.4.2": {
     "bundleIdentifier": "com.atebits.Tweetie2",
     "displayName": "X",
@@ -269,15 +251,6 @@
     "size": 6845016,
     "source_repo": "copymuse/iReloc"
   },
-  "liuliuya2333/LiLite@1.0.73": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.73",
-    "build": "98",
-    "minOSVersion": "17.0",
-    "size": 38424180,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "Rone89/cilicili@2.1.1": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -286,5 +259,32 @@
     "minOSVersion": "26.1",
     "size": 22859361,
     "source_repo": "Rone89/cilicili"
+  },
+  "duofuwang/feather@2.10.0-3": {
+    "bundleIdentifier": "thewonderofyou.Feather",
+    "displayName": "Feather",
+    "version": "2.10.0",
+    "build": "0c75fcd480a0cfe3e93ff39c7c42f1e0d6d28384",
+    "minOSVersion": "16.0",
+    "size": 14196243,
+    "source_repo": "duofuwang/feather"
+  },
+  "liuliuya2333/LiLite@1.0.74": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.74",
+    "build": "99",
+    "minOSVersion": "17.0",
+    "size": 38807774,
+    "source_repo": "liuliuya2333/LiLite"
+  },
+  "pounat/absorb@1.15.1-316": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.15.1",
+    "build": "316",
+    "minOSVersion": "15.0",
+    "size": 49267843,
+    "source_repo": "pounat/absorb"
   }
 }
