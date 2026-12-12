@@ -81,18 +81,25 @@
       "developerName": "Rone89",
       "subtitle": "iOS 原生第三方哔哩哔哩客户端，支持弹幕、字幕与听视频",
       "localizedDescription": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
-      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.rayc.cilicili.png?v=8ad732d1bdd1",
-      "tintColor": "#f5609b",
-      "size": 29586153,
+      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.rayc.cilicili.png?v=ab7d87d345a3",
+      "tintColor": "#f5789b",
+      "size": 22859361,
       "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-11T18:24:12Z",
+          "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **无缝嵌套滚动接力与 120Hz 零掉帧**：\n  - 重构视频详情页暂停收起态的嵌套滚动接力逻辑，改用纯 UIKit 透明折叠顶栏与弹性吸附（spring snap），消除暂停收起滚动时的帧率抖动。\n- **恢复原生 `.hard` 顶部滚动边缘效果与外观隔离**：\n  - 精确恢复暂停收起态顶部 `topEdgeEffect.style = .hard`，并保持浅/深色外观与系统状态栏文字严格隔…",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+          "size": 22859361,
+          "buildVersion": "823",
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.1",
           "date": "2026-12-10T10:05:42Z",
           "localizedDescription": "## v2.1 更新说明（Build 797）\n\n本版本在 `v2.0.3`（Build `569`）基础上累计推进 85 个提交，带来 **全应用 17 阶段深度性能与功耗优化**、**Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）**、**竖屏视频默认 16:9 窗口与评论体验升级**，以及 **iPhone Duo 内外屏状态栏与多形态适配修复**。\n\n---\n\n### 一、全应用性能与功耗深度优化（Phase 1–17）\n\n- **图片加载与内存缓存管线升级**：\n  - 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 `mmap` 快速磁盘缓存（含 `fileKey` 有界记忆化）、单主机收敛与 `AVIF` 优先回退，实现卡片滑动出图零主线程 `Task` 延迟。\n  - 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 `URLComponents` 解析开销，`sourcePixelSizes` 去除 `NSValue` 装箱。\n- **冷启动与网络请求加速**：\n  - Keychain 凭据合并读取、零 `MainActor` 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。\n  - API 请求拼接、Cookie 提取、PlayURL 过期检测与 WBI 缓存键全面切换零 `URLComponents` 快路径，GET 请求合并键改为流式增量 `SHA-256`，全仓共享 `JSONDecoder` / `JSONEncoder`。\n- **视频起播、弹幕渲染与智能防挡降耗**：\n  - 新增热内存 Range 缓存与跨 CDN HLS 片段复用，零拷贝解析 `SIDX` / `fMP4` / `M3U8` 代理流；字幕查找切换 `O(1)` 游标，隔离播放器与直播间状态广播…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-          "size": 29586153,
-          "buildVersion": "797",
-          "minOSVersion": "26.1"
+          "size": 29586153
         },
         {
           "version": "2.0.3",
@@ -100,13 +107,6 @@
           "localizedDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 | 评论」切换器，横屏底栏/右侧竖栏精简为单组 Regular Liquid Glass「返回（支持长按导航历史）+ 加入评论大军悬浮胶囊 + 发弹幕」控件。\n- **右栏专属「评论回复 / 查看对话」原生液态玻璃弹窗**：\n  - 采用原生 SwiftUI `.sheet` + iOS 27 `.presentationPlacement(.trailing)` 实现模态导航栈隔离，左侧视频与简…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
           "size": 27994435
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-12-06T13:50:03Z",
-          "localizedDescription": "## v2.0.2 更新说明（Build 503）\n\n本版本在 `v2.0.1` 基础上累计推进 **85 个提交**，带来了 **底部 TabBar 自由定制与全站底部返回导航**、**空降助手（SponsorBlock）服务迁移与本地多信号识别**、**弹幕防挡字幕与原生 UIKit 同步层渲染重构**、**零脱离全屏转场与原生 iOS 27 底部栏弹窗**、**评论区独立「屏蔽置顶抽奖动态」开关**、**iPhone Duo 折叠屏内外屏全宽与竖栏深度适配**、**设置脱敏 JSON 备份/恢复** 等核心新功能与全方位体验优化。\n\n---\n\n### 一、底部 TabBar 自由定制与单手导航体验升级\n\n- **可选一级 Tab 扩展与 5 个上限管理**：\n  - 在原有默认页面之外，新增 **「账号收藏」「消息」「稍后再看」「历史（观看记录）」** 4 个可选根级 Tab（其中「消息」Tab 支持原生未读计数红点徽标）。\n  - 底部 TabBar 统一限制最多显示 **5 个 Tab**；在「外观与显示 → 底部 Tab 显示」中支持独立开关与 **拖拽调整顺序**，首页右上角菜单仅保留被隐藏的默认一级页面。\n- **全站二级页面底部返回栏**：\n  - 将二级与深层推送页面的返回按钮统一移至底部工具栏左侧（支持长按调出导航历史菜单），配合优化后的系统边缘/内容右滑返回，大幅提升大屏单手返回效率。\n- **动态与专栏导航视觉统一**：\n  - 动态页主标题随当前筛选分组实时更新，动态与专栏顶部工具栏统一采用 SF Symbol 图标风格与主色调，动态详情分享整合至右上角更多菜单。\n\n---\n\n### 二、空降助手（SponsorBlock）全面升级\n\n- **新服务节点迁移与自动容灾**：\n  - 参考 BiliPai 实践将空降助手默认服务迁移至 `https…",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.2/bili-release-unsigned.ipa",
-          "size": 27564242
         }
       ]
     },

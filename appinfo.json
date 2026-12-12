@@ -242,15 +242,6 @@
     "size": 49211149,
     "source_repo": "pounat/absorb"
   },
-  "Rone89/cilicili@2.1": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.1",
-    "build": "797",
-    "minOSVersion": "26.1",
-    "size": 29586153,
-    "source_repo": "Rone89/cilicili"
-  },
   "NeoFreeBird/app@7.4.2": {
     "bundleIdentifier": "com.atebits.Tweetie2",
     "displayName": "X",
@@ -259,15 +250,6 @@
     "minOSVersion": "15.4",
     "size": 268423146,
     "source_repo": "NeoFreeBird/app"
-  },
-  "liuliuya2333/LiLite@1.0.71": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.71",
-    "build": "96",
-    "minOSVersion": "17.0",
-    "size": 37794235,
-    "source_repo": "liuliuya2333/LiLite"
   },
   "FrizzleM/SideInstaller@2.5.0": {
     "bundleIdentifier": "com.frizzlem.sideinstaller",
@@ -286,5 +268,23 @@
     "minOSVersion": "16.0",
     "size": 6845016,
     "source_repo": "copymuse/iReloc"
+  },
+  "liuliuya2333/LiLite@1.0.73": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.73",
+    "build": "98",
+    "minOSVersion": "17.0",
+    "size": 38424180,
+    "source_repo": "liuliuya2333/LiLite"
+  },
+  "Rone89/cilicili@2.1.1": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.1.1",
+    "build": "823",
+    "minOSVersion": "26.1",
+    "size": 22859361,
+    "source_repo": "Rone89/cilicili"
   }
 }
