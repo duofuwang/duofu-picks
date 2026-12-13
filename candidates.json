@@ -111,6 +111,27 @@
       ]
     },
     {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "原生 SwiftUI 音乐客户端，一个界面里搜网易云 / QQ / 酷狗 / 汽水音乐",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
+      "iconURL": "https://duofuwang.github.io/duofu-picks/icons/wow.caicai.coda.png?v=803beae61515",
+      "tintColor": "#187ef5",
+      "size": 11041413,
+      "versions": [
+        {
+          "version": "0.1.6",
+          "date": "2026-12-12T19:46:02Z",
+          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」…",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413,
+          "buildVersion": "101",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "EhPanda",
       "bundleIdentifier": "app.ehpanda",
       "developerName": "EhPanda-Team",
