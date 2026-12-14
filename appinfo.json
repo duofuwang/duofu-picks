@@ -269,15 +269,6 @@
     "size": 30666036,
     "source_repo": "Predidit/Kazumi"
   },
-  "liuliuya2333/LiLite@1.0.76": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.76",
-    "build": "101",
-    "minOSVersion": "17.0",
-    "size": 39294017,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "itzzace/ytkace@1.2.2": {
     "bundleIdentifier": "com.google.ios.youtube",
     "displayName": "YouTube",
@@ -295,5 +286,14 @@
     "minOSVersion": "16.0",
     "size": 11253583,
     "source_repo": "Wow-CaiCai/Coda"
+  },
+  "liuliuya2333/LiLite@1.0.77": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.77",
+    "build": "102",
+    "minOSVersion": "17.0",
+    "size": 39887499,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
