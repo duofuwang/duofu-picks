@@ -179,15 +179,6 @@
     "size": 3381818,
     "source_repo": "ResistanceTo/MiniWatts"
   },
-  "itzzace/ytkace@1.2.1": {
-    "bundleIdentifier": "com.google.ios.youtube",
-    "displayName": "YouTube",
-    "version": "21.49.5",
-    "build": "21.49.5",
-    "minOSVersion": "17.0",
-    "size": 145153499,
-    "source_repo": "itzzace/ytkace"
-  },
   "claration/Feather@2.10.1": {
     "bundleIdentifier": "thewonderofyou.Feather",
     "displayName": "Feather",
@@ -251,15 +242,6 @@
     "size": 14196243,
     "source_repo": "duofuwang/feather"
   },
-  "liuliuya2333/LiLite@1.0.74": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.74",
-    "build": "99",
-    "minOSVersion": "17.0",
-    "size": 38807774,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "pounat/absorb@1.15.1-316": {
     "bundleIdentifier": "com.barnabas.absorb",
     "displayName": "Absorb",
@@ -295,5 +277,23 @@
     "minOSVersion": "15.0",
     "size": 30666036,
     "source_repo": "Predidit/Kazumi"
+  },
+  "liuliuya2333/LiLite@1.0.76": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.76",
+    "build": "101",
+    "minOSVersion": "17.0",
+    "size": 39294017,
+    "source_repo": "liuliuya2333/LiLite"
+  },
+  "itzzace/ytkace@1.2.2": {
+    "bundleIdentifier": "com.google.ios.youtube",
+    "displayName": "YouTube",
+    "version": "21.50.4",
+    "build": "21.50.4",
+    "minOSVersion": "17.0",
+    "size": 146182910,
+    "source_repo": "itzzace/ytkace"
   }
 }
