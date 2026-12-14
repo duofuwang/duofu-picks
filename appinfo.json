@@ -260,15 +260,6 @@
     "size": 7088180,
     "source_repo": "Kianuni/Erosion-CN"
   },
-  "Wow-CaiCai/Coda@0.1.6": {
-    "bundleIdentifier": "wow.caicai.coda",
-    "displayName": "Coda",
-    "version": "0.1.6",
-    "build": "101",
-    "minOSVersion": "16.0",
-    "size": 11041413,
-    "source_repo": "Wow-CaiCai/Coda"
-  },
   "Predidit/Kazumi@2.5.0": {
     "bundleIdentifier": "com.example.kazumi",
     "displayName": "Kazumi",
@@ -295,5 +286,14 @@
     "minOSVersion": "17.0",
     "size": 146182910,
     "source_repo": "itzzace/ytkace"
+  },
+  "Wow-CaiCai/Coda@0.1.7": {
+    "bundleIdentifier": "wow.caicai.coda",
+    "displayName": "Coda",
+    "version": "0.1.7",
+    "build": "102",
+    "minOSVersion": "16.0",
+    "size": 11253583,
+    "source_repo": "Wow-CaiCai/Coda"
   }
 }
