@@ -52,6 +52,10 @@
       "asset": "^Feather\\.ipa$"
     },
     {
+      "repo": "FrizzleM/SideInstaller",
+      "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程无需电脑"
+    },
+    {
       "repo": "XITRIX/iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "name": "iTorrent",
@@ -74,6 +78,10 @@
     {
       "repo": "liuliuya2333/LiLite",
       "subtitle": "哔哩哔哩第三方客户端，SwiftUI 原生界面 + 液态玻璃，mpv / AVPlayer 双播放器"
+    },
+    {
+      "repo": "Rone89/cilicili",
+      "subtitle": "iOS 原生第三方哔哩哔哩客户端，支持弹幕、字幕与听视频"
     },
     {
       "repo": "infinityf4p/TiebaPure-iOS",
@@ -112,17 +120,20 @@
       "subtitle": "YouTube 增强与下载器，去广告、后台播放"
     },
     {
+      "repo": "NeoFreeBird/app",
+      "name": "NeoFreeBird",
+      "subtitle": "改版 X/Twitter 客户端：还原旧品牌，内建 BHTwitter 等增强（7.x 主线，X 品牌包）",
+      "asset": "^NeoFreeBird-sideloaded-X_7\\.\\d"
+    },
+    {
       "repo": "huamidev/GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "name": "GestaltX",
       "subtitle": "iOS 27 设备端 MobileGestalt 编辑器：地区代码、预设与备份"
     },
     {
-      "repo": "Leviidev/Henge",
-      "bundleIdentifier": "com.henge.app",
-      "name": "Henge",
-      "asset": "^Henge\\.ipa$",
-      "subtitle": "在 iPhone / iPad 上跑 macOS，全程端侧安装，无需 Mac"
+      "repo": "copymuse/iReloc",
+      "subtitle": "Reloc 的维护分支，通过本机虚拟外设注入定位，支持 iOS 16+，多语言界面"
     },
     {
       "repo": "Kianuni/Erosion-CN",
@@ -201,24 +212,6 @@
     {
       "repo": "Leviidev/Husk",
       "subtitle": "在 iOS 上原生 / 模拟运行 Android"
-    },
-    {
-      "repo": "NeoFreeBird/app",
-      "name": "NeoFreeBird",
-      "subtitle": "改版 X/Twitter 客户端：还原旧品牌，内建 BHTwitter 等增强（7.x 主线，X 品牌包）",
-      "asset": "^NeoFreeBird-sideloaded-X_7\\.\\d"
-    },
-    {
-      "repo": "Rone89/cilicili",
-      "subtitle": "iOS 原生第三方哔哩哔哩客户端，支持弹幕、字幕与听视频"
-    },
-    {
-      "repo": "FrizzleM/SideInstaller",
-      "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程无需电脑"
-    },
-    {
-      "repo": "copymuse/iReloc",
-      "subtitle": "Reloc 的维护分支，通过本机虚拟外设注入定位，支持 iOS 16+，多语言界面"
     }
   ],
   "maxVersions": 3,
