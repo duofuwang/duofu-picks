@@ -224,15 +224,6 @@
     "size": 6845016,
     "source_repo": "copymuse/iReloc"
   },
-  "Rone89/cilicili@2.1.1": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.1.1",
-    "build": "823",
-    "minOSVersion": "26.1",
-    "size": 22859361,
-    "source_repo": "Rone89/cilicili"
-  },
   "duofuwang/feather@2.10.0-3": {
     "bundleIdentifier": "thewonderofyou.Feather",
     "displayName": "Feather",
@@ -241,15 +232,6 @@
     "minOSVersion": "16.0",
     "size": 14196243,
     "source_repo": "duofuwang/feather"
-  },
-  "pounat/absorb@1.15.1-316": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.15.1",
-    "build": "316",
-    "minOSVersion": "15.0",
-    "size": 49267843,
-    "source_repo": "pounat/absorb"
   },
   "Kianuni/Erosion-CN@1.0.9": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
@@ -287,13 +269,31 @@
     "size": 11253583,
     "source_repo": "Wow-CaiCai/Coda"
   },
-  "liuliuya2333/LiLite@1.0.77": {
+  "liuliuya2333/LiLite@1.0.78": {
     "bundleIdentifier": "com.liuliuya.PiliNative",
     "displayName": "LiLite",
-    "version": "1.0.77",
-    "build": "102",
+    "version": "1.0.78",
+    "build": "103",
     "minOSVersion": "17.0",
-    "size": 39887499,
+    "size": 39962599,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "pounat/absorb@1.15.1-317": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.15.1",
+    "build": "317",
+    "minOSVersion": "15.0",
+    "size": 49291280,
+    "source_repo": "pounat/absorb"
+  },
+  "Rone89/cilicili@2.2": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.2",
+    "build": "986",
+    "minOSVersion": "26.1",
+    "size": 23431682,
+    "source_repo": "Rone89/cilicili"
   }
 }

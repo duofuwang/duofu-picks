@@ -13,16 +13,23 @@
       "localizedDescription": "A cross platform Audiobookshelf client for Android and iOS",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.barnabas.absorb.png?v=be00d8b6da96",
       "tintColor": "#5fbdb5",
-      "size": 49267843,
+      "size": 49291280,
       "versions": [
+        {
+          "version": "1.15.1-317",
+          "date": "2026-12-14T17:16:09Z",
+          "localizedDescription": "# v1.15.1-317\n\n## Beta 9\n\n### All platforms\n- **New** - Audiobookshelf books with a read along EPUB next to the main ebook find it on their own, and read along follows the audiobook\n- **New** - Re-listening to a series plays the next book again once all the later ones are finished, and BookOrbit marks it Re-reading\n- **Improved** - Under the Tonal style each card takes its own book's color\n- **Improved** - Books with a read along EPUB beside the audiobook keep the page and the audio together on their own, and bookmark Transcribe copies the text straight from the book\n- **Fix** - Podcasts sometimes needed a few presses of Play to start right after opening the app (#488)\n- **Fix** - Next podcast episode didn't start while the app still thought it was offline after changing networks (#553)\n\n#…",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-317/absorb-1.15.1-317-pre.ipa",
+          "size": 49291280,
+          "buildVersion": "317",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.15.1-316",
           "date": "2026-12-12T07:19:19Z",
           "localizedDescription": "# v1.15.1-316\n\n## Beta 8\n\n### All platforms\n- **New** - Tonal style that colors the whole app from the book cover, with a strength slider\n- **New** - Round card buttons as a choice beside the pills, with progress rings\n- **New** - Turn reader pages by tap, swipe or both\n- **Improved** - Reader chapter lists open at the current chapter\n- **Fix** - Progress keeps saving after leaving home Wi-Fi\n- **Fix** - BookOrbit sessions on the stats page show their positions\n\n### Android\n- **New** - Use the system wallpaper color as the app color\n\n### Windows\n- **New** - Redesigned player with a chapter pop-up and round buttons\n- **New** - Mini player window that stays on top\n- **Improved** - Start screen, Title under the cover and Shapes around the controls now work\n- **Improved** - Hand cursor over an…",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-316/absorb-1.15.1-316-pre.ipa",
-          "size": 49267843,
-          "buildVersion": "316",
-          "minOSVersion": "15.0"
+          "size": 49267843
         },
         {
           "version": "1.15.1-315",
@@ -30,13 +37,6 @@
           "localizedDescription": "# v1.15.1-315\n\n## Beta 7\n\n### All platforms\n- **New** - Year in review picture to share, with layouts, colors and filters\n- **New** - Options for the title under the cover and shapes around the controls\n- **New** - Save a copy of any file from File info to the device\n- **New** - Sort BookOrbit book requests by status or date\n- **Improved** - The page name now sits at the top of each page in place of the ABSORB line, leaving more room\n- **Fix** - A playlist or collection queue keeps its order with no connection, so Up next still shows\n- **Fix** - Up next updates when a book is added to the series or renamed on the server\n\n### Android\n- Nothing Android specific in this build\n\n### Windows\n- **New** - Download books and listen offline\n- **New** - The app updates itself from GitHub releases\n- *…",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-315/absorb-1.15.1-315-pre.ipa",
           "size": 49211149
-        },
-        {
-          "version": "1.15.1-314",
-          "date": "2026-12-08T17:38:47Z",
-          "localizedDescription": "# v1.15.1-314\n\n## Beta 6\n\n### Player\n- **New** - Options for chapter marks on the progress bar and chapter buttons on the chapter bar\n- **Fix** - A paused book no longer starts playing on the phone when the car is turned off\n\n### Look\n- **New** - Tonal, Hydro dip, Soak and Soak in card backgrounds made from the cover's colors\n- **Improved** - More of the Expressive look: sleep timer button, progress bar, joined cards\n\n### Car mode\n- **Improved** - Reworked with the book's colors, bigger buttons and a landscape layout\n\n### History and stats\n- **New** - Playback history as a timeline for each day\n- **Improved** - Redesigned stats widget\n\n### Reader\n- **New** - Disappearing Ink read along look\n- **Fix** - Highlight taps and page swipes on iPhone and iPad\n\n### Watch\n- **New** - The GitHub watc…",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-314/absorb-1.15.1-314-pre.ipa",
-          "size": 49089951
         }
       ]
     },
@@ -83,16 +83,23 @@
       "localizedDescription": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.rayc.cilicili.png?v=ab7d87d345a3",
       "tintColor": "#f5789b",
-      "size": 22859361,
+      "size": 23431682,
       "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-14T22:20:41Z",
+          "localizedDescription": "## v2.2 更新说明（Build 986）\n\n本版本在 `v2.1.1`（Build `823`）基础上全面升级 **竖屏连续刷视频流**、**全播放器纯清透液态玻璃视觉体系**、**iPhone Duo 折叠屏横竖屏与竖栏深度适配**、**视频流横屏全可视区弹幕** 以及 **灵动岛后台播放策略收口**，带来更流畅、通透且克制的原生播放体验。\n\n---\n\n### 一、全新竖屏连续刷「视频流」体验全面成熟\n\n- **官方 Story 推荐流与普通推荐自由切换**：\n  - 接入 B 站官方 `/x/v2/feed/index/story` 推荐流，支持持续续加载、去重过滤与独立游标，不干扰首页推荐进度；修复官方 Story 请求 `-400` 校验问题并在「推荐诊断」中提供 Story 流状态与日志导出。\n  - **未登录** 时默认使用普通推荐内容；**已登录** 时可在设置中自由切换「视频流推荐来源」（官方 Story 流 / 普通推荐），首页视频播放模式默认调整为「自动」。\n- **双渲染层零黑闪切换与静音 Standby 预解码**：\n  - 彻底取消视频流进场与翻页封面占位闪跳，改用纯黑底直接起播首帧，并通过同层 Standby 预解码无缝接力、防裁剪停靠与非 Standby 旧帧/黑闪屏蔽，显著降低上下滑切条黑闪与卡顿。\n  - 切条即时清理上一条视频弹幕，杜绝切视频后旧弹幕短暂残留闪灭；上下滑切换底部视频信息与进度条增加顺滑淡入淡出动画；支持长标题点按展开、播完自动切下一条。\n- **视频流交互与界面精修**：\n  - 去除独立「+ 关注」按钮，UP 主头像改为复用视频详情页的关注角标与长按/点按菜单交互；左上角首页切换菜单图标改为中性主色；评论、播放设置与收藏等弹窗在视频流下强制统一使用官方暗色外观。\n  - 按 Apple HIG 优化视频流「显示互…",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2/bili-release-unsigned.ipa",
+          "size": 23431682,
+          "buildVersion": "986",
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.1.1",
           "date": "2026-12-11T18:24:12Z",
           "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **无缝嵌套滚动接力与 120Hz 零掉帧**：\n  - 重构视频详情页暂停收起态的嵌套滚动接力逻辑，改用纯 UIKit 透明折叠顶栏与弹性吸附（spring snap），消除暂停收起滚动时的帧率抖动。\n- **恢复原生 `.hard` 顶部滚动边缘效果与外观隔离**：\n  - 精确恢复暂停收起态顶部 `topEdgeEffect.style = .hard`，并保持浅/深色外观与系统状态栏文字严格隔…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
-          "size": 22859361,
-          "buildVersion": "823",
-          "minOSVersion": "26.1"
+          "size": 22859361
         },
         {
           "version": "2.1",
@@ -100,13 +107,6 @@
           "localizedDescription": "## v2.1 更新说明（Build 797）\n\n本版本在 `v2.0.3`（Build `569`）基础上累计推进 85 个提交，带来 **全应用 17 阶段深度性能与功耗优化**、**Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）**、**竖屏视频默认 16:9 窗口与评论体验升级**，以及 **iPhone Duo 内外屏状态栏与多形态适配修复**。\n\n---\n\n### 一、全应用性能与功耗深度优化（Phase 1–17）\n\n- **图片加载与内存缓存管线升级**：\n  - 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 `mmap` 快速磁盘缓存（含 `fileKey` 有界记忆化）、单主机收敛与 `AVIF` 优先回退，实现卡片滑动出图零主线程 `Task` 延迟。\n  - 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 `URLComponents` 解析开销，`sourcePixelSizes` 去除 `NSValue` 装箱。\n- **冷启动与网络请求加速**：\n  - Keychain 凭据合并读取、零 `MainActor` 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。\n  - API 请求拼接、Cookie 提取、PlayURL 过期检测与 WBI 缓存键全面切换零 `URLComponents` 快路径，GET 请求合并键改为流式增量 `SHA-256`，全仓共享 `JSONDecoder` / `JSONEncoder`。\n- **视频起播、弹幕渲染与智能防挡降耗**：\n  - 新增热内存 Range 缓存与跨 CDN HLS 片段复用，零拷贝解析 `SIDX` / `fMP4` / `M3U8` 代理流；字幕查找切换 `O(1)` 游标，隔离播放器与直播间状态广播…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
           "size": 29586153
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-12-07T17:12:34Z",
-          "localizedDescription": "## v2.0.3 更新说明（Build 569）\n\n本版本在 `v2.0.2`（Build `503`）基础上累计推进 31 个提交，带来了 **iPad 与 iPhone Duo 横屏三区双栏视频播放页重构与局部原生液态玻璃弹窗体系、视频详情页可选「显示操作按钮数量」等宽胶囊样式、全形态统一 Apple HIG 评论与回复输入舱、应用内 GitHub Releases 自动/手动更新检测、动态页可选布局样式显隐管理、播放器底部防误触与旋转隐藏控件原生动画** 等核心新特性与稳定性修复。\n\n---\n\n### 一、iPad 与 iPhone Duo 横屏三区双栏播放页与局部液态玻璃弹窗\n\n- **三区同屏响应式双栏布局**：\n  - 横屏双栏下左栏（占 `63%–69%` 宽度）采用 **顶部固定吸顶播放器 + 下方独立滚动简介与推荐** 布局（播放器舞台受 `min(60% 屏高, 可用高 - 240pt)` 约束，9:16 竖屏视频按原始比例居中且不将简介挤出首屏；左栏宽度 `≥ 660pt` 时相关推荐自动切换 2 列网格，窄分屏与系统无障碍大字号自动回退 1 列）。\n  - 右栏（`320–420pt`）全高独立承载评论区，常驻固定「评论 + 实时条数 + 排序切换」顶栏与 UIKit 评论列表，两栏以 `1px` 系统语义分割线分隔。\n  - 移除双栏模式下冗余的「简介 | 评论」切换器，横屏底栏/右侧竖栏精简为单组 Regular Liquid Glass「返回（支持长按导航历史）+ 加入评论大军悬浮胶囊 + 发弹幕」控件。\n- **右栏专属「评论回复 / 查看对话」原生液态玻璃弹窗**：\n  - 采用原生 SwiftUI `.sheet` + iOS 27 `.presentationPlacement(.trailing)` 实现模态导航栈隔离，左侧视频与简…",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.3/bili-release-unsigned.ipa",
-          "size": 27994435
         }
       ]
     },
