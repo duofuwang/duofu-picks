@@ -215,15 +215,6 @@
     "size": 14196243,
     "source_repo": "duofuwang/feather"
   },
-  "Kianuni/Erosion-CN@1.0.9": {
-    "bundleIdentifier": "com.jbdotparty.Erosion",
-    "displayName": "Erosion",
-    "version": "1.0.9",
-    "build": "34",
-    "minOSVersion": "26.0",
-    "size": 7088180,
-    "source_repo": "Kianuni/Erosion-CN"
-  },
   "Predidit/Kazumi@2.5.0": {
     "bundleIdentifier": "com.example.kazumi",
     "displayName": "Kazumi",
@@ -286,5 +277,14 @@
     "minOSVersion": "16.4",
     "size": 14945592,
     "source_repo": "huamurui/zhihu-minus-minus"
+  },
+  "Kianuni/Erosion-CN@1.0.10": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "displayName": "Erosion",
+    "version": "1.0.10",
+    "build": "35",
+    "minOSVersion": "26.0",
+    "size": 7106333,
+    "source_repo": "Kianuni/Erosion-CN"
   }
 }
