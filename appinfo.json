@@ -242,15 +242,6 @@
     "size": 49291280,
     "source_repo": "pounat/absorb"
   },
-  "huamurui/zhihu-minus-minus@0.10.2": {
-    "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-    "displayName": "知乎--",
-    "version": "0.10.2",
-    "build": "1",
-    "minOSVersion": "16.4",
-    "size": 14945592,
-    "source_repo": "huamurui/zhihu-minus-minus"
-  },
   "Rone89/cilicili@2.2.1": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -286,5 +277,14 @@
     "minOSVersion": "17.0",
     "size": 40195621,
     "source_repo": "liuliuya2333/LiLite"
+  },
+  "huamurui/zhihu-minus-minus@0.10.3": {
+    "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+    "displayName": "知乎--",
+    "version": "0.10.3",
+    "build": "1",
+    "minOSVersion": "16.4",
+    "size": 15361147,
+    "source_repo": "huamurui/zhihu-minus-minus"
   }
 }
