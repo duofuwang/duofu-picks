@@ -251,15 +251,6 @@
     "size": 14945592,
     "source_repo": "huamurui/zhihu-minus-minus"
   },
-  "liuliuya2333/LiLite@1.0.79": {
-    "bundleIdentifier": "com.liuliuya.PiliNative",
-    "displayName": "LiLite",
-    "version": "1.0.79",
-    "build": "104",
-    "minOSVersion": "17.0",
-    "size": 40071096,
-    "source_repo": "liuliuya2333/LiLite"
-  },
   "Rone89/cilicili@2.2.1": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -286,5 +277,14 @@
     "minOSVersion": "17.4",
     "size": 17399661,
     "source_repo": "StikDebug/StikDebug"
+  },
+  "liuliuya2333/LiLite@1.0.80": {
+    "bundleIdentifier": "com.liuliuya.PiliNative",
+    "displayName": "LiLite",
+    "version": "1.0.80",
+    "build": "105",
+    "minOSVersion": "17.0",
+    "size": 40195621,
+    "source_repo": "liuliuya2333/LiLite"
   }
 }
