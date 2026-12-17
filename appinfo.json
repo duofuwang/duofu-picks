@@ -233,15 +233,6 @@
     "size": 11253583,
     "source_repo": "Wow-CaiCai/Coda"
   },
-  "pounat/absorb@1.15.1-317": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.15.1",
-    "build": "317",
-    "minOSVersion": "15.0",
-    "size": 49291280,
-    "source_repo": "pounat/absorb"
-  },
   "Kianuni/Erosion-CN@1.0.11": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
@@ -286,5 +277,14 @@
     "minOSVersion": "26.1",
     "size": 24729521,
     "source_repo": "Rone89/cilicili"
+  },
+  "pounat/absorb@1.15.1-318": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.15.1",
+    "build": "318",
+    "minOSVersion": "15.0",
+    "size": 50603440,
+    "source_repo": "pounat/absorb"
   }
 }
