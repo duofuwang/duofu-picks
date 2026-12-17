@@ -170,15 +170,6 @@
     "size": 14207944,
     "source_repo": "claration/Feather"
   },
-  "NeoFreeBird/app@7.4.2": {
-    "bundleIdentifier": "com.atebits.Tweetie2",
-    "displayName": "X",
-    "version": "12.51",
-    "build": "29",
-    "minOSVersion": "15.4",
-    "size": 268423146,
-    "source_repo": "NeoFreeBird/app"
-  },
   "FrizzleM/SideInstaller@2.5.0": {
     "bundleIdentifier": "com.frizzlem.sideinstaller",
     "displayName": "SideInstaller",
@@ -286,5 +277,14 @@
     "minOSVersion": "15.0",
     "size": 50603440,
     "source_repo": "pounat/absorb"
+  },
+  "NeoFreeBird/app@7.5.0": {
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "displayName": "X",
+    "version": "12.53",
+    "build": "29",
+    "minOSVersion": "15.4",
+    "size": 280271774,
+    "source_repo": "NeoFreeBird/app"
   }
 }
