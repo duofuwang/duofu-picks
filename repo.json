@@ -223,7 +223,7 @@
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
       "subtitle": "iOS 27 设备端 MobileGestalt 编辑器：地区代码、预设与备份",
-      "localizedDescription": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.huami.gestultx.png?v=09f6c2680765",
       "tintColor": "#6156e2",
       "size": 6774794,
