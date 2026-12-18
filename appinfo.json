@@ -260,15 +260,6 @@
     "size": 15361147,
     "source_repo": "huamurui/zhihu-minus-minus"
   },
-  "Rone89/cilicili@2.2.2": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.2.2",
-    "build": "1023",
-    "minOSVersion": "26.1",
-    "size": 24729521,
-    "source_repo": "Rone89/cilicili"
-  },
   "pounat/absorb@1.15.1-318": {
     "bundleIdentifier": "com.barnabas.absorb",
     "displayName": "Absorb",
@@ -286,5 +277,14 @@
     "minOSVersion": "15.4",
     "size": 280271774,
     "source_repo": "NeoFreeBird/app"
+  },
+  "Rone89/cilicili@2.2.3": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.2.3",
+    "build": "1040",
+    "minOSVersion": "26.1",
+    "size": 25320689,
+    "source_repo": "Rone89/cilicili"
   }
 }
