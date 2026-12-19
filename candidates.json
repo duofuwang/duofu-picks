@@ -13,16 +13,23 @@
       "localizedDescription": "A cross platform Audiobookshelf client for Android and iOS",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.barnabas.absorb.png?v=be00d8b6da96",
       "tintColor": "#5fbdb5",
-      "size": 50603440,
+      "size": 50784460,
       "versions": [
+        {
+          "version": "1.15.1-319",
+          "date": "2026-12-19T07:30:39Z",
+          "localizedDescription": "# v1.15.1-319\n\n## Beta 11\n\n### All platforms\n- **New** - Pick one look for the app: Classic, Expressive, Flat or E-ink\n- **New** - Book details match the player card\n- **Fix** - Stats blank on BookOrbit 3.13\n- **Fix** - Streak stopping at 365 days (#489)\n\n### Android\n- **New** - Haptics\n- **Fix** - Read along failing on some downloaded books\n\n### Windows\n- **New** - Full screen\n\n### Web\n- Nothing web specific in this build\n\n### Wear OS\n- Nothing new in this build, only the version number to match the main app\n\n### iOS\n- **New** - Haptics\n- **Improved** - Same player card as Android",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-319/absorb-1.15.1-319-pre.ipa",
+          "size": 50784460,
+          "buildVersion": "319",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.15.1-318",
           "date": "2026-12-17T13:52:50Z",
           "localizedDescription": "# v1.15.1-318\n\n## Beta 10\n\n### All platforms\n- **New** - Book, series, author and episode details open as cards\n- **New** - Simpler ebook reader controls\n- **New** - Undo after a jump, saved words, and Free up space for downloads\n- **New** - Share your stats for a week, month or year\n- **Improved** - New look for Stats\n- **Improved** - Read along counts as listening time on BookOrbit, with a setting to change it\n- **Fix** - Listening time counted over and over (#552)\n- **Fix** - Progress not syncing for books downloaded under another account (#376)\n\n### Android\n- **New** - Read along and Live transcript show the words right on the player card\n- **New** - New landscape layout\n- **New** - Android Auto shows your last book ready to play, and Continue is sorted by last listened (#545)\n\n### Win…",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
-          "size": 50603440,
-          "buildVersion": "318",
-          "minOSVersion": "15.0"
+          "size": 50603440
         },
         {
           "version": "1.15.1-317",
@@ -30,13 +37,6 @@
           "localizedDescription": "# v1.15.1-317\n\n## Beta 9\n\n### All platforms\n- **New** - Audiobookshelf books with a read along EPUB next to the main ebook find it on their own, and read along follows the audiobook\n- **New** - Re-listening to a series plays the next book again once all the later ones are finished, and BookOrbit marks it Re-reading\n- **Improved** - Under the Tonal style each card takes its own book's color\n- **Improved** - Books with a read along EPUB beside the audiobook keep the page and the audio together on their own, and bookmark Transcribe copies the text straight from the book\n- **Fix** - Podcasts sometimes needed a few presses of Play to start right after opening the app (#488)\n- **Fix** - Next podcast episode didn't start while the app still thought it was offline after changing networks (#553)\n\n#…",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-317/absorb-1.15.1-317-pre.ipa",
           "size": 49291280
-        },
-        {
-          "version": "1.15.1-316",
-          "date": "2026-12-12T07:19:19Z",
-          "localizedDescription": "# v1.15.1-316\n\n## Beta 8\n\n### All platforms\n- **New** - Tonal style that colors the whole app from the book cover, with a strength slider\n- **New** - Round card buttons as a choice beside the pills, with progress rings\n- **New** - Turn reader pages by tap, swipe or both\n- **Improved** - Reader chapter lists open at the current chapter\n- **Fix** - Progress keeps saving after leaving home Wi-Fi\n- **Fix** - BookOrbit sessions on the stats page show their positions\n\n### Android\n- **New** - Use the system wallpaper color as the app color\n\n### Windows\n- **New** - Redesigned player with a chapter pop-up and round buttons\n- **New** - Mini player window that stays on top\n- **Improved** - Start screen, Title under the cover and Shapes around the controls now work\n- **Improved** - Hand cursor over an…",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-316/absorb-1.15.1-316-pre.ipa",
-          "size": 49267843
         }
       ]
     },

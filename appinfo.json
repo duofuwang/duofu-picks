@@ -260,15 +260,6 @@
     "size": 15361147,
     "source_repo": "huamurui/zhihu-minus-minus"
   },
-  "pounat/absorb@1.15.1-318": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.15.1",
-    "build": "318",
-    "minOSVersion": "15.0",
-    "size": 50603440,
-    "source_repo": "pounat/absorb"
-  },
   "NeoFreeBird/app@7.5.0": {
     "bundleIdentifier": "com.atebits.Tweetie2",
     "displayName": "X",
@@ -286,5 +277,14 @@
     "minOSVersion": "26.1",
     "size": 25320689,
     "source_repo": "Rone89/cilicili"
+  },
+  "pounat/absorb@1.15.1-319": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.15.1",
+    "build": "319",
+    "minOSVersion": "15.0",
+    "size": 50784460,
+    "source_repo": "pounat/absorb"
   }
 }
