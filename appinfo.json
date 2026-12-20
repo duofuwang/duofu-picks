@@ -170,15 +170,6 @@
     "size": 14207944,
     "source_repo": "claration/Feather"
   },
-  "FrizzleM/SideInstaller@2.5.0": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.5.0",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 12088921,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "copymuse/iReloc@1.1.0": {
     "bundleIdentifier": "com.ireloc.ios",
     "displayName": "iReloc",
@@ -286,5 +277,14 @@
     "minOSVersion": "15.0",
     "size": 50784460,
     "source_repo": "pounat/absorb"
+  },
+  "FrizzleM/SideInstaller@2.6.0": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.6.0",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 13030842,
+    "source_repo": "FrizzleM/SideInstaller"
   }
 }

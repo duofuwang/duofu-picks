@@ -562,16 +562,23 @@
       "localizedDescription": "An an app that installs Sidestore on iOS 27, fully on-device",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.frizzlem.sideinstaller.png?v=88da5c621cdd",
       "tintColor": "#1243b2",
-      "size": 12088921,
+      "size": 13030842,
       "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:22Z",
+          "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInsta…",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.6.0/SideInstaller.ipa",
+          "size": 13030842,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.5.0",
           "date": "2026-12-10T11:15:15Z",
           "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mob…",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.5.0/SideInstaller.ipa",
-          "size": 12088921,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
+          "size": 12088921
         },
         {
           "version": "2.4.2",
@@ -579,13 +586,6 @@
           "localizedDescription": "## v2.4.2 fixes\n\n- SideStore's certificate imports again when SideStore sends it with the wrong password (\"MAC tag mismatch\", #130).\n- Tools › Pairing has an **Import pairing file** button, next to generating and exporting one (#126).\n- When Apple asks which certificate to revoke, the one SideInstaller itself is signed with is marked and listed last, since revoking it stops SideInstaller from opening (#133). Tools › Certificates marks it too.\n- JIT and Location spoofing download the developer disk image from raw.githubusercontent.com or jsDelivr when github.com doesn't answer (#179).\n- IPAs whose files carry setuid or setgid bits no longer stop at \"Sign the app\" with \"Operation not permitted\" (#119).",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.2/SideInstaller.ipa",
           "size": 12014652
-        },
-        {
-          "version": "2.4.1",
-          "date": "2026-12-04T08:36:13Z",
-          "localizedDescription": "## v2.4.1 fixes\n\n- Signing in works with an Apple ID typed with a capital letter (Name@icloud.com used to fail as a wrong password).\n- Every custom IPA is kept, one per app, so My apps and Shortcuts can refresh all your custom apps, not only the last one imported (#192, #194). Settings › Downloaded IPAs lists them.\n- SideInstaller shows in My apps after it installs itself (#194).\n- Apps that carry an Apple Watch app install without deleting its folder by hand, and so do IPAs zipped on a Mac (`._` files).\n- The Device IP set under Settings › Advanced is kept between launches, for example a reflector's over Tailscale (#198).\n\n## siboot 2.1.0\n\n- `siboot refresh` refreshes the apps siboot installed, so a Shortcut can keep them going ([how](https://github.com/FrizzleM/siboot/tree/main/ashell#re…",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
-          "size": 11996821
         }
       ]
     },
