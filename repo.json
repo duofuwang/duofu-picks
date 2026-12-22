@@ -89,16 +89,23 @@
       "localizedDescription": "A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.rayc.cilicili.png?v=ab7d87d345a3",
       "tintColor": "#f5789b",
-      "size": 25320689,
+      "size": 26321235,
       "versions": [
+        {
+          "version": "2.2.4",
+          "date": "2026-12-22T12:01:28Z",
+          "localizedDescription": "## v2.2.4 更新说明（Build 1127）\n\n本版本在 `v2.2.3`（Build `1040`）基础上，全面聚焦 **蜂窝与弱网视频起播全链路极速优化**、**iPad 与折叠屏（iPhone Duo）大屏交互升级**、**动态页 UP 主动态中心重构** 以及 **iPad 网格列数三档自定义调节**，累计合入 Build `1041`–`1127` 共 87 个迭代构建。\n\n---\n\n### 一、视频与直播起播全链路极速优化\n\n- **预解码池与零 `await` 同步 HLS 建桥**：\n  - 新增 `VideoPlaybackStandbyPool` 单槽预解码池与 `HLSBridgeRoutePlanCache` 同步建桥缓存；支持按压即预解码、滑屏误触 `260ms` 自动回收，以及跨视频残留立即停播回收。\n  - `HLSBridgeRoutePlanCache` 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 `standbyIdentity` 改为不可变流身份，免疫 `upos`/`mcdn` 节点重排失配。\n  - 在正常蜂窝网络下放开极轻量 `.routePlanOnly`（仅 ~6–10 KB `init+sidx`，零媒体分片），激活蜂窝零 `await` 同步建桥；低数据/省电/高温模式维持零预热门控。\n  - 真机蜂窝网络实测（`n=24`）：`播放器 Prepare` P50 降至 **`6ms`**，`VideoPlaybackStandbyPool` 启动后 **`15/15` 100% 命中（0 失配、0 驱逐）**，`总首帧` P50 **`408ms`** / P90 **`720ms`**。\n- **路由预热、首片推测预取与智能对冲**：\n  - 路由打开瞬间预热并复用 `VideoDetail…",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
+          "size": 26321235,
+          "buildVersion": "1127",
+          "minOSVersion": "26.1"
+        },
         {
           "version": "2.2.3",
           "date": "2026-12-18T13:23:52Z",
           "localizedDescription": "## v2.2.3 更新说明（Build 1040）\n\n本版本在 `v2.2.2`（Build `1023`）基础上聚焦 **点播与直播全链路加载提速**、**合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复**、**个人空间「投稿」分类查看** 以及 **每日必看性能与体验精修**，累计合入 Build `1024`–`1040` 共 17 个迭代构建。\n\n---\n\n### 一、点播与直播全链路加载提速\n\n- **直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）**：\n  - 新增 `LiveHLSLocalPrefetchProxy` 本地回环 fMP4 预取代理与多节点熔断追踪（`LiveHLSNodeHealthTracker`）。\n  - 探活（`LiveStreamCandidateFastProber`）与本地预取代理共享持久化 `URLSession` 连接池（`URLSessionLiveHLSFetcher.shared`），消除重复 DNS + TCP + TLS 冷握手。\n  - 探活胜出后**零丢弃复用 `.m3u8` 播放列表**，并在点击进入直播间的过渡动画期提前并发预取 `EXT-X-MAP`（`init.mp4`）与末尾 3 个 `.m4s` 分片；`AVPlayer` 首帧请求直接从内存 `<1ms` 秒回。\n  - 直播取流 `fetchLiveStreamInfo` 升级为 `web` -> `android` 错峰对冲策略，保留 HEVC 线路并降低弱网并发竞争。\n- **点播代理与多阶段调度升级**：\n  - 新增代理层中途假死断点续传、全周期 Deadline 对冲、三级优先级调度队列与按需多节点分块并行下载，明显改善拖动与弱网起播体验。\n\n---\n\n### 二、选集体验升级与观看记录番剧链路修复…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
-          "size": 25320689,
-          "buildVersion": "1040",
-          "minOSVersion": "26.1"
+          "size": 25320689
         },
         {
           "version": "2.2.2",
@@ -106,13 +113,6 @@
           "localizedDescription": "## v2.2.2 更新说明（Build 1023）\n\n本版本在 `v2.2.1`（Build `1008`）基础上重点带来 **全新纯本地「每日必看」个性化推荐频道**、**全应用液态玻璃通用按钮单色统一** 以及 **iPad「视频流」入口与横竖屏/分屏完整修复**，所有推荐画像与周报数据均在设备本机计算与存储，零第三方服务器、零账号数据上传。\n\n---\n\n### 一、全新纯本地「每日必看」首页频道\n\n- **端侧多源精选与透明推荐**：\n  - 在首页顶部频道切换菜单新增 **「每日必看」**，完全在设备本机融合观看历史、收藏、稍后再看、关注 UP 新作、全站热门、每周必看、24h 增长榜与双种子相关延伸生成每日清单。\n  - 支持 **推荐风格**（精准贴合 / 均衡精选 / 破圈探索）、**时长筛选**（不限 / ≤5 分 / 5–15 分 / ≥15 分）与 **每区推荐条数** 自定义，零网络瞬间重排；长按卡片支持「查看推荐依据」逐项拆解评分来源与不感兴趣/少看分区/本地屏蔽 UP 反馈。\n- **高效刷看与回看能力**：\n  - 「今日必看」支持一键 **连刷**（直接进入原生竖屏沉浸连刷播放器，未看优先）与登录态 **批量加入稍后再看**；支持当日候选池 **零网络多词快搜**（标题 / UP 主 / 分区 / 标签）。\n  - 支持 **下拉刷新直接换一批** 以及 **在首页时再点/连点底部「首页」回顶并自动刷新换一批**；已看视频自动标注「已看」角标并支持一键「隐去并补齐」；保留最近 **7 天往期日报** 本地归档随时回看。\n- **本机标签画像、每周周报与定时提醒**：\n  - 提供交互式 **「我的标签画像」**（支持自定义最多 8 个「想看主题词」、最多 4 个「置顶分区」、查看/恢复已屏蔽标签与不感兴趣偏好）与 **「每周观看周报」**（自…",
           "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.2/bili-release-unsigned.ipa",
           "size": 24729521
-        },
-        {
-          "version": "2.2.1",
-          "date": "2026-12-15T14:12:58Z",
-          "localizedDescription": "## v2.2.1 更新说明（Build 1008）\n\n本版本在 `v2.2`（Build `986`）基础上重点围绕 **直播详情页全面重构与起播全链路提速**、**全局视频封面比例自定义（同步占位组件）**、**底部 TabBar 空心/实心高对比质感升级** 以及 **检查更新防 GitHub API 限流** 进行体验打磨，带来更快、更顺手且细节更统一的原生浏览与观看体验。\n\n---\n\n### 一、直播详情页全面重构与起播全链路提速\n\n- **直播起播全链路提速**：\n  - 消除包含 fMP4 在内的直播首帧前强行 `seek` 与 `automaticallyWaitsToMinimizeStalling` 停顿等待，首帧出画后再恢复稳态缓冲。\n  - 新增同规格多 CDN 节点 `.m3u8` 并发极速测优与死节点健康度降权，缩短慢启动换线阈值（fMP4 `2.4s` / TS `2.0s`）并改为按真实媒体缓冲判定（支持最多 2 跳跨不同主机换线）。\n  - 首帧前延后房间辅助请求与关注查询，点击进房瞬间并发预拉流，并支持无渲染表面提前建流，显著缩短首帧等待时间。\n- **直播间视觉、交互与发弹幕闭环**：\n  - 按 Apple HIG 精修直播详情页：统一顶部安全区反馈胶囊、确认未开播时呈现柔和模糊封面离线舞台、精简去重底部工具栏与聊天流沉浸延展至液态玻璃底栏下方；支持 iPhone Duo 展开屏 / iPad 横屏左右双栏（左 66% 画面与主播卡 / 右 34% 实时弹幕）以及横屏单层内嵌设置抽屉。\n  - 正常开播时移除「直播中」状态徽标，仅在未开播时保留提示；移除独立「+ 关注」按钮，主播头像对齐视频详情页的角标样式与菜单交互。\n  - 底部工具栏新增「发弹幕」按钮，完整打通直播发弹幕接口、字号/位置/颜色样式选择、2 秒发送冷却、风控屏蔽词提…",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.1/bili-release-unsigned.ipa",
-          "size": 23607783
         }
       ]
     },
@@ -226,30 +226,30 @@
       "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.huami.gestultx.png?v=09f6c2680765",
       "tintColor": "#6156e2",
-      "size": 6774794,
+      "size": 7142403,
       "versions": [
         {
-          "version": "1.1.1",
-          "date": "2026-11-13T16:46:05Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Trav…",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
-          "buildVersion": "11140102",
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "buildVersion": "12230121",
           "minOSVersion": "26.0"
         },
         {
-          "version": "1.0.7",
-          "date": "2026-11-12T17:14:29Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\r\n\r\nBuild `11130112`.\r\n\r\n### Fixed\r\n\r\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
-          "size": 3563948
+          "version": "1.2.3",
+          "date": "2026-12-22T16:22:43Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
+          "size": 7141221
         },
         {
-          "version": "1.0.5",
-          "date": "2026-11-11T03:45:16Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/144c0c44a762db616089faddfbc0581929ae1a0a/CHANGELOG_ZH-CN.md#105---2026-11-11)\n\nBuild `11111140`.\n\n### Added\n\n- Spanish localization, bringing the app to nine supported locales ([#97](https://github.com/huamidev/GestaltX/pull/97)).\n- iPhone Air model presets ([#92](https://github.com/huamidev/GestaltX/pull/92)) and a Japanese README ([#83](https://github.com/huamidev/GestaltX/pull/83)).\n\n### Changed\n\n- About now lists the supported OS as iOS / iPadOS 27.x. Installation remains\n  available on 26.x, where on-device MobileGestalt access is marked unsupported.\n- Updated Korean translations ([#84](https://github.com/huamidev/GestaltX/pull/84)) and corrected mixed-language text in\n  Traditional Chinese and other locales ([#61](https://git…",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.5/GestaltX_1.0.5.ipa",
-          "size": 2942882
+          "version": "1.2.0",
+          "date": "2026-12-22T15:48:17Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.4.ipa",
+          "size": 7142403
         }
       ]
     },
@@ -702,16 +702,23 @@
       "localizedDescription": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization including liquid glass.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.google.ios.youtube.png?v=1075b78b6bbe",
       "tintColor": "#fc0434",
-      "size": 146933347,
+      "size": 146940564,
       "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-22T18:51:28Z",
+          "localizedDescription": "What's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none…",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "size": 146940564,
+          "buildVersion": "21.51.1",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.3.0",
           "date": "2026-12-21T20:15:04Z",
           "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.51.1\n• Captions in PiP\n• Rename player buttons: tap a button in the button editor, including YouTube's own ⋯ items and Loop's \"On\"\n• Swipe to the next Short with comments open (Close Comments or Keep Comments)\n• Experiments page: turn YouTube's test features on or off, with search and topic filters\n• Remove Members-Only Videos\n• Remove Upcoming Streams\n• Remove Channel List on Subscriptions\n• Remove Join Button\n• Remove the ⓘ, sort and community buttons at the top of comments\n• Keep Previews Muted\n• Keep Tab Bar Visible\n• Disable Hints\n• Open Copied Link\n• Mute, Share and Copy Link player buttons\n• Original Audio: play the video's own language instead of an AI dub\n• Lock Hold Speed and Turn Off Hold to Speed Up\n• Turn Off Chapter Snapping\n•…",
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
-          "size": 146933347,
-          "buildVersion": "21.51.1",
-          "minOSVersion": "17.0"
+          "size": 146933347
         },
         {
           "version": "1.2.2",
@@ -719,13 +726,6 @@
           "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• …",
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
           "size": 146182910
-        },
-        {
-          "version": "1.2.1",
-          "date": "2026-12-07T17:57:10Z",
-          "localizedDescription": "by @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.49.5\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other button…",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
-          "size": 145153499
         }
       ]
     },
