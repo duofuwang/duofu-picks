@@ -278,13 +278,13 @@
     "size": 7142403,
     "source_repo": "huamidev/GestaltX"
   },
-  "Kianuni/Erosion-CN@1.0.12": {
+  "Kianuni/Erosion-CN@1.0.13": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
-    "version": "1.0.12",
-    "build": "37",
+    "version": "1.0.13",
+    "build": "38",
     "minOSVersion": "26.0",
-    "size": 7186804,
+    "size": 7195573,
     "source_repo": "Kianuni/Erosion-CN"
   }
 }
