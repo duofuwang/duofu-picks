@@ -188,15 +188,6 @@
     "size": 11253583,
     "source_repo": "Wow-CaiCai/Coda"
   },
-  "Kianuni/Erosion-CN@1.0.11": {
-    "bundleIdentifier": "com.jbdotparty.Erosion",
-    "displayName": "Erosion",
-    "version": "1.0.11",
-    "build": "36",
-    "minOSVersion": "26.0",
-    "size": 7104594,
-    "source_repo": "Kianuni/Erosion-CN"
-  },
   "StikDebug/StikDebug@3.4.0": {
     "bundleIdentifier": "com.stik.stikdebug",
     "displayName": "StikDebug",
@@ -286,5 +277,14 @@
     "minOSVersion": "26.0",
     "size": 7142403,
     "source_repo": "huamidev/GestaltX"
+  },
+  "Kianuni/Erosion-CN@1.0.12": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "displayName": "Erosion",
+    "version": "1.0.12",
+    "build": "37",
+    "minOSVersion": "26.0",
+    "size": 7186804,
+    "source_repo": "Kianuni/Erosion-CN"
   }
 }
