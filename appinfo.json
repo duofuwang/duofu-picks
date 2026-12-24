@@ -278,13 +278,13 @@
     "size": 50857326,
     "source_repo": "pounat/absorb"
   },
-  "Kianuni/Erosion-CN@1.0.16": {
+  "Kianuni/Erosion-CN@1.0.17": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
-    "version": "1.0.16",
-    "build": "41",
+    "version": "1.0.17",
+    "build": "42",
     "minOSVersion": "26.0",
-    "size": 7479681,
+    "size": 7485332,
     "source_repo": "Kianuni/Erosion-CN"
   }
 }
