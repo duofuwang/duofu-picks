@@ -124,30 +124,30 @@
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.jbdotparty.Erosion.png?v=f143b4f069ea",
       "tintColor": "#b66330",
-      "size": 7446197,
+      "size": 7479681,
       "versions": [
+        {
+          "version": "1.0.16",
+          "date": "2026-12-24T03:35:46Z",
+          "localizedDescription": "## Erosion-CN v1.0.16 (Build 41)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `iOS / iPadOS 26.0 - 27.2.1` 与 `27.3 beta 1` 上「液态玻璃与帧率浮窗」「免电脑直写原生铃声」「桌面布局快照」及 `/var/mobile/Library`、`/var/mobile/Media` 提示无写入权限的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)，感谢 [@yangsijianjian](https://github.com/yangsijianjian) 与 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 反馈）。\n- 调整 `iOS 26.0 - 27.2.1` 与 `27.3 beta 1` 为按路径混合授权：`MobileGestalt`、`/var/containers/*` 与 `/var/mobile/Containers/*` 继续保持 `worse_query` 通道，非容器类的 `/var/mobile/Library` 与 `/var/mobile/Media` 自动改走内置 `Splork` 通道。\n- 调整全局偏好与铃声/桌面模块的只读回退状态栏，未拿到写权限时直接展示具体授权返回码。\n\n#### English\n- Fixed read-only permission failures in *Glass & Metal HUD*, *PC-Free Custom Ringtones*, *Home-Screen Icon Layout Snapshots*, and `/var/mobile/Librar…",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.16/Erosion_v1.0.16_Bilingual.ipa",
+          "size": 7479681,
+          "buildVersion": "41",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.15",
+          "date": "2026-12-24T00:21:18Z",
+          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「液态玻璃与帧率浮窗」（位于外观与桌面定制）：支持免电脑开启全局原生 Metal 实时帧率与 GPU 显存监控浮窗（`MetalForceHudEnabled`），支持细粒度调节液态玻璃高光随动、外缘折射、玻璃 HDR 高亮、底部玻璃 Dock、锁屏时钟/按钮玻璃材质，以及关闭解锁飞入动画、桌面时钟秒针、状态栏返回角标与低电量打断弹窗（保留二进制 Plist 格式、首次 `SHA-256` 备份与原位刷盘校验）。\n- 调整容器标识符读取逻辑，支持解析 `iOS 27.2+` 的 `com.apple.containermanager.identity` 扩展属性，加速共享组与扩展容器扫描。\n\n#### English\n- Added Liquid Glass & Metal HUD Preferences Editor: enables Apple's native live Metal FPS & GPU memory overlay (`MetalForceHudEnabled`) on device, alongside curated toggles f…",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.15/Erosion_v1.0.15_Bilingual.ipa",
+          "size": 7478267
+        },
         {
           "version": "1.0.14",
           "date": "2026-12-23T23:26:23Z",
           "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（使 Bundle ID 与证书描述文件内的 `App Group` 匹配）；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增「原生铃声与桌面布局快照」：支持导入音视频文件在端侧裁剪转码为 `.m4r` 并免电脑直写注册至系统铃声库（`/var/mobile/Media/iTunes_Control`），支持保存与切换多套带 `SHA-256` 校验的主屏幕图标排版快照（`IconState.plist`）；文件浏览新增 `/var/mobile/Media` 与 `/var/mobile/Library` 直达入口。\n- 新增「开屏广告 SDK 自动嗅探器」：扫描第三方应用与共享组中尚未收录的广告 SDK 目录与无扩展名图片/视频素材魔数，支持预览样本图后一键加入监控并锁死，支持导出/导入跨设备通用的规则 JSON。\n- 新增「深水区专清」模式（位于容器缓存清理内）：定向清理微信小程序离线包与视频号流缓存、Telegram 缓存流媒体、抖音/小红书/B 站/QQ 在线视频缓冲与 H5 离线热更包，硬编码跳过全部 SQLite/WCDB 聊天数据库、登录态与本地草稿箱。\n- 新增「Apple 智能准入联检与报告解读」：在手机端实测苹果 `gspe1-ssl/pep/gcc` 准入国家码…",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.14/Erosion_v1.0.14_Bilingual.ipa",
-          "size": 7446197,
-          "buildVersion": "39",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.13",
-          "date": "2026-12-23T14:54:03Z",
-          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步…",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
-          "size": 7195573
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-23T05:14:41Z",
-          "localizedDescription": "## Erosion-CN v1.0.12 (Build 37)\n\n> [!IMPORTANT]\n> **系统兼容与签名提示 / Compatibility & Signing Notes**\n> - 支持系统范围扩展至 `iOS / iPadOS 26.0 - 27.4 beta`（`27.0 - 27.2.1` 与 `27.3 beta 1` 保持 `worse_query` 通道，`27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 自动切换至 `Splork (hotd0g)` 兼容通道）。\n> - 侧载签名仅需保留至少一个有效 `App Group` 权限（SideStore / AltStore / Feather 默认支持；在 `27.3+` 的 `LiveContainer` 内运行需额外配置一个空备用 `App Group`）。\n> - 国行 `CH/A` 设备在 `27.3+` 仍受本地 `eligibilityd` 策略限制，看重海外 Apple 智能体验仍建议停留在 `27.2.1`。\n> - Supported on `iOS / iPadOS 26.0 - 27.4 beta`. Keep at least one valid `App Group` entitlement when signing (`LiveContainer` on `27.3+` requires one extra empty fallback `App Group`).\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 新增 `iOS / iPadOS 27.3 beta 2+`、`27.3`、`27.4 beta` 及 `26.7.3+` 沙盒兼容通道，支持 `MobileGestalt` 读写及 `/va…",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-          "size": 7186804
+          "size": 7446197
         }
       ]
     },
@@ -223,7 +223,7 @@
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
       "subtitle": "iOS 27 设备端 MobileGestalt 编辑器：地区代码、预设与备份",
-      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.huami.gestultx.png?v=09f6c2680765",
       "tintColor": "#6156e2",
       "size": 7142403,
