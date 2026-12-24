@@ -109,7 +109,8 @@
       "bundleIdentifier": "app.aidoku.Aidoku",
       "name": "Aidoku",
       "tintColor": "#fc2c54",
-      "subtitle": "开源漫画阅读器，支持扩展书源"
+      "subtitle": "开源漫画阅读器，支持扩展书源",
+      "excludeTags": ["v0.9-4"]
     },
     {
       "repo": "itzzace/ytkace",
@@ -212,6 +213,10 @@
     {
       "repo": "Leviidev/Husk",
       "subtitle": "在 iOS 上原生 / 模拟运行 Android"
+    },
+    {
+      "repo": "KaiC5504/BiliFast",
+      "subtitle": "第三方 B 站客户端，多 CDN 线程加速播放，需 iOS 26+"
     }
   ],
   "maxVersions": 3,
