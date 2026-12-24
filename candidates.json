@@ -10,33 +10,33 @@
       "bundleIdentifier": "com.barnabas.absorb",
       "developerName": "pounat",
       "subtitle": "Audiobookshelf 有声书客户端",
-      "localizedDescription": "A cross platform Audiobookshelf client for Android and iOS",
+      "localizedDescription": "A cross platform Audiobookshelf & BookOrbit client for Android and iOS",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.barnabas.absorb.png?v=be00d8b6da96",
       "tintColor": "#5fbdb5",
-      "size": 50775936,
+      "size": 50857326,
       "versions": [
+        {
+          "version": "1.16.0",
+          "date": "2026-12-23T21:51:59Z",
+          "localizedDescription": "# v1.16.0\n\n### All platforms\n- **New** - New look: Expressive shapes, Tonal colors from the book's cover, new card backgrounds and card swipe styles (Settings, Appearance)\n- **Improved** - UI improvements: details open as cards, Settings pages, a new Stats look with a picture to share, and an Animations setting\n- **New** - Read along words on the player card, and Audiobookshelf finds a read along EPUB next to the main ebook on its own\n- **New** - Simpler ebook reader controls, page turns by tap or swipe, and more fonts\n- **New** - Settings sync keeps earlier settings to go back to, and a new device asks before replacing the synced copy\n- **New** - Auto-download for podcasts, and series downloads start on the first play\n- **New** - BookOrbit: request settings and Book Dock for admins, reque…",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.16.0/absorb-1.16.0-322.ipa",
+          "size": 50857326,
+          "buildVersion": "322",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.15.1-321",
+          "date": "2026-12-23T21:10:26Z",
+          "localizedDescription": "# v1.15.1-321\n\n## Beta 13\n\n### All platforms\n- **New** - Settings sync keeps earlier settings you can go back to, and a new device asks before replacing the synced copy\n- **New** - Auto-download switch for podcasts, and series downloads start on the first play\n- **Fix** - A paused book or episode finished on another device is let go instead of staying in the player\n- **Fix** - Card button order, front card and signed in account after a sync or restore\n\n### Android\n- **New** - Android TV: read along words on the player\n- **Fix** - Android TV: QR sign in with an API key, and typing from a phone remote\n\n### Windows and Web\n- **New** - Start with Windows switch\n- **New** - Book Dock: multi select actions and its own Dock tab\n- **Improved** - Web runs as WebAssembly for smoother animations\n\n###…",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-321/absorb-1.15.1-321-pre.ipa",
+          "size": 50857318
+        },
         {
           "version": "1.15.1-320",
           "date": "2026-12-21T21:22:30Z",
           "localizedDescription": "# v1.15.1-320\n\n## Beta 12\n\n### All platforms\n- **New** - Animations setting: Default, Faster or Off\n- **Improved** - Expressive shapes, Background and E-ink are separate settings in place of the Look picker\n- **Fix** - Downloaded books starting from the beginning when played offline\n- **Fix** - Audiobookshelf 3.0: ebook spot not saving, author bios, deleting several episodes at once\n\n### Android\n- **New** - Home screen widget buttons take the cover's colors\n- **Improved** - Widget cover fits the widget's shape\n\n### Windows and Web\n- **Improved** - Stats page laid out for wide screens\n- **Fix** - Blurry covers and doubled grab bars\n\n### Wear OS\n- Nothing new in this build, only the version number to match the main app\n\n### iOS\n- Nothing iOS specific in this build",
           "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-320/absorb-1.15.1-320-pre.ipa",
-          "size": 50775936,
-          "buildVersion": "320",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.15.1-319",
-          "date": "2026-12-19T07:30:39Z",
-          "localizedDescription": "# v1.15.1-319\n\n## Beta 11\n\n### All platforms\n- **New** - Pick one look for the app: Classic, Expressive, Flat or E-ink\n- **New** - Book details match the player card\n- **Fix** - Stats blank on BookOrbit 3.13\n- **Fix** - Streak stopping at 365 days (#489)\n\n### Android\n- **New** - Haptics\n- **Fix** - Read along failing on some downloaded books\n\n### Windows\n- **New** - Full screen\n\n### Web\n- Nothing web specific in this build\n\n### Wear OS\n- Nothing new in this build, only the version number to match the main app\n\n### iOS\n- **New** - Haptics\n- **Improved** - Same player card as Android",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-319/absorb-1.15.1-319-pre.ipa",
-          "size": 50784460
-        },
-        {
-          "version": "1.15.1-318",
-          "date": "2026-12-17T13:52:50Z",
-          "localizedDescription": "# v1.15.1-318\n\n## Beta 10\n\n### All platforms\n- **New** - Book, series, author and episode details open as cards\n- **New** - Simpler ebook reader controls\n- **New** - Undo after a jump, saved words, and Free up space for downloads\n- **New** - Share your stats for a week, month or year\n- **Improved** - New look for Stats\n- **Improved** - Read along counts as listening time on BookOrbit, with a setting to change it\n- **Fix** - Listening time counted over and over (#552)\n- **Fix** - Progress not syncing for books downloaded under another account (#376)\n\n### Android\n- **New** - Read along and Live transcript show the words right on the player card\n- **New** - New landscape layout\n- **New** - Android Auto shows your last book ready to play, and Continue is sorted by last listened (#545)\n\n### Win…",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
-          "size": 50603440
+          "size": 50775936
         }
       ]
     },

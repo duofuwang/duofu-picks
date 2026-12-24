@@ -242,15 +242,6 @@
     "size": 31561544,
     "source_repo": "Predidit/Kazumi"
   },
-  "pounat/absorb@1.15.1-320": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.15.1",
-    "build": "320",
-    "minOSVersion": "15.0",
-    "size": 50775936,
-    "source_repo": "pounat/absorb"
-  },
   "Rone89/cilicili@2.2.4": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -278,13 +269,22 @@
     "size": 7142403,
     "source_repo": "huamidev/GestaltX"
   },
-  "Kianuni/Erosion-CN@1.0.13": {
+  "Kianuni/Erosion-CN@1.0.14": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
-    "version": "1.0.13",
-    "build": "38",
+    "version": "1.0.14",
+    "build": "39",
     "minOSVersion": "26.0",
-    "size": 7195573,
+    "size": 7446197,
     "source_repo": "Kianuni/Erosion-CN"
+  },
+  "pounat/absorb@1.16.0": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.16.0",
+    "build": "322",
+    "minOSVersion": "15.0",
+    "size": 50857326,
+    "source_repo": "pounat/absorb"
   }
 }
