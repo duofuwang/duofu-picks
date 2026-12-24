@@ -26,15 +26,6 @@
     "size": 9347637,
     "source_repo": "infinityf4p/TiebaPure-iOS"
   },
-  "Aidoku/Aidoku@0.9-4": {
-    "bundleIdentifier": "app.aidoku.Aidoku",
-    "displayName": "Aidoku",
-    "version": "0.9",
-    "build": "4",
-    "minOSVersion": "15.0",
-    "size": 14753154,
-    "source_repo": "Aidoku/Aidoku"
-  },
   "jiangtian616/JHenTai@8.0.18": {
     "bundleIdentifier": "top.jtmonster.jhentai",
     "displayName": "JHenTai",
@@ -278,13 +269,31 @@
     "size": 50857326,
     "source_repo": "pounat/absorb"
   },
-  "Kianuni/Erosion-CN@1.0.17": {
+  "Aidoku/Aidoku@0.9.1": {
+    "bundleIdentifier": "app.aidoku.Aidoku",
+    "displayName": "Aidoku",
+    "version": "0.9.1",
+    "build": "2",
+    "minOSVersion": "15.0",
+    "size": 15039389,
+    "source_repo": "Aidoku/Aidoku"
+  },
+  "Kianuni/Erosion-CN@1.0.18": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
-    "version": "1.0.17",
-    "build": "42",
+    "version": "1.0.18",
+    "build": "43",
     "minOSVersion": "26.0",
-    "size": 7485332,
+    "size": 7494644,
     "source_repo": "Kianuni/Erosion-CN"
+  },
+  "KaiC5504/BiliFast@1.6.2-1": {
+    "bundleIdentifier": "com.kaichuan.bilifast",
+    "displayName": "BiliFast",
+    "version": "1.6.2",
+    "build": "1",
+    "minOSVersion": "26.0",
+    "size": 19785700,
+    "source_repo": "KaiC5504/BiliFast"
   }
 }
