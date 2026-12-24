@@ -124,16 +124,23 @@
       "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.jbdotparty.Erosion.png?v=f143b4f069ea",
       "tintColor": "#b66330",
-      "size": 7494644,
+      "size": 7494917,
       "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Eros…",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
+          "buildVersion": "44",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.0.18",
           "date": "2026-12-24T07:12:16Z",
           "localizedDescription": "## Erosion-CN v1.0.18 (Build 43)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）因相册扩展沙盒限制报 `无法与帮助程序通信` 的问题：参照上游 `jailbreakdotparty/Erosion` 改为使用应用本地载体目录书签置换授权（兼容独立侧载与 `LiveContainer`），并将相册通道收回到仅处理 `Media` 与 `Containers`（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)，感谢 [@yangsijianjian](https://github.com/yangsijianjian)、[@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen)、[@haylnClEL](https://github.com/haylnClEL) 与 [@986138497](https://github.com/986138497) 反馈）。\n- 修了 `iOS 27.3+` 在未勾选「使用证书 Bundle ID」（缺少 `Siri` 权限）时进入修改页，C/ObjC 初始化异常分支对字符串误调 `localizedDescription` 引发的闪退问题（[#126](htt…",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.18/Erosion_v1.0.18_Bilingual.ipa",
-          "size": 7494644,
-          "buildVersion": "43",
-          "minOSVersion": "26.0"
+          "size": 7494644
         },
         {
           "version": "1.0.17",
@@ -141,13 +148,6 @@
           "localizedDescription": "## Erosion-CN v1.0.17 (Build 42)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `Hotd0gShim` 内层路径白名单仅放行 `Media` 与 `Containers`，导致普通自签环境下 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）报 `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` 无法写入的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)，感谢 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 补充运行日志截图）。\n- 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（[#127](https://github.com/Kianuni/Erosion-CN/issues/127)，感谢 [@iippwo](https://github.com/iippwo) 反馈）。\n\n#### English\n- Fixed an inner path whitelist in `Hotd0gShim` that only allowed `Media` and `Containers`, resolving the `path must …",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
           "size": 7485332
-        },
-        {
-          "version": "1.0.16",
-          "date": "2026-12-24T03:35:46Z",
-          "localizedDescription": "## Erosion-CN v1.0.16 (Build 41)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `iOS / iPadOS 26.0 - 27.2.1` 与 `27.3 beta 1` 上「液态玻璃与帧率浮窗」「免电脑直写原生铃声」「桌面布局快照」及 `/var/mobile/Library`、`/var/mobile/Media` 提示无写入权限的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)，感谢 [@yangsijianjian](https://github.com/yangsijianjian) 与 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 反馈）。\n- 调整 `iOS 26.0 - 27.2.1` 与 `27.3 beta 1` 为按路径混合授权：`MobileGestalt`、`/var/containers/*` 与 `/var/mobile/Containers/*` 继续保持 `worse_query` 通道，非容器类的 `/var/mobile/Library` 与 `/var/mobile/Media` 自动改走内置 `Splork` 通道。\n- 调整全局偏好与铃声/桌面模块的只读回退状态栏，未拿到写权限时直接展示具体授权返回码。\n\n#### English\n- Fixed read-only permission failures in *Glass & Metal HUD*, *PC-Free Custom Ringtones*, *Home-Screen Icon Layout Snapshots*, and `/var/mobile/Librar…",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.16/Erosion_v1.0.16_Bilingual.ipa",
-          "size": 7479681
         }
       ]
     },

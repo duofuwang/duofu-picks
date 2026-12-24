@@ -278,15 +278,6 @@
     "size": 15039389,
     "source_repo": "Aidoku/Aidoku"
   },
-  "Kianuni/Erosion-CN@1.0.18": {
-    "bundleIdentifier": "com.jbdotparty.Erosion",
-    "displayName": "Erosion",
-    "version": "1.0.18",
-    "build": "43",
-    "minOSVersion": "26.0",
-    "size": 7494644,
-    "source_repo": "Kianuni/Erosion-CN"
-  },
   "KaiC5504/BiliFast@1.6.2-1": {
     "bundleIdentifier": "com.kaichuan.bilifast",
     "displayName": "BiliFast",
@@ -295,5 +286,14 @@
     "minOSVersion": "26.0",
     "size": 19785700,
     "source_repo": "KaiC5504/BiliFast"
+  },
+  "Kianuni/Erosion-CN@1.0.19": {
+    "bundleIdentifier": "com.jbdotparty.Erosion",
+    "displayName": "Erosion",
+    "version": "1.0.19",
+    "build": "44",
+    "minOSVersion": "26.0",
+    "size": 7494917,
+    "source_repo": "Kianuni/Erosion-CN"
   }
 }
