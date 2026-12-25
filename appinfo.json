@@ -134,15 +134,6 @@
     "size": 40347377,
     "source_repo": "z7786/wenxi"
   },
-  "ResistanceTo/MiniWatts@1.7.1": {
-    "bundleIdentifier": "org.zhaohe.MiniWatts",
-    "displayName": "MiniWatts",
-    "version": "1.7.1",
-    "build": "23",
-    "minOSVersion": "17.0",
-    "size": 3381818,
-    "source_repo": "ResistanceTo/MiniWatts"
-  },
   "claration/Feather@2.10.1": {
     "bundleIdentifier": "thewonderofyou.Feather",
     "displayName": "Feather",
@@ -295,5 +286,14 @@
     "minOSVersion": "26.0",
     "size": 7494917,
     "source_repo": "Kianuni/Erosion-CN"
+  },
+  "ResistanceTo/MiniWatts@1.8.0": {
+    "bundleIdentifier": "org.zhaohe.MiniWatts",
+    "displayName": "MiniWatts",
+    "version": "1.8.0",
+    "build": "30",
+    "minOSVersion": "17.0",
+    "size": 3533319,
+    "source_repo": "ResistanceTo/MiniWatts"
   }
 }
