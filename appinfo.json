@@ -206,15 +206,6 @@
     "size": 280271774,
     "source_repo": "NeoFreeBird/app"
   },
-  "FrizzleM/SideInstaller@2.6.0": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.6.0",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 13030842,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "Predidit/Kazumi@2.5.1": {
     "bundleIdentifier": "com.example.kazumi",
     "displayName": "Kazumi",
@@ -295,5 +286,14 @@
     "minOSVersion": "17.0",
     "size": 3533319,
     "source_repo": "ResistanceTo/MiniWatts"
+  },
+  "FrizzleM/SideInstaller@2.7.0": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.7.0",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 13499342,
+    "source_repo": "FrizzleM/SideInstaller"
   }
 }
