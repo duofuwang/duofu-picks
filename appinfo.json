@@ -287,13 +287,13 @@
     "size": 3533319,
     "source_repo": "ResistanceTo/MiniWatts"
   },
-  "FrizzleM/SideInstaller@2.7.0": {
+  "FrizzleM/SideInstaller@2.7.1": {
     "bundleIdentifier": "com.frizzlem.sideinstaller",
     "displayName": "SideInstaller",
-    "version": "2.7.0",
+    "version": "2.7.1",
     "build": "1",
     "minOSVersion": "17.4",
-    "size": 13499342,
+    "size": 13495981,
     "source_repo": "FrizzleM/SideInstaller"
   }
 }
