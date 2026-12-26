@@ -26,15 +26,6 @@
     "size": 9347637,
     "source_repo": "infinityf4p/TiebaPure-iOS"
   },
-  "jiangtian616/JHenTai@8.0.18": {
-    "bundleIdentifier": "top.jtmonster.jhentai",
-    "displayName": "JHenTai",
-    "version": "8.0.18",
-    "build": "344",
-    "minOSVersion": "13.0",
-    "size": 13027008,
-    "source_repo": "jiangtian616/JHenTai"
-  },
   "Leviidev/Husk@3.4": {
     "bundleIdentifier": "com.husk.app",
     "displayName": "Husk",
@@ -295,5 +286,14 @@
     "minOSVersion": "17.4",
     "size": 13495981,
     "source_repo": "FrizzleM/SideInstaller"
+  },
+  "jiangtian616/JHenTai@8.0.18+348": {
+    "bundleIdentifier": "top.jtmonster.jhentai",
+    "displayName": "JHenTai",
+    "version": "8.0.18",
+    "build": "348",
+    "minOSVersion": "15.0",
+    "size": 12906377,
+    "source_repo": "jiangtian616/JHenTai"
   }
 }
