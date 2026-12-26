@@ -44,15 +44,6 @@
     "size": 16554800,
     "source_repo": "Sami-Wali/ryP0"
   },
-  "bggRGjQaUbCoE/PiliPlus@2.2.1": {
-    "bundleIdentifier": "com.example.piliplus",
-    "displayName": "PiliPlus",
-    "version": "2.2.1",
-    "build": "5655",
-    "minOSVersion": "15.0",
-    "size": 25053075,
-    "source_repo": "bggRGjQaUbCoE/PiliPlus"
-  },
   "open-ani/animeko@6.4.1": {
     "bundleIdentifier": "org.animeko.animeko",
     "displayName": "Animeko",
@@ -295,5 +286,14 @@
     "minOSVersion": "15.0",
     "size": 12906377,
     "source_repo": "jiangtian616/JHenTai"
+  },
+  "bggRGjQaUbCoE/PiliPlus@2.2.2-pre": {
+    "bundleIdentifier": "com.example.piliplus",
+    "displayName": "PiliPlus",
+    "version": "2.2.2",
+    "build": "5717",
+    "minOSVersion": "15.0",
+    "size": 25152372,
+    "source_repo": "bggRGjQaUbCoE/PiliPlus"
   }
 }
