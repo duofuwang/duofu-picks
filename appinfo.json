@@ -260,15 +260,6 @@
     "size": 12906377,
     "source_repo": "jiangtian616/JHenTai"
   },
-  "bggRGjQaUbCoE/PiliPlus@2.2.2-pre": {
-    "bundleIdentifier": "com.example.piliplus",
-    "displayName": "PiliPlus",
-    "version": "2.2.2",
-    "build": "5717",
-    "minOSVersion": "15.0",
-    "size": 25152372,
-    "source_repo": "bggRGjQaUbCoE/PiliPlus"
-  },
   "FrizzleM/SideInstaller@2.7.2": {
     "bundleIdentifier": "com.frizzlem.sideinstaller",
     "displayName": "SideInstaller",
@@ -295,5 +286,14 @@
     "minOSVersion": "15.5",
     "size": 316417852,
     "source_repo": "Leviidev/Husk"
+  },
+  "bggRGjQaUbCoE/PiliPlus@2.2.2-pre2": {
+    "bundleIdentifier": "com.example.piliplus",
+    "displayName": "PiliPlus",
+    "version": "2.2.2",
+    "build": "5726",
+    "minOSVersion": "15.0",
+    "size": 25155285,
+    "source_repo": "bggRGjQaUbCoE/PiliPlus"
   }
 }
