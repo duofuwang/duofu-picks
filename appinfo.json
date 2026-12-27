@@ -269,15 +269,6 @@
     "size": 14057392,
     "source_repo": "FrizzleM/SideInstaller"
   },
-  "Rone89/cilicili@2.3": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.3",
-    "build": "1305",
-    "minOSVersion": "26.1",
-    "size": 26951462,
-    "source_repo": "Rone89/cilicili"
-  },
   "Leviidev/Husk@3.5": {
     "bundleIdentifier": "com.husk.app",
     "displayName": "Husk",
@@ -295,5 +286,14 @@
     "minOSVersion": "15.0",
     "size": 25155285,
     "source_repo": "bggRGjQaUbCoE/PiliPlus"
+  },
+  "Rone89/cilicili@2.3.1": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.3.1",
+    "build": "1324",
+    "minOSVersion": "26.1",
+    "size": 27333358,
+    "source_repo": "Rone89/cilicili"
   }
 }
