@@ -26,15 +26,6 @@
     "size": 9347637,
     "source_repo": "infinityf4p/TiebaPure-iOS"
   },
-  "Leviidev/Husk@3.4": {
-    "bundleIdentifier": "com.husk.app",
-    "displayName": "Husk",
-    "version": "3.4",
-    "build": "149",
-    "minOSVersion": "15.5",
-    "size": 142303569,
-    "source_repo": "Leviidev/Husk"
-  },
   "Sami-Wali/ryP0@2.3.2": {
     "bundleIdentifier": "com.ry0.ryP0",
     "displayName": "ryP0",
@@ -197,15 +188,6 @@
     "size": 31561544,
     "source_repo": "Predidit/Kazumi"
   },
-  "Rone89/cilicili@2.2.4": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.2.4",
-    "build": "1127",
-    "minOSVersion": "26.1",
-    "size": 26321235,
-    "source_repo": "Rone89/cilicili"
-  },
   "itzzace/ytkace@1.3.1": {
     "bundleIdentifier": "com.google.ios.youtube",
     "displayName": "YouTube",
@@ -295,5 +277,23 @@
     "minOSVersion": "17.4",
     "size": 14057392,
     "source_repo": "FrizzleM/SideInstaller"
+  },
+  "Rone89/cilicili@2.3": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.3",
+    "build": "1305",
+    "minOSVersion": "26.1",
+    "size": 26951462,
+    "source_repo": "Rone89/cilicili"
+  },
+  "Leviidev/Husk@3.5": {
+    "bundleIdentifier": "com.husk.app",
+    "displayName": "Husk",
+    "version": "3.5",
+    "build": "150",
+    "minOSVersion": "15.5",
+    "size": 316417852,
+    "source_repo": "Leviidev/Husk"
   }
 }
