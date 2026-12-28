@@ -181,16 +181,23 @@
       "localizedDescription": "Run Android on iOS. Natively or Emulated.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.husk.app.png?v=031135c03c54",
       "tintColor": "#4a35f3",
-      "size": 316417852,
+      "size": 316418382,
       "versions": [
+        {
+          "version": "3.5.1",
+          "date": "2026-12-27T22:20:24Z",
+          "localizedDescription": "## What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\n### File importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don…",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382,
+          "buildVersion": "151",
+          "minOSVersion": "15.5"
+        },
         {
           "version": "3.5",
           "date": "2026-12-27T05:00:57Z",
           "localizedDescription": "## What's new?\n\n3.5 gets built-in JIT working on iOS 27, starts Ren'Py games, and adds an experimental Android 17 you can download inside Husk. The Library also gets folders and hidden apps, and a lot of crashes and memory problems are fixed.\n\n### Built-in JIT on iOS 27\n- Husk's built-in JIT works on iOS 27, without a second app\n- Husk keeps the JIT provider you picked when it starts Java apps\n\n### Android 17 (experimental)\n- A full Android 17, running on the Kernarium runtime. Download its disk image in Settings -> Android 17\n- The older emulated Android is still there\n- Husk is a bigger download because the Android 17 runtime comes with it. The disk image is separate, so you only download that if you want it\n\n### More Android apps\n- Ren'Py games start\n- Unity 6 games get past a crash at …",
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
-          "size": 316417852,
-          "buildVersion": "150",
-          "minOSVersion": "15.5"
+          "size": 316417852
         },
         {
           "version": "3.4",
@@ -198,13 +205,6 @@
           "localizedDescription": "## What's new?\n\n3.4 is a compatibility release. About 97% of the 472 F-Droid apps we test now run, up from 85%. On the 169 Play Store apps we test, about 90% run, not counting apps with anti-tamper or fraud protection, which Husk doesn't try to bypass. All of these numbers are from testing on a Mac.\n\n### More Android apps\n- Microsoft Word opens (Excel and PowerPoint share its libraries)\n- Slack, Gmail, Teams, Deezer, Flipboard and Picsart get past the crashes that stopped them\n- More engines and frameworks start: React Native's new architecture, Qt 6 / QML, and apps using JavaScriptCore\n- libGDX and other OpenGL apps draw again (3.3 broke these)\n- Apps that keep secrets in Android's secure key store work better\n- Apps with big bundled databases open\n- UPnP and network discovery apps can st…",
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
           "size": 142303569
-        },
-        {
-          "version": "3.3",
-          "date": "2026-11-01T01:43:51Z",
-          "localizedDescription": "## Play without JIT\nMore games convert and sign their libraries on the device. One library that cannot convert no longer stops the rest. Certificates from SideStore, AltStore, or a `.p12` import more reliably, and converted libraries are signed again after this update.\n\n## More Android apps\nJava apps pick up missing platform classes from AOSP when `framework.jar` is bundled. Jobs and boot receivers actually start, and Wi-Fi, location, and settings answer as a running phone would.\n\n## Importing files\nThe in-app file picker for Android apps can be used more than once in a session.\n\n## 32-bit ARM apps\nAPKs that only ship `armeabi-v7a` libraries are translated to arm64. This path is still incomplete (Minecraft PE is the current test case).\n\n## Fixes\nCertificate import, leftover store passwords…",
-          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.3/Husk.ipa",
-          "size": 142239082
         }
       ]
     },
