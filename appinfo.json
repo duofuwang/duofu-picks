@@ -179,15 +179,6 @@
     "size": 280271774,
     "source_repo": "NeoFreeBird/app"
   },
-  "Predidit/Kazumi@2.5.1": {
-    "bundleIdentifier": "com.example.kazumi",
-    "displayName": "Kazumi",
-    "version": "2.5.1",
-    "build": "20501",
-    "minOSVersion": "15.0",
-    "size": 31561544,
-    "source_repo": "Predidit/Kazumi"
-  },
   "huamidev/GestaltX@1.2.4": {
     "bundleIdentifier": "com.huami.gestultx",
     "displayName": "GestaltX",
@@ -251,15 +242,6 @@
     "size": 12906377,
     "source_repo": "jiangtian616/JHenTai"
   },
-  "FrizzleM/SideInstaller@2.7.2": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.7.2",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 14057392,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "bggRGjQaUbCoE/PiliPlus@2.2.2-pre2": {
     "bundleIdentifier": "com.example.piliplus",
     "displayName": "PiliPlus",
@@ -295,5 +277,23 @@
     "minOSVersion": "15.5",
     "size": 316418382,
     "source_repo": "Leviidev/Husk"
+  },
+  "FrizzleM/SideInstaller@2.7.3": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.7.3",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 14065473,
+    "source_repo": "FrizzleM/SideInstaller"
+  },
+  "Predidit/Kazumi@2.5.2": {
+    "bundleIdentifier": "com.example.kazumi",
+    "displayName": "Kazumi",
+    "version": "2.5.2",
+    "build": "20502",
+    "minOSVersion": "15.0",
+    "size": 31508308,
+    "source_repo": "Predidit/Kazumi"
   }
 }
