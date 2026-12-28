@@ -559,7 +559,7 @@
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "在 iPhone 上直接安装 SideStore 与 LiveContainer，全程无需电脑",
-      "localizedDescription": "An an app similar to iLoader, but fully on-device on iOS 27",
+      "localizedDescription": "An iOS port of iLoader, but fully on-device on iOS 27",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.frizzlem.sideinstaller.png?v=88da5c621cdd",
       "tintColor": "#1243b2",
       "size": 14057392,
