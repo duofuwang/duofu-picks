@@ -17,24 +17,6 @@
     "size": 35403538,
     "source_repo": "LiveContainer/LiveContainer"
   },
-  "Sami-Wali/ryP0@2.3.2": {
-    "bundleIdentifier": "com.ry0.ryP0",
-    "displayName": "ryP0",
-    "version": "2.3.2",
-    "build": "1",
-    "minOSVersion": "17.0",
-    "size": 16554800,
-    "source_repo": "Sami-Wali/ryP0"
-  },
-  "open-ani/animeko@6.4.1": {
-    "bundleIdentifier": "org.animeko.animeko",
-    "displayName": "Animeko",
-    "version": "6.4.1",
-    "build": "6.4.199",
-    "minOSVersion": "16.0",
-    "size": 48615556,
-    "source_repo": "open-ani/animeko"
-  },
   "Termix-SSH/Mobile@2.1.0": {
     "bundleIdentifier": "com.karmaa.termix",
     "displayName": "Termix",
@@ -260,15 +242,6 @@
     "size": 316418382,
     "source_repo": "Leviidev/Husk"
   },
-  "FrizzleM/SideInstaller@2.7.3": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.7.3",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 14065473,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "Predidit/Kazumi@2.5.2": {
     "bundleIdentifier": "com.example.kazumi",
     "displayName": "Kazumi",
@@ -295,5 +268,32 @@
     "minOSVersion": "15.0",
     "size": 51444331,
     "source_repo": "pounat/absorb"
+  },
+  "Sami-Wali/ryP0@2.4": {
+    "bundleIdentifier": "com.ry0.ryP0",
+    "displayName": "ryP0",
+    "version": "2.4",
+    "build": "1",
+    "minOSVersion": "17.0",
+    "size": 16648722,
+    "source_repo": "Sami-Wali/ryP0"
+  },
+  "FrizzleM/SideInstaller@2.7.4": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.7.4",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 14075619,
+    "source_repo": "FrizzleM/SideInstaller"
+  },
+  "open-ani/animeko@6.5.0": {
+    "bundleIdentifier": "org.animeko.animeko",
+    "displayName": "Animeko",
+    "version": "6.5.0",
+    "build": "6.5.99",
+    "minOSVersion": "16.0",
+    "size": 49912940,
+    "source_repo": "open-ani/animeko"
   }
 }

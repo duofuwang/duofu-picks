@@ -54,16 +54,23 @@
       "localizedDescription": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/org.animeko.animeko.png?v=8f3100fc8127",
       "tintColor": "#6c9cc4",
-      "size": 48615556,
+      "size": 49912940,
       "versions": [
+        {
+          "version": "6.5.0",
+          "date": "2026-12-29T13:30:57Z",
+          "localizedDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- 优化图片查看器的操作与关闭体验 (#3679 by @GeneralK1ng)\n- 手动查找资源时自动填入所选数据源的搜索关键词，并改善特殊符号、短词及剧场版等名称的关键词提取\n- 下载选源默认使用自动匹配，并在本次会话中保留选源模式和列表位置\n- 下载进度与速度实时更新，恢复历史缓存时增加完整性校验，避免损坏的缓存被标记为可播放 (#3821 by @leng-yue)\n- 缩短桌面端点击「重启…",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
+          "size": 49912940,
+          "buildVersion": "6.5.99",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "6.4.1",
           "date": "2026-11-18T14:44:06Z",
           "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[github-…",
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-          "size": 48615556,
-          "buildVersion": "6.4.199",
-          "minOSVersion": "16.0"
+          "size": 48615556
         },
         {
           "version": "6.4.0",
@@ -71,13 +78,6 @@
           "localizedDescription": "- 加快桌面端网页视频解析速度\r\n- 优化季度拆分资源的弹幕匹配准确性\r\n- 新增通知中心与公告，可查看互动消息、举报处理结果和账号安全提醒，并按类型设置通知\r\n- 新增弹幕文字转换设置，支持按弹幕来源单独配置并预览转换效果 (#3536 by @GeneralK1ng)\r\n- iOS 支持 Anime4K 视频增强，提升视频画面清晰度 (#3606 by @black4der)\r\n- Windows 和 macOS 自动更新支持增量下载，减少下载流量并加快更新\r\n- 新增 JSON API 数据源\r\n- 修复一系列播放相关问题\r\n\r\n----\r\n\r\n- TV 端支持配置全局网络代理 (#3550 by @LoliWolf)\r\n- Android 支持通过包含 Bangumi 章节 ID 或剧集 ID 的 ani 链接打开指定剧集\r\n- 优化续播与换源体验，直接从记忆进度开始播放，减少重复缓冲并避免换源后进度回退\r\n- 优化剧集页播放器快捷键，切换标签页或关闭侧边栏后可直接操作视频，输入文字时避免误触快捷键 (#3542 by @Tsukumi233)\r\n- 修复桌面端在部分多显卡或渲染模式切换场景下视频黑屏、窗口空白的问题\r\n- 修复 Windows 退出播放页时可能卡死的问题\r\n- 修复 Windows 和 Linux 播放纯音频媒体时可能卡在加载中的问题\r\n- 修复 Android 播放部分 MKV 视频时无法显示压缩字幕的问题，支持 ASS 和 SRT 字幕\r\n- 修复 Android 暂停或播放结束后切换全屏时画面缩在左侧或被裁切的问题\r\n- 修复 Android 应用语言切换不生效的问题\r\n- 修复 Jellyfin 数据源切集后找不到下一集资源的问题\r\n- 修复部分网络环境下数据源因页面链接使用 HTTP 而无法加载的问题 (#3633 by @wdw89)\r…",
           "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
           "size": 48615547
-        },
-        {
-          "version": "6.3.0",
-          "date": "2026-10-13T06:34:15Z",
-          "localizedDescription": "- 数据源选择支持手动查找模式，支持直接浏览数据源剧集并记住选择，方便后续切集，同时优化 BT 资源搜索、筛选和列表展示\r\n- 新增热度排行页，可浏览完整的 Bangumi 动画热度榜\r\n- 大幅提升分季拆分放送的动画的选集准确性\r\n- Android 和 iOS 支持系统画中画播放 (#3466 by @GeneralK1ng)\r\n- 优化播放器截图体验，新增角落预览，支持查看、复制与系统分享\r\n- 观看进度支持离线处理, 上线后自动同步\r\n- 剧集列表按正片、特别篇等类型分组，上一集、下一集与自动连播只在同类型剧集之间切换\r\n- 优化 Windows 平台的兼容性和性能\r\n\r\n----\r\n\r\n新功能: \r\n- 改进在线视频插播广告过滤并默认开启，优化起播和续播速度，修复桌面端播放进度跳动，并在 iOS 提供广告过滤开关 (#3471 by @NihilDigit)\r\n- 支持折叠屏的半折叠模式，可在设置关闭 (#3446 by @U29kaXVt)\r\n- PikPak 失败时自动回退 BT 引擎 (#3444 by @NihilDigit)\r\n- Windows 支持多点触控与触控笔输入，图片查看器可双指缩放，改善触摸拖动的响应 (#3461 by @NihilDigit)\r\n- 播放器弹幕设置支持来源管理与时间校准 (#3480 by @Tsukumi233)\r\n- 重新设计数据源设置页，按订阅和自定义分组，订阅支持名称、描述、图标与详情页，可批量启用或禁用数据源，订阅内数据源改名后保留启用状态\r\n- 缓存选源支持手动查找，选定一集后可沿同一线路批量下载其他剧集\r\n- 资源自动匹配支持在主名称搜索失败时尝试季度别名和系列名，并优先使用此前搜索成功的关键词\r\n- 自动匹配与手动选集支持分段放送番剧的整季合并页及连续编号，改善后半部分的剧集对应关系\r\n- 电视版支持 An…",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.3.0/ani-6.3.0.ipa",
-          "size": 46485035
         }
       ]
     },
@@ -527,16 +527,23 @@
       "localizedDescription": "ryP0 is an AppStore for Sideloaders, featuring Open-Source iOS apps with automatic update tracking.",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.ry0.ryP0.png?v=e9e8ae44fc4e",
       "tintColor": "#6456de",
-      "size": 16554800,
+      "size": 16648722,
       "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-29T21:49:53Z",
+          "localizedDescription": "## 🌟 What's New \r\n\r\n### ✨ New Features\r\n* **Feather Support:** Send apps directly to Feather for signing and installation.\r\n* **GitHub Account:** Sign in with GitHub and view your profile picture and username directly in Settings.\r\n* **Theme Previews:** Swipe between themes to preview backgrounds and icons before choosing your favorite.\r\n* **Sound Effects:** Added button sounds and audio feedback when downloads start and finish.\r\n\r\n  > **New Setting:** Choose between **Default**, **PS3**, or **Off** under Appearance.\r\n\r\n* **TIPA Indicator:** Added a small TrollStore icon next to the category label for apps with TIPA files.\r\n\r\n### 🎨 Design & Interface\r\n* **Redesigned Settings:** A cleaner, tile-based layout with Liquid Glass elements.\r\n* **Improved Appearance:** Smoother transitions when sw…",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
+          "size": 16648722,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.3.2",
           "date": "2026-11-12T18:39:43Z",
           "localizedDescription": "## 🌟 What's New\r\n\r\n### 🛠️ Bug Fixes & Improvements\r\n* **Update Tracker:** Resolved issues where app updates were not tracking or displaying properly.\r\n  > **New Setting:** Added **\"Track All Releases\"** — enable this to track the newest versions, even if they are Action builds.\r\n\r\n* **Installation Methods:** Fixed app installation failures and improved overall stability.",
           "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
-          "size": 16554800,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
+          "size": 16554800
         },
         {
           "version": "2.3",
@@ -544,13 +551,6 @@
           "localizedDescription": "## 🌟 What's New\r\n\r\n### ❄️ Interactive Winter Theme\r\n* Snow now settles dynamically on cards and category tabs.\r\n* **Shake it loose:** Simply swipe across the category bar or long-press any card to shake the snow off.\r\n\r\n### 🎵 Background Music\r\n* Supports importing and playing your own local `.mp3` files.\r\n\r\n### 🧩 Strata & Kagura Support\r\n* Full compatibility to install apps and monitor updates directly through Strata and Kagura.\r\n\r\n### 🌸 Sakura Accent\r\n* Added a new soft-pink accent palette to refresh your interface aesthetics.\r\n\r\n### 📚 Multi-Source Unified Catalog\r\n* Combine multiple repositories into a single unified view. Choose exactly which sources to browse together.\r\n\r\n### ⚡ Prefer TIPA\r\n* Set TIPA as your default package format preference whenever both standard IPA and TIPA builds …",
           "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3/ryP0-2.3.ipa",
           "size": 16533197
-        },
-        {
-          "version": "2.2",
-          "date": "2026-10-23T20:45:34Z",
-          "localizedDescription": "# What’s New\r\n\r\n- Install Apps Directly on LiveContainer 1 Without LiveContainer 2 (Thats include any Container App)\r\n- Improved background downloads and Live Activity handling (only for Sideload not work with Containers).\r\n- Added built-in file picker compatibility for **LiveContainer**, without requiring the **Fix File Picker** option.\r\n- Added the new **PS3** theme with and Colors.\r\n- Added Installation Location to track updates for installed apps \r\n- Improved download count and progress indicators on the **Downloads** tab.\r\n- Fix Sign-in with Google Account \r\n- Add sections for Port Category (Ready to Install) (Built it Yourself)\r\n\r\n## Notes\r\n\r\n**LiveContainer or any Container App Users:** Enable **\"Switch App Without Asking\"** from the settings.",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
-          "size": 14531954
         }
       ]
     },
@@ -562,16 +562,23 @@
       "localizedDescription": "An iOS port of iLoader, but fully on-device on iOS 27",
       "iconURL": "https://duofuwang.github.io/duofu-picks/icons/com.frizzlem.sideinstaller.png?v=88da5c621cdd",
       "tintColor": "#1243b2",
-      "size": 14065473,
+      "size": 14075619,
       "versions": [
+        {
+          "version": "2.7.4",
+          "date": "2026-12-29T17:56:23Z",
+          "localizedDescription": "## v2.7.4: Very large sources no longer hang Sources\n\n### Fixed\n- **A very large source no longer hangs Sources** (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "size": 14075619,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "2.7.3",
           "date": "2026-12-28T11:36:44Z",
           "localizedDescription": "## v2.7.3: Sign-in gets past error -29004\n\n### Fixed\n- **Sign-in no longer stops at error -29004**, \"possible environment mismatch\". Apple turns down most new anisette identities made without a serial number, so SideInstaller now makes them with one, as iLoader does. A first sign-in takes seconds instead of minutes. If you're signed in, you stay signed in.\n- **A new SideStore installed by SideInstaller gets the same serial number**, so its own sign-in shouldn't stop there either. A SideStore you've already opened is left as it is: the [README](https://github.com/FrizzleM/SideInstaller#sign-in-stops-at-error--29004) has the steps for it.\n\n### Can't sign in to update?\nIn 2.7.2, go to **Settings › Anisette Server › Client config**, enter `C02000000000` (C02 and nine zeros) as the serial numbe…",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa",
-          "size": 14065473,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
+          "size": 14065473
         },
         {
           "version": "2.7.2",
@@ -579,13 +586,6 @@
           "localizedDescription": "## v2.7.2: What siboot had, and a faster refresh\n\n### Added\n- **Tools › Developer portal** shows what Apple has for your team: App IDs, provisioning profiles, app groups and devices. You can register, rename and delete them.\n- **JIT for the apps inside LiveContainer**, also from a new Shortcuts action, Open App with JIT.\n- **Sources** offers an app's beta builds, shows screenshots, and keeps a source's apps when it can't be reached.\n- **Settings › Anisette Server › Client config**, which reads and writes SideStore's file.\n\n### Changed\n- **A refresh renews an app with a new provisioning profile, without signing it again.** It takes seconds and almost no free space. It's on unless you had turned it off yourself.\n- **Sources offers an update when only the build or the marketing version is new…",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.2/SideInstaller.ipa",
           "size": 14057392
-        },
-        {
-          "version": "2.7.1",
-          "date": "2026-12-25T19:20:21Z",
-          "localizedDescription": "## v2.7.1: Sign-in works again (error -20970)\n\n### Fixed\n- **Error -20970 at sign-in**, shown as \"Incorrect Apple ID or password\" even when they're right. Since 25 December Apple gives that answer to sign-ins that don't say which app they come from, before it checks the password. SideInstaller now says it's SideInstaller.\n- **Error -29004 at sign-in** comes up less. Apple now turns down about eleven in twelve new anisette identities, so SideInstaller tries up to 20 on each of two servers instead of six.\n- **The message for -20970** no longer says the password is wrong. It asks you to check the address for a typo, and warns that too many attempts can lock the account.\n\n### Good to know\n- **The first sign-in can take a while**: about 40 seconds on average, up to two and a half minutes. The i…",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
-          "size": 13495981
         }
       ]
     },
