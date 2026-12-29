@@ -17,15 +17,6 @@
     "size": 35403538,
     "source_repo": "LiveContainer/LiveContainer"
   },
-  "infinityf4p/TiebaPure-iOS@1.4.15": {
-    "bundleIdentifier": "dev.infinityf4p.tiebapure",
-    "displayName": "TiebaPure",
-    "version": "1.4.15",
-    "build": "59",
-    "minOSVersion": "16.4",
-    "size": 9347637,
-    "source_repo": "infinityf4p/TiebaPure-iOS"
-  },
   "Sami-Wali/ryP0@2.3.2": {
     "bundleIdentifier": "com.ry0.ryP0",
     "displayName": "ryP0",
@@ -188,15 +179,6 @@
     "size": 7142403,
     "source_repo": "huamidev/GestaltX"
   },
-  "pounat/absorb@1.16.0": {
-    "bundleIdentifier": "com.barnabas.absorb",
-    "displayName": "Absorb",
-    "version": "1.16.0",
-    "build": "322",
-    "minOSVersion": "15.0",
-    "size": 50857326,
-    "source_repo": "pounat/absorb"
-  },
   "Aidoku/Aidoku@0.9.1": {
     "bundleIdentifier": "app.aidoku.Aidoku",
     "displayName": "Aidoku",
@@ -295,5 +277,23 @@
     "minOSVersion": "15.0",
     "size": 31508308,
     "source_repo": "Predidit/Kazumi"
+  },
+  "infinityf4p/TiebaPure-iOS@1.5.0": {
+    "bundleIdentifier": "dev.infinityf4p.tiebapure",
+    "displayName": "TiebaPure",
+    "version": "1.5.0",
+    "build": "60",
+    "minOSVersion": "16.4",
+    "size": 9640960,
+    "source_repo": "infinityf4p/TiebaPure-iOS"
+  },
+  "pounat/absorb@1.16.5-323": {
+    "bundleIdentifier": "com.barnabas.absorb",
+    "displayName": "Absorb",
+    "version": "1.16.5",
+    "build": "323",
+    "minOSVersion": "15.0",
+    "size": 51444331,
+    "source_repo": "pounat/absorb"
   }
 }
