@@ -197,15 +197,6 @@
     "size": 12906377,
     "source_repo": "jiangtian616/JHenTai"
   },
-  "bggRGjQaUbCoE/PiliPlus@2.2.2-pre2": {
-    "bundleIdentifier": "com.example.piliplus",
-    "displayName": "PiliPlus",
-    "version": "2.2.2",
-    "build": "5726",
-    "minOSVersion": "15.0",
-    "size": 25155285,
-    "source_repo": "bggRGjQaUbCoE/PiliPlus"
-  },
   "Rone89/cilicili@2.3.1": {
     "bundleIdentifier": "com.rayc.cilicili",
     "displayName": "cilicili",
@@ -295,5 +286,14 @@
     "minOSVersion": "16.0",
     "size": 49913460,
     "source_repo": "open-ani/animeko"
+  },
+  "bggRGjQaUbCoE/PiliPlus@2.2.2-pre3": {
+    "bundleIdentifier": "com.example.piliplus",
+    "displayName": "PiliPlus",
+    "version": "2.2.2",
+    "build": "5765",
+    "minOSVersion": "15.0",
+    "size": 25433314,
+    "source_repo": "bggRGjQaUbCoE/PiliPlus"
   }
 }
