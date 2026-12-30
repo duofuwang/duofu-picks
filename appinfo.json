@@ -197,15 +197,6 @@
     "size": 12906377,
     "source_repo": "jiangtian616/JHenTai"
   },
-  "Rone89/cilicili@2.3.1": {
-    "bundleIdentifier": "com.rayc.cilicili",
-    "displayName": "cilicili",
-    "version": "2.3.1",
-    "build": "1324",
-    "minOSVersion": "26.1",
-    "size": 27333358,
-    "source_repo": "Rone89/cilicili"
-  },
   "itzzace/ytkace@1.3.2": {
     "bundleIdentifier": "com.google.ios.youtube",
     "displayName": "YouTube",
@@ -295,5 +286,14 @@
     "minOSVersion": "15.0",
     "size": 25433314,
     "source_repo": "bggRGjQaUbCoE/PiliPlus"
+  },
+  "Rone89/cilicili@2.3.2": {
+    "bundleIdentifier": "com.rayc.cilicili",
+    "displayName": "cilicili",
+    "version": "2.3.2",
+    "build": "1358",
+    "minOSVersion": "26.1",
+    "size": 27950890,
+    "source_repo": "Rone89/cilicili"
   }
 }
