@@ -188,15 +188,6 @@
     "size": 7494917,
     "source_repo": "Kianuni/Erosion-CN"
   },
-  "ResistanceTo/MiniWatts@1.8.0": {
-    "bundleIdentifier": "org.zhaohe.MiniWatts",
-    "displayName": "MiniWatts",
-    "version": "1.8.0",
-    "build": "30",
-    "minOSVersion": "17.0",
-    "size": 3533319,
-    "source_repo": "ResistanceTo/MiniWatts"
-  },
   "jiangtian616/JHenTai@8.0.18+348": {
     "bundleIdentifier": "top.jtmonster.jhentai",
     "displayName": "JHenTai",
@@ -287,13 +278,22 @@
     "size": 14075619,
     "source_repo": "FrizzleM/SideInstaller"
   },
-  "open-ani/animeko@6.5.0": {
+  "ResistanceTo/MiniWatts@1.9.0": {
+    "bundleIdentifier": "org.zhaohe.MiniWatts",
+    "displayName": "MiniWatts",
+    "version": "1.9.0",
+    "build": "32",
+    "minOSVersion": "17.0",
+    "size": 5053770,
+    "source_repo": "ResistanceTo/MiniWatts"
+  },
+  "open-ani/animeko@6.5.1": {
     "bundleIdentifier": "org.animeko.animeko",
     "displayName": "Animeko",
-    "version": "6.5.0",
-    "build": "6.5.99",
+    "version": "6.5.1",
+    "build": "6.5.199",
     "minOSVersion": "16.0",
-    "size": 49912940,
+    "size": 49913460,
     "source_repo": "open-ani/animeko"
   }
 }
