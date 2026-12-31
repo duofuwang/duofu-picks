@@ -224,15 +224,6 @@
     "size": 31508308,
     "source_repo": "Predidit/Kazumi"
   },
-  "infinityf4p/TiebaPure-iOS@1.5.0": {
-    "bundleIdentifier": "dev.infinityf4p.tiebapure",
-    "displayName": "TiebaPure",
-    "version": "1.5.0",
-    "build": "60",
-    "minOSVersion": "16.4",
-    "size": 9640960,
-    "source_repo": "infinityf4p/TiebaPure-iOS"
-  },
   "pounat/absorb@1.16.5-323": {
     "bundleIdentifier": "com.barnabas.absorb",
     "displayName": "Absorb",
@@ -295,5 +286,14 @@
     "minOSVersion": "26.1",
     "size": 27950890,
     "source_repo": "Rone89/cilicili"
+  },
+  "infinityf4p/TiebaPure-iOS@1.5.1": {
+    "bundleIdentifier": "dev.infinityf4p.tiebapure",
+    "displayName": "TiebaPure",
+    "version": "1.5.1",
+    "build": "65",
+    "minOSVersion": "16.4",
+    "size": 9595357,
+    "source_repo": "infinityf4p/TiebaPure-iOS"
   }
 }
