@@ -170,15 +170,6 @@
     "size": 15039389,
     "source_repo": "Aidoku/Aidoku"
   },
-  "KaiC5504/BiliFast@1.6.2-1": {
-    "bundleIdentifier": "com.kaichuan.bilifast",
-    "displayName": "BiliFast",
-    "version": "1.6.2",
-    "build": "1",
-    "minOSVersion": "26.0",
-    "size": 19785700,
-    "source_repo": "KaiC5504/BiliFast"
-  },
   "Kianuni/Erosion-CN@1.0.19": {
     "bundleIdentifier": "com.jbdotparty.Erosion",
     "displayName": "Erosion",
@@ -295,5 +286,14 @@
     "minOSVersion": "16.4",
     "size": 9595357,
     "source_repo": "infinityf4p/TiebaPure-iOS"
+  },
+  "KaiC5504/BiliFast@1.7.0-1": {
+    "bundleIdentifier": "com.kaichuan.bilifast",
+    "displayName": "BiliFast",
+    "version": "1.7.0",
+    "build": "1",
+    "minOSVersion": "26.0",
+    "size": 19801356,
+    "source_repo": "KaiC5504/BiliFast"
   }
 }
