@@ -269,15 +269,6 @@
     "size": 27950890,
     "source_repo": "Rone89/cilicili"
   },
-  "infinityf4p/TiebaPure-iOS@1.5.1": {
-    "bundleIdentifier": "dev.infinityf4p.tiebapure",
-    "displayName": "TiebaPure",
-    "version": "1.5.1",
-    "build": "65",
-    "minOSVersion": "16.4",
-    "size": 9595357,
-    "source_repo": "infinityf4p/TiebaPure-iOS"
-  },
   "KaiC5504/BiliFast@1.7.0-1": {
     "bundleIdentifier": "com.kaichuan.bilifast",
     "displayName": "BiliFast",
@@ -295,5 +286,14 @@
     "minOSVersion": "17.4",
     "size": 14078940,
     "source_repo": "FrizzleM/SideInstaller"
+  },
+  "infinityf4p/TiebaPure-iOS@1.5.2": {
+    "bundleIdentifier": "dev.infinityf4p.tiebapure",
+    "displayName": "TiebaPure",
+    "version": "1.5.2",
+    "build": "66",
+    "minOSVersion": "16.4",
+    "size": 9727719,
+    "source_repo": "infinityf4p/TiebaPure-iOS"
   }
 }
