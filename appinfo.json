@@ -233,15 +233,6 @@
     "size": 16648722,
     "source_repo": "Sami-Wali/ryP0"
   },
-  "FrizzleM/SideInstaller@2.7.4": {
-    "bundleIdentifier": "com.frizzlem.sideinstaller",
-    "displayName": "SideInstaller",
-    "version": "2.7.4",
-    "build": "1",
-    "minOSVersion": "17.4",
-    "size": 14075619,
-    "source_repo": "FrizzleM/SideInstaller"
-  },
   "ResistanceTo/MiniWatts@1.9.0": {
     "bundleIdentifier": "org.zhaohe.MiniWatts",
     "displayName": "MiniWatts",
@@ -295,5 +286,14 @@
     "minOSVersion": "26.0",
     "size": 19801356,
     "source_repo": "KaiC5504/BiliFast"
+  },
+  "FrizzleM/SideInstaller@2.7.5": {
+    "bundleIdentifier": "com.frizzlem.sideinstaller",
+    "displayName": "SideInstaller",
+    "version": "2.7.5",
+    "build": "1",
+    "minOSVersion": "17.4",
+    "size": 14078940,
+    "source_repo": "FrizzleM/SideInstaller"
   }
 }
