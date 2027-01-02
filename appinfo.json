@@ -242,15 +242,6 @@
     "size": 5053770,
     "source_repo": "ResistanceTo/MiniWatts"
   },
-  "open-ani/animeko@6.5.1": {
-    "bundleIdentifier": "org.animeko.animeko",
-    "displayName": "Animeko",
-    "version": "6.5.1",
-    "build": "6.5.199",
-    "minOSVersion": "16.0",
-    "size": 49913460,
-    "source_repo": "open-ani/animeko"
-  },
   "bggRGjQaUbCoE/PiliPlus@2.2.2-pre3": {
     "bundleIdentifier": "com.example.piliplus",
     "displayName": "PiliPlus",
@@ -295,5 +286,14 @@
     "minOSVersion": "16.4",
     "size": 9727719,
     "source_repo": "infinityf4p/TiebaPure-iOS"
+  },
+  "open-ani/animeko@6.5.2": {
+    "bundleIdentifier": "org.animeko.animeko",
+    "displayName": "Animeko",
+    "version": "6.5.2",
+    "build": "6.5.299",
+    "minOSVersion": "16.0",
+    "size": 49912613,
+    "source_repo": "open-ani/animeko"
   }
 }
