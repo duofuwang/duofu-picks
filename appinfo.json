@@ -134,15 +134,6 @@
     "size": 40195621,
     "source_repo": "liuliuya2333/LiLite"
   },
-  "huamurui/zhihu-minus-minus@0.10.3": {
-    "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-    "displayName": "知乎--",
-    "version": "0.10.3",
-    "build": "1",
-    "minOSVersion": "16.4",
-    "size": 15361147,
-    "source_repo": "huamurui/zhihu-minus-minus"
-  },
   "NeoFreeBird/app@7.5.0": {
     "bundleIdentifier": "com.atebits.Tweetie2",
     "displayName": "X",
@@ -295,5 +286,14 @@
     "minOSVersion": "16.0",
     "size": 49912613,
     "source_repo": "open-ani/animeko"
+  },
+  "huamurui/zhihu-minus-minus@0.11.1": {
+    "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+    "displayName": "知乎--",
+    "version": "0.11.1",
+    "build": "1",
+    "minOSVersion": "16.4",
+    "size": 15248082,
+    "source_repo": "huamurui/zhihu-minus-minus"
   }
 }
